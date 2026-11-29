@@ -68,6 +68,10 @@ Installation of ZFS
 =========================
 
 We assume an RHEL_ family OS in this page.
+Make sure to remove any old preexisting release 2.2 (or similar) repo files before you start::
+
+  dnf remove zfs-release
+
 Following the RHEL-based-distro_ guide, enable the *zfs-release* version 3-0 repo from ZFS_on_Linux_::
 
   dnf install https://zfsonlinux.org/epel/zfs-release-3-0$(rpm --eval "%{dist}").noarch.rpm
