@@ -126,6 +126,14 @@ Some examples are:
 
     racadm hwinventory
 
+* When the iDRAC or Lifecycle Controller (LC) is used to update server firmware (FW), a copy of the current FW is retained for rollback purposes.
+  The new firmware package is then staged on the iDRAC partition and extracted to perform the update.
+  Since the iDRAC or Lifecycle Controller has limited storage space, it may not have enough available capacity for both the previous and new firmware images.
+  The Lifecycle log may record any of the following warning events: RED032, RED008, RED096.
+  System Erase RACADM Example::
+
+    racadm systemerase lcdata
+
 Clone system configuration with racadm
 ......................................
 
