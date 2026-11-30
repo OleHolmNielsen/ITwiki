@@ -82,7 +82,8 @@ Use the DKMS_ kernel module installation method to get the current ZFS_ version 
 
   dnf install epel-release
   dnf install kernel-devel
-  dnf install zfs-2.4
+  # Obsolete: dnf install zfs-2.4
+  dnf --enablerepo=zfs-2.4 update zfs
 
 Then activate the ZFS_ kernel module::
 
