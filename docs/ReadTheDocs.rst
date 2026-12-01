@@ -2,6 +2,8 @@
 Migration of a Restructured Text and Sphinx based Wiki to ReadTheDocs
 =============================================================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 If you have a ``Restructured Text`` (RST_) and Sphinx_ based Wiki you can migrate it to ReadTheDocs_ 
 For ``MoinMoin`` based Wikis see also the Moin2Sphinx_ page.
 

@@ -4,6 +4,8 @@
 Dell C6420 server
 =================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about Dell PowerEdge C6420_ servers deployed in our cluster.
 
 .. _C6420: https://www.dell.com/en-us/work/shop/povw/poweredge-c6420

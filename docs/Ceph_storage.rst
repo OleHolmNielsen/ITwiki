@@ -4,6 +4,8 @@
 Setting up a Ceph storage platform
 ==================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Ceph_ is a free-software storage platform, implements object storage on a single distributed computer cluster, and provides interfaces for object-, block- and file-level storage. 
 
 .. _Ceph: https://ceph.com/

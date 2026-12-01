@@ -4,6 +4,8 @@
 NFSwatch monitoring of an NFS server
 ====================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 About nfswatch
 ==============
 

@@ -4,6 +4,8 @@
 OpenSSH configuration of an SSH server
 ======================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Secure Shell, or SSH_, is a cryptographic (encrypted) network protocol for initiating text-based shell sessions on remote machines in a secure way.
 
 Due to the increased security issues in SSH_ remote login servers, we collect some information about OpenSSH_ configuration best practices.

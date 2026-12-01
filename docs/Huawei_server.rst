@@ -4,6 +4,8 @@
 Huawei server setup
 ===================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information for selected Huawei servers: XH620_ and RH2288H_.
 
 Documentation and software

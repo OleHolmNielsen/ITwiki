@@ -4,6 +4,8 @@
 Installation of RHEL and clones
 ==================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Note: This page is somewhat outdated, but most tasks are still relevant. (OHN, Jan-2023)
 
 Hardware considerations

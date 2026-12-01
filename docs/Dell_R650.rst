@@ -4,6 +4,8 @@
 Dell R650 server
 ================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information out Dell PowerEdge R650_ could servers which we have deployed in our cluster.
 
 .. _R650: https://www.dell.com/en-us/work/shop/povw/poweredge-r650

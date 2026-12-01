@@ -4,6 +4,8 @@
 NeDi network monitoring
 =======================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 NeDi_ (*Network Discovery*) is an open source network monitoring tool (GNU GPL_ license) with optional commercial NeDi_support_.
 There is a brief NeDi_flyer_.
 

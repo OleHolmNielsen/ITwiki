@@ -3,6 +3,8 @@
 HP DL160 G6 Intel Nehalem compute node
 ======================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 In May/June 2009 we expect to receive the first HP DL160 G6 Intel Nehalem compute nodes.
 
 HP product info and support

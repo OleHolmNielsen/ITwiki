@@ -4,6 +4,8 @@
 ThinLinc server and client installation
 =======================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 ThinLinc_ is a remote desktop server from Cendio_.
 Server and Client software is available on the Download_ page.
 See also the Documentation_ and Support_ pages.

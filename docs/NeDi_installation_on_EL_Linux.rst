@@ -4,6 +4,8 @@
 NeDi installation and upgrading on RHEL EL8 and EL9 Linux (and clones)
 ======================================================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 NeDi_ (*Network Discovery*) is an open source network monitoring tool.
 Please see first the general information in the NeDi_.
 

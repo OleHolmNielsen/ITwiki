@@ -4,6 +4,8 @@
 ZFS filesystems quick configuration guide
 ===============================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 The ZFS_ filesystem is an alternative to XFS_.
 While introduced originally in the Solaris_ OS,
 ZFS_ has been ported to ZFS_on_Linux_.

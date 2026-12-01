@@ -4,6 +4,8 @@
 Lenovo DW612S enclosure
 ========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about the Lenovo DW612S_ enclosure.
 
 The DW612S_ is based upon Lenovo_Neptune_ liquid cooling technology.

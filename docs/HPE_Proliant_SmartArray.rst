@@ -4,6 +4,8 @@
 HPE Proliant SmartArray
 ===================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Management of HPE Proliant SmartArray RAID controllers
 =======================================================
 

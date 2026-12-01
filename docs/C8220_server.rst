@@ -3,6 +3,8 @@
 Dell PowerEdge C8220 Intel Ivy Bridge compute nodes
 ===================================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Dell product info and support for C8220
 -----------------------------------------------------
 

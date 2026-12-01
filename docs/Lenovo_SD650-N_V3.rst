@@ -4,6 +4,8 @@
 Lenovo SD650-N_V3 server
 ========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about Lenovo SD650-N_V3_ servers deployed in our cluster.
 The Lenovo ThinkSystem SD650-N_V3_ is a 2-socket 1U server that features the
 Intel Xeon family of processors and 4 HGX_ H200_ GPUs and an NVLink_ interconnect. 

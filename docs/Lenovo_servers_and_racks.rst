@@ -2,6 +2,8 @@
 Lenovo servers and racks
 #########################
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about Lenovo servers and racks deployed in our cluster:
 
 .. toctree::

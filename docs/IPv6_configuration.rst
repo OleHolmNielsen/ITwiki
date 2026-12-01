@@ -4,6 +4,8 @@
 IPv6 configuration
 ==================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page describes how we perform IPv6_ configuration.
 Please see also the accompanying page about :ref:`IPv6_deployment` at the departmental (local network) level.
 

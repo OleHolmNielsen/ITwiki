@@ -4,6 +4,8 @@
 IT when leaving DTU
 ===================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 When you are about to leave your employment at DTU, there will be some IT stuff that you should consider, primarily **E-mail** and **data/document files**.
 
 The rather detailed description below will hopefully give you an understanding of DTU's IT systems from the viewpoint of an employee.

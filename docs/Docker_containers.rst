@@ -4,6 +4,8 @@
 Docker containers for applications on Linux
 ===========================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Docker_ is an open-source project that automates the deployment of applications inside software containers, by providing an additional layer of abstraction and automation of operating-system-level virtualization on Linux.
 Docker_ uses resource isolation features of the Linux kernel such as *cgroups* and kernel *namespaces* to allow independent "containers" to run within a single Linux instance, 
 avoiding the overhead of starting and maintaining virtual machines.

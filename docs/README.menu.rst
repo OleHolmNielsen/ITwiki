@@ -4,6 +4,8 @@
 README.menu
 ===========
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Version: syslinux-3.35
 
 This is the ``README.menu`` file from the SYSLINUX source.

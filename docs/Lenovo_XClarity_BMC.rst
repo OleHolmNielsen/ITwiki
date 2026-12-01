@@ -4,6 +4,8 @@
 Lenovo XClarity (XCC) BMC
 ==========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about Lenovo servers' XClarity_ Controller (XCC) BMC.
 Most Lenovo ThinkSystem servers contain an integrated service processor, XClarity Controller (XCC),
 which provides advanced service-processor control, monitoring, and alerting functions. 

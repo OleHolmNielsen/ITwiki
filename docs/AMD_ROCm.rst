@@ -2,6 +2,8 @@
 AMD ROCm
 ========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page documents how to deploy an EL Linux server with AMD_ Instinct_ GPUs
 using the ROCm_ HPC and AI software stack.
 See also this `Wikipedia article <https://en.wikipedia.org/wiki/ROCm>`_.

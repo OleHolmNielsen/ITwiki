@@ -4,6 +4,8 @@
 pxelinux.doc
 ============
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 Version: syslinux-3.35
 
 PXELINUX

@@ -4,6 +4,8 @@
 Dell ME484 JBOD storage
 =======================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 The Dell EMC PowerVault ME484_ JBOD storage contains up to 84 3.5" SAS disks of up to 18 TB each.
 
 ME484 support

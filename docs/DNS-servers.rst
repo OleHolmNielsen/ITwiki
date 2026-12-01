@@ -4,6 +4,8 @@
 DNS servers 
 ========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 DNS server configuration files
 ==============================
 

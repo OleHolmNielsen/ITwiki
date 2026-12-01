@@ -3,6 +3,8 @@
 Linux Software-RAID disks
 =========================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 In order to save money on true hardware-RAID controllers, it is sometimes useful to have 
 *Software-RAID disks* where Linux takes care of the mirroring (RAID-1) or RAID-5.
 This is certainly much less safe than hardware-RAID controllers, especially 

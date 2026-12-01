@@ -4,6 +4,8 @@
 Dell BIOS settings common to servers
 ========================================
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
 .. _Function_key: https://en.wikipedia.org/wiki/Function_key
 .. _OpenManage: https://www.dell.com/support/article/us/en/04/sln310664/dell-emc-openmanage-systems-management-portfolio-overview?lang=en

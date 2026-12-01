@@ -2,6 +2,8 @@
 Vertiv PDUs
 #########################
 
+Click on a heading to expand or collapse it, or use the menu bar on the left.
+
 This page contains information about Vertiv PDUs as delivered by Lenovo.
 
 * Lenovo_PDU_ power distribution units.
