@@ -4,18 +4,21 @@ Lenovo servers and racks
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-This page contains information about Lenovo servers and racks deployed in our cluster:
+Servers, software, and storage
+==============================
+
+This page contains information about Lenovo servers and racks:
 
 .. toctree::
    :maxdepth: 1
 
+   Lenovo_BIOS_settings
+   Lenovo_XClarity_BMC
    Lenovo_SD665_V3
    Lenovo_SD650-N_V3
    Lenovo_SD650-N_V2
    Lenovo_SR645_V3
    Lenovo_SR850_V3
-   Lenovo_BIOS_settings
-   Lenovo_XClarity_BMC
    Lenovo_DW612S
    Vertiv_PDU
 
@@ -33,7 +36,10 @@ Lenovo product pages:
 .. _Lenovo Neptune: https://www.lenovo.com/us/en/servers-storage/neptune/
 .. _EveryScale Best Recipes: https://support.lenovo.com/us/en/solutions/HT510136
 
-Lenovo firmware and software download pages:
+Firmware and software download
+==============================
+
+Links to firmware and software download pages for specific products:
 
 * `SD665 V3 <https://datacentersupport.lenovo.com/us/en/products/servers/thinksystem/sd665-v3/7d9p/downloads/driver-list/>`_
 * `SD650N V3 <https://datacentersupport.lenovo.com/us/en/products/servers/thinksystem/sd650nv3/7d7n/downloads/driver-list/>`_
