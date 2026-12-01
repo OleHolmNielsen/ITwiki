@@ -15,29 +15,29 @@ Documentation and software
 
 Dell Support_ provides C6420_ information:
 
-* C6420_manuals_.
-* C6420_downloads_.
-* iDRAC9_manuals_ and iDRAC9_User_Guide_.
+* `C6420 manuals`_.
+* `C6420 downloads`_.
+* `iDRAC9 manuals`_ and `iDRAC9 User Guide`_.
 * Dell OpenManage_.
-* Dell Linux_Engineering_ site.
+* Dell `Linux Engineering`_ site.
 * C6400_ chassis support.
-* Dell EMC OpenManage_Ansible_Modules_.
+* Dell EMC `OpenManage Ansible Modules`_.
 
-.. _C6420_manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c6420/manuals
-.. _C6420_downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c6420/drivers
+.. _C6420 manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c6420/manuals
+.. _C6420 downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c6420/drivers
 .. _Support: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c6420/research
 .. _C6400: https://www.dell.com/support/home/us/en/19/product-support/product/poweredge-c6400/research
-.. _C6400_drivers: https://www.dell.com/support/home/dk/da/dkbsdt1/product-support/product/poweredge-c6400/drivers
+.. _C6400 drivers: https://www.dell.com/support/home/dk/da/dkbsdt1/product-support/product/poweredge-c6400/drivers
 .. _OpenManage: https://www.dell.com/support/article/us/en/04/sln310664/dell-emc-openmanage-systems-management-portfolio-overview?lang=en
-.. _Linux_Engineering: https://linux.dell.com/
-.. _iDRAC9_manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
-.. _iDRAC9_User_Guide: https://www.dell.com/support/manuals/dk/da/dkdhs1/idrac9-lifecycle-controller-v3.30.30.30/idrac_3.30.30.30_ug
-.. _OpenManage_Ansible_Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
+.. _Linux Engineering: https://linux.dell.com/
+.. _iDRAC9 manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
+.. _iDRAC9 User Guide: https://www.dell.com/support/manuals/dk/da/dkdhs1/idrac9-lifecycle-controller-v3.30.30.30/idrac_3.30.30.30_ug
+.. _OpenManage Ansible Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
 
 Dell OpenManage
 ===============
 
-Download the OpenManage_ software ISO image from the C6420_downloads_ page in the *Systems Management* download category.
+Download the OpenManage_ software ISO image from the `C6420 downloads`_ page in the *Systems Management* download category.
 
 Booting and BIOS configuration
 ==============================
@@ -138,7 +138,7 @@ Front control panel LED colors
 ------------------------------
 
 The C6400 chassis front control panel LED colors are undocumented.
-The page *Interpreting LED Colors and Blinking Patterns* for the PowerEdge_VRTX_ product may perhaps be useful, 
+The page *Interpreting LED Colors and Blinking Patterns* for the `PowerEdge VRTX`_ product may perhaps be useful, 
 see the *Server* table::
 
   Green, glowing steadily	Turned on
@@ -151,13 +151,13 @@ see the *Server* table::
   Blue, dark	No fault
 
 
-.. _PowerEdge_VRTX: https://www.dell.com/support/manuals/dk/da/dkbsdt1/dell-cmc-v2.0-vrtx/cmcvrtx_ug_2.0-v1/interpreting-led-colors-and-blinking-patterns?guid=guid-9b775c1b-8a38-43db-a7aa-835020072013&lang=en-us
+.. _PowerEdge VRTX: https://www.dell.com/support/manuals/dk/da/dkbsdt1/dell-cmc-v2.0-vrtx/cmcvrtx_ug_2.0-v1/interpreting-led-colors-and-blinking-patterns?guid=guid-9b775c1b-8a38-43db-a7aa-835020072013&lang=en-us
 
 
 DellEMC System Update
 ---------------------
 
-The C6400_ chassis can be managed using the Dell EMC iDRAC_Tools_ for Linux.
+The C6400_ chassis can be managed using the Dell EMC `iDRAC Tools`_ for Linux.
 
 DellEMC System Update (DSU_) is a script optimized update deployment tool for applying *Dell Update Packages* (DUP) to Dell EMC PowerEdge servers. 
 See the DSU page https://www.dell.com/support/article/da-dk/sln310654/dell-emc-system-update-dsu?lang=en
@@ -172,7 +172,7 @@ This will create the Yum repository file::
 
   /etc/yum.repos.d/dell-system-update.repo
 
-Install RPM packages including iDRAC_tools_::
+Install RPM packages including `iDRAC tools`_::
 
   yum install dell-system-update syscfg srvadmin-idracadm7 
 
@@ -183,7 +183,7 @@ Make a soft link for the ``racadm`` command::
 
   ln -s /opt/dell/srvadmin/bin/idracadm7 /usr/local/bin/racadm
 
-.. _iDRAC_Tools: https://www.dell.com/support/home/us/en/19/drivers/driversdetails?driverid=g3ndf&oscode=rhe70&productcode=poweredge-c6420
+.. _iDRAC Tools: https://www.dell.com/support/home/us/en/19/drivers/driversdetails?driverid=g3ndf&oscode=rhe70&productcode=poweredge-c6420
 .. _DSU: http://linux.dell.com/repo/hardware/dsu/
 
 Chassis information
@@ -221,7 +221,7 @@ Use the *set* command to change the values.
 C6400 firmware upgrade
 ----------------------
 
-In the C6400_drivers_ page find *Chassis System Management* firmware.
+In the `C6400 drivers`_ page find *Chassis System Management* firmware.
 Read the firmware *Release Notes* file.
 
 Get the chassis information (including firmware)::
@@ -303,8 +303,10 @@ For example::
 
   racadm update -f /home/que/Dell/C6420/Serial-ATA_Firmware_8VGP8_WN32_DL63_A00.EXE --reboot
 
-**NOTE:** This upgrade **does not work** in a non-interactive crontab job.
-You have to run the *racadm* command from an interactive shell, which also includes *ssh* and clush_ commands.
+.. note::
+
+   This upgrade **does not work** in a non-interactive crontab job.
+   You have to run the *racadm* command from an interactive shell, which also includes *ssh* and clush_ commands.
 
 .. _clush: https://clustershell.readthedocs.io/en/latest/tools/clush.html
 
@@ -336,7 +338,9 @@ In the BMC and iDRAC event log there may be DIMM errors such as:
 * Warning - MEM0701- "Correctable memory error rate exceeded for DIMM_XX."
 * Critical - MEM0702 - "Correctable memory error rate exceeded for DIMM_XX."
 
-**NOTE: Do not swap** DIMM modules as the first action!
+.. note::
+
+   **Do not swap** DIMM modules as the first action!
 
 According to the internal Dell KB QNA44643, with BIOS 2.1.x and newer there is a memory "self healing" operation performed during reboot, 
 see the QNA44643 `What is DDR4 Self-healing on Dell PowerEdge Servers with Intel Xeon Scalable Processors <https://www.dell.com/support/article/dk/da/dkbsdt1/qna44643/what-is-ddr4-self-healing-on-dell-poweredge-servers-with-intel-xeon-scalable-processors?lang=en.>`_.

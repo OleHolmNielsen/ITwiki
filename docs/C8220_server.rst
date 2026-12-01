@@ -5,31 +5,35 @@ Dell PowerEdge C8220 Intel Ivy Bridge compute nodes
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Dell product info and support for C8220
 -----------------------------------------------------
 
 Product info is on the PowerEdge C8220_ Compute Node page.
-For Dell support use the server's **service tag** on the Dell_support_ page.
-There is also a general Dell C8000_support_ page, including C8000_manuals_ and a C8220_Hardware_Owners_Manual_.
+For Dell support use the server's **service tag** on the `Dell support`_ page.
+There is also a general Dell `C8000 support`_ page, including `C8000 manuals`_ and a `C8220 Hardware Owners Manual`_.
 
 .. _C8220: http://www.dell.com/us/business/p/poweredge-c8220/pd
-.. _Dell_support: http://support.dell.com/
-.. _C8000_support: http://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c8000/get-started
-.. _C8000_manuals: http://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c8000/manuals
-.. _C8220_Hardware_Owners_Manual: ftp://ftp.dell.com/Manuals/all-products/esuprt_ser_stor_net/esuprt_cloud_products/poweredge-c8000_Owner%27s%20Manual3_en-us.pdf
+.. _Dell support: http://support.dell.com/
+.. _C8000 support: http://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c8000/get-started
+.. _C8000 manuals: http://www.dell.com/support/home/us/en/04/product-support/product/poweredge-c8000/manuals
+.. _C8220 Hardware Owners Manual: ftp://ftp.dell.com/Manuals/all-products/esuprt_ser_stor_net/esuprt_cloud_products/poweredge-c8000_Owner%27s%20Manual3_en-us.pdf
 
 Dell Update Packages and repositories
 -------------------------------------
 
-Dell_Update_Packages_ offer ease and flexibility for updating the system software on Dell *PowerEdge(TM)* systems.  **Outdated??**.
+`Dell Update Packages`_ offer ease and flexibility for updating the system software on Dell *PowerEdge(TM)* systems.  **Outdated??**.
 
-.. _Dell_Update_Packages: http://www.dell.com/support/home/us/en/19/product-support/product/dell-update-pckages-v6.2/manuals
+.. _Dell Update Packages: http://www.dell.com/support/home/us/en/19/product-support/product/dell-update-pckages-v6.2/manuals
 
 You may install a `Dell OpenManage Server Administrator <http://www.dell.com/support/contents/us/en/19/article/Product-Support/Self-support-Knowledgebase/enterprise-resource-center/Enterprise-Tools/OMSA>`_ server.
 
-You can also use the Dell OpenManage_Linux_Repository_ offering repositories_.
+You can also use the Dell `OpenManage Linux Repository`_ offering repositories_.
 
-.. _OpenManage_Linux_Repository: http://linux.dell.com/wiki/index.php/Repository/hardware
+.. _OpenManage Linux Repository: http://linux.dell.com/wiki/index.php/Repository/hardware
 .. _repositories: http://linux.dell.com/repo/hardware/
 
 Diagnostics
@@ -117,7 +121,7 @@ The standard settings **must be changed**, both as shown above, and in addition:
 C8220 BIOS and firmware updates
 -----------------------------------------------------
 
-From the Dell_support_ page use the node's *Service tag*, and click on *Get drivers and downloads* to find the available firmware and software updates.
+From the `Dell support`_ page use the node's *Service tag*, and click on *Get drivers and downloads* to find the available firmware and software updates.
 Pay special attention to BIOS and *Embedded Server Management* (BMC)
 
 Download Linux (64-bit) files to ``audhumbla:/scratch/C8220/``.
@@ -144,16 +148,19 @@ You can access BMC using two modes of operation: **non-central independent mode*
 2. In the non-central consolidated mode, you can access BMC through shared-NIC using the PowerEdge C8000 server enclosure’s BMC management port or Ethernet port.
 
 It is most convenient to use method 2.
-**NOTE**: Do not connect the server enclosure’s front Ethernet connector and back BMC management port to the same Ethernet switch.
-Presumably there is a built-in Ethernet switch in the C8000 chassis, and you must avoid network loops.
 
-In the Dell PowerEdge C8220_Hardware_Owners_Manual_ p.16-20 *Management Interface* there is a detailed description of the BMC networking.
+.. note::
 
-In the C8220_Hardware_Owners_Manual_ section *Installing the BMC Management Cable* is shown how to install 
+   Do not connect the server enclosure’s front Ethernet connector and back BMC management port to the same Ethernet switch.
+   Presumably there is a built-in Ethernet switch in the C8000 chassis, and you must avoid network loops.
+
+In the Dell PowerEdge `C8220 Hardware Owners Manual`_ p.16-20 *Management Interface* there is a detailed description of the BMC networking.
+
+In the `C8220 Hardware Owners Manual`_ section *Installing the BMC Management Cable* is shown how to install 
 the BMC management cable to the LAN passthrough connector on the NPDB and the other end of the cable to the consolidated BMC cable connector on the system board.
 Apparently this cable **has not been installed** on our C8220 servers, so the consolidated chassis port cannot be used.
 
-There is a nice C8000 cabling guide: http://www.slideshare.net/PrincipledTechnologies/a-quick-and-easy-guide-to-setting-up-the-dell-poweredge-c8000 
+There is a nice C8000 cabling guide: https://www.slideshare.net/PrincipledTechnologies/a-quick-and-easy-guide-to-setting-up-the-dell-poweredge-c8000 
 
 C8220 Linux installation
 -----------------------------------------------------
@@ -187,14 +194,16 @@ Verify the presence of the adapter::
 OFED software and drivers
 -------------------------
 
-The OpenFabrics Enterprise Distribution (OFED_) is open-source software for RDMA and kernel bypass applications, as provided by the `OpenFabrics Alliance <http://en.wikipedia.org/wiki/OFED>`_.
+The OpenFabrics Enterprise Distribution (OFED_) is open-source software for RDMA and kernel bypass applications, as provided by the `OpenFabrics Alliance <https://en.wikipedia.org/wiki/OFED>`_.
 
 .. _OFED: https://www.openfabrics.org/index.php/resources/ofed-for-linux-ofed-for-windows/ofed-overview.html
 
 For the Mellanox Infiniband adapters it is recommended to download the .tar.gz file from 
 `Mellanox OpenFabrics Enterprise Distribution for Linux (MLNX_OFED) <http://www.mellanox.com/content/pages.php?pg=products_dyn&product_family=26&menu_section=34#tab-three>`_.
 
-**Notice:** OFED software includes kernel modules for the running kernel, and these must be rebuilt if the kernel is upgraded!
+.. note::
+
+   OFED software includes kernel modules for the running kernel, and these must be rebuilt if the kernel is upgraded!
 
 Installation instructions are in the *User Manual* on the Mellanox website.
 

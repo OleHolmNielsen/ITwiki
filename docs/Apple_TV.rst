@@ -16,7 +16,7 @@ A Windows PC or older Macs can be mirrored as well if you buy additional softwar
 
 This page describes the use of multiple Apple TV_ units on a university-wide campus network at DTU_, mainly used for presentation purposes in meeting rooms and in offices.
 
-.. _DTU: http://www.dtu.dk
+.. _DTU: https://www.dtu.dk
 
 Setting up a new Apple TV
 =========================
@@ -31,8 +31,8 @@ The initial setup of the Apple TV_:
 * If the device must be authorized in DHCP, discover its MAC-address in the DHCP server's log files (the MAC address can be verified on the Apple TV_ after installation has been completed).
 * Select language.
 * Select *Manual setup*.
-* **Do not** enter any Apple_ID_ when asked, but select **Skip this step**.
-  You may enter your Apple_ID_ during setup if this is a personal TV_ device.
+* **Do not** enter any `Apple ID`_ when asked, but select **Skip this step**.
+  You may enter your `Apple ID`_ during setup if this is a personal TV_ device.
 
 Further configuration
 ---------------------
@@ -68,7 +68,7 @@ DTU device WiFi network
 At DTU_ your Apple TV_ should be connected to the *device* WiFi_ network.
 Send the MAC-address of the Apple TV_ to the *AIT Helpdesk* and request it to be registered.
 
-.. _Apple_ID: https://en.wikipedia.org/wiki/Apple_ID
+.. _Apple ID: https://en.wikipedia.org/wiki/Apple_ID
 
 Screen mirrroring
 =================
@@ -80,7 +80,7 @@ With with AirPlay_ Mirroring_, you can "mirror" (display a copy of) your iOS or 
 
 There are some useful pages about this feature:
 
-* `How to Mirror your Mac or iOS Screen to Your Apple TV <http://www.howtogeek.com/213990/how-to-mirror-your-mac-or-ios-screen-to-your-apple-tv/>`_.
+* `How to Mirror your Mac or iOS Screen to Your Apple TV <https://www.howtogeek.com/213990/how-to-mirror-your-mac-or-ios-screen-to-your-apple-tv/>`_.
 
 * `AirPlay from imore <http://www.imore.com/airplay-iphone-ipad>`_
 
@@ -98,7 +98,7 @@ The following software will do this:
 * AirParrot_ 2 (with a free 7-day trial).
 * 5KPlayer_
 
-.. _AirParrot: http://www.airsquirrels.com/airparrot
+.. _AirParrot: https://www.airsquirrels.com/airparrot
 .. _5KPlayer: http://www.5kplayer.com/airplay/5kplayer-apple-tv-mirroring.htm
 
 Protecting Apple TV against rogue users

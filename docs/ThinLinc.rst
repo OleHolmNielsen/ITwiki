@@ -6,6 +6,10 @@ ThinLinc server and client installation
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 ThinLinc_ is a remote desktop server from Cendio_.
 Server and Client software is available on the Download_ page.
 See also the Documentation_ and Support_ pages.
@@ -39,7 +43,7 @@ NOTICE:
 
 Many additional RPMs will be installed on the system, and configuration of the firewall and SELinux.
 
-Read the ThinLinc_selinux_ page about installation of ThinLinc on an SELinux-enabled platform.
+Read the `ThinLinc selinux`_ page about installation of ThinLinc on an SELinux-enabled platform.
 The SELinux module and other policy changes performed can be examined in ``/opt/thinlinc/share/selinux``. 
 Execute the command::
 
@@ -47,7 +51,7 @@ Execute the command::
 
 to reapply ThinLinc's policy changes.
 
-.. _ThinLinc_selinux: https://www.cendio.com/thinlinc/docs/platforms/selinux
+.. _ThinLinc selinux: https://www.cendio.com/thinlinc/docs/platforms/selinux
 
 If you don't run an *Apache* web-server, some installation warnings will be issued.
 A web-server is actually not required for normal operation, for more on that topic see
@@ -178,7 +182,7 @@ On CentOS 6 use *yum groupinstall* in stead of *yum groups install*.
 
 See also `How to install Desktop Environments on CentOS 7? <http://unix.stackexchange.com/questions/181503/how-to-install-desktop-environments-on-centos-7>`_.
 
-.. _Xfce: http://www.xfce.org/
+.. _Xfce: https://www.xfce.org/
 .. _EPEL: https://fedoraproject.org/wiki/EPEL
 
 ThinLinc server parameters

@@ -11,7 +11,7 @@ The Dell EMC PowerVault ME484_ JBOD storage contains up to 84 3.5" SAS disks of 
 ME484 support
 =============
 
-* ME484_support_ page including documentation, software and firmware.
+* `ME484 support <ME484_support_>`__ page including documentation, software and firmware.
 
 * The `ME484 Support Matrix <https://dl.dell.com/topicspdf/powervault-me484-expansion_support-matrix3_en-us.pdf>`_ paper lists the server HBA_ that have been tested for use with ME484 JBOD storage enclosures:
 
@@ -83,7 +83,9 @@ The latest ME484_ firmware as of February 2024 is 52CC_, A08.
 PERC controller notes
 ---------------------
 
-**WARNING:** ME484_ firmware **cannot be updated** when attached to a PERC_ controller!
+.. warning::
+
+   ME484_ firmware **cannot be updated** when attached to a PERC_ controller!
 
 When connected to a PERC_ controller, the ME484 current firmware is displayed by (for controller #1)::
 
@@ -111,8 +113,10 @@ We have found that storage data are **preserved** with this procedure:
 * Shut down the second server.
 * Reattach ME484_ to the server with PERC_ controller and power it up again.
 
-**IMPORTANT:** Do not disconnect ME484_ SAS cables from controllers without powering down the server first.
-A PERC_ controller will fail the *Virtual Disks* in the ME484_ if disconnected while power is on!
+.. important::
+
+   Do not disconnect ME484_ SAS cables from controllers without powering down the server first.
+   A PERC_ controller will fail the *Virtual Disks* in the ME484_ if disconnected while power is on!
 
 .. _MegaRAID: https://www.broadcom.com/products/storage/raid-controllers
 

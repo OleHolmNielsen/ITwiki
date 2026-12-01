@@ -67,12 +67,13 @@ Determine the *Serial Number* of the disk to blink, for example, */dev/sdt*::
 
   smartctl -a /dev/sdt | grep Number
 
-**IMPORTANT:**
-The script lsi_device_list.sh__ uses the ``sas2ircu`` command to list devices in a readable format.
-Here you can grep for disk serial numbers for identification and read the ``Encl:Slot`` information,
-which seems to be impossible to read otherwise::
+.. important::
 
-  lsi_device_list.sh | grep <Serial Number>
+   The script lsi_device_list.sh__ uses the ``sas2ircu`` command to list devices in a readable format.
+   Here you can grep for disk serial numbers for identification and read the ``Encl:Slot`` information,
+   which seems to be impossible to read otherwise::
+
+     lsi_device_list.sh | grep <Serial Number>
 
 Now use the printed ``Encl:Slot`` information to make the disk blink.
 
@@ -100,7 +101,7 @@ __ attachment:lsi_device_list.sh
 Software RAID documentation
 ----------------------------------
 
-You should read the `Software-RAID HOWTO <http://tldp.org/HOWTO/Software-RAID-HOWTO.html>`_.
+You should read the `Software-RAID HOWTO <https://tldp.org/HOWTO/Software-RAID-HOWTO.html>`_.
 The Wikipedia article about the mdadm_ command is extremely useful.
 Also, the on-line manual for the ``mdadm`` command is useful.
 
@@ -108,7 +109,7 @@ Some articles on the net about software RAID:
 
 * `Quick HOWTO : Ch26 : Linux Software RAID <http://www.linuxhomenetworking.com/wiki/index.php/Quick_HOWTO_:_Ch26_:_Linux_Software_RAID>`_
 
-.. _mdadm: http://en.wikipedia.org/wiki/Mdadm
+.. _mdadm: https://en.wikipedia.org/wiki/Mdadm
 
 Creating a RAID array from command line
 -------------------------------------------------------------------
@@ -133,8 +134,10 @@ Create a RAID 5 volume from 3 partitions of exactly or nearly exactly the same s
 
   mdadm --create /dev/md0 --level=5 --raid-devices=3 /dev/sdd1 /dev/sde1 /dev/sdf1
 
-**Warning**: anaconda (kickstart) creates partitions is random order https://bugzilla.redhat.com/show_bug.cgi?id=733791
-There is no guarantee that /dev/sda1 is created first - always make sure you select the correct partitions for /dev/mdX device!
+.. warning::
+
+   Anaconda (kickstart) creates partitions is random order https://bugzilla.redhat.com/show_bug.cgi?id=733791
+   There is no guarantee that /dev/sda1 is created first - always make sure you select the correct partitions for /dev/mdX device!
 
 Configure RAID volume for reboot
 --------------------------------
@@ -377,10 +380,12 @@ or clone the partition table of the working disk (``/dev/sdc``)::
 
   sfdisk -d /dev/sdc | sfdisk --force /dev/sdd
 
-**Note**: one is supposed to use gdisk (`yum install gdisk`), but this didn't work for me::
+.. note::
 
-  sgdisk -R /dev/sdd /dev/sdc  # clone - note the order of arguments!
-  sgdisk -G /dev/sdd  # randomize UUID of /dev/sdd
+   One is supposed to use gdisk (`yum install gdisk`), but this didn't work for me::
+
+     sgdisk -R /dev/sdd /dev/sdc  # clone - note the order of arguments!
+     sgdisk -G /dev/sdd  # randomize UUID of /dev/sdd
 
 Now you can add the (all) new disk partitions to (all) the RAID disks::
 

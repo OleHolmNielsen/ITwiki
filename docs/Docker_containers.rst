@@ -17,15 +17,15 @@ Docker documentation
 
 See:
 
-* Docker_homepage_ 
-* Docker_user_guide_
-* Working_with_containers_
-* Docker_Hub_: A centralized place to build and share Docker container images, collaborate with friends and colleagues, and automate pipelines.
+* `Docker homepage`_ 
+* `Docker user guide`_
+* `Working with containers`_
+* `Docker Hub`_: A centralized place to build and share Docker container images, collaborate with friends and colleagues, and automate pipelines.
 
-.. _Working_with_containers: https://docs.docker.com/userguide/usingdocker/
-.. _Docker_homepage: https://www.docker.com/
-.. _Docker_user_guide: http://docs.docker.com/userguide/
-.. _Docker_Hub: https://hub.docker.com
+.. _Working with containers: https://docs.docker.com/userguide/usingdocker/
+.. _Docker homepage: https://www.docker.com/
+.. _Docker user guide: http://docs.docker.com/userguide/
+.. _Docker Hub: https://hub.docker.com
 
 Docker security
 ===============
@@ -47,7 +47,7 @@ For CentOS hosts see `Installing Docker - CentOS-7 <http://wiki.centos.org/Cloud
   systemctl start docker
   systemctl enable docker
 
-To get the latest stable official CentOS image on Docker_Hub_::
+To get the latest stable official CentOS image on `Docker Hub`_::
 
   docker pull centos
 
@@ -71,12 +71,16 @@ Running docker as non-root user
 
 In many places you will see this **bad advice** about adding users to the *docker* group:
 
-* To permit a named user to user Docker_::
+* To permit a named user to user Docker_:
+
+  .. code-block:: none
 
     DON'T DO THIS: usermod -a -G docker <your-user>
 
 On RHEL7/CentOS7 this is **not permitted for security reasons**.
-In `Bug 1214104 - /var/run/docker.sock permissions <https://bugzilla.redhat.com/show_bug.cgi?id=1214104>`_ this is explained::
+In `Bug 1214104 - /var/run/docker.sock permissions <https://bugzilla.redhat.com/show_bug.cgi?id=1214104>`_ this is explained:
+
+.. code-block:: none
 
   We don't want to allow docker access from non privileged users since this is the equivalent of allowing these users root access with no logging.  We would prefer that you set them up to use sudo.
   We will not fix this issue until we have proper logging and Access Control built into docker.

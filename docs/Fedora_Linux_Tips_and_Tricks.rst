@@ -9,13 +9,13 @@ Click on a heading to expand or collapse it, or use the menu bar on the left.
 Fedora Linux
 ============
 
-The Fedora Linux homepage is http://fedoraproject.org/
+The Fedora Linux homepage is https://fedoraproject.org/
 
 Tips and tricks
 ---------------
 
 * GNOME Shell features: https://live.gnome.org/GnomeShell/CheatSheet
-* GNOME instruction videos: http://www.youtube.com/watch?v=t4fhsgZbgKk&feature=endscreen
+* GNOME instruction videos: https://www.youtube.com/watch?v=t4fhsgZbgKk&feature=endscreen
 
 GNOME-fallback
 ==============
@@ -23,7 +23,7 @@ GNOME-fallback
 The new gnome offers basic functionality with the left menu bar for storing common application shortcuts,
 and the "microsoft windows" key on they keyboard for showing the separate desktops.
 
-If you really want to get the old look of the desktop, follow http://www.itadmintools.com/2011/12/setup-gnome-classic-on-fedora-16.html :
+If you really want to get the old look of the desktop, follow https://www.itadmintools.com/2011/12/setup-gnome-classic-on-fedora-16.html :
 
 - install::
 
@@ -42,7 +42,7 @@ GNOME multiple desktops
 =======================
 
 If you want to use multiple desktops to group your windows, this is possible by deffault in GNOME 3.
-Please watch this video: http://www.youtube.com/watch?v=bRHAio98n-g.
+Please watch this video: https://www.youtube.com/watch?v=bRHAio98n-g.
 
 Basically you press the keyboard *Windows* button to see the window overview.
 Just drag a window to the desktop list on the right, and new desktops will be created dynamically.
@@ -52,7 +52,7 @@ GNOME extensions
 
 This is an alternative way the the section above.
 
-The `GNOME <http://www.gnome.org>`_ desktop version 3.2 is default in Fedora 16.
+The `GNOME <https://www.gnome.org>`_ desktop version 3.2 is default in Fedora 16.
 Here we collect some usability tips and tricks for GNOME 3.2.
 
 Control of GNOME extensions may be controlled by the GNOME *Applications->Advanced Settings* tool, a tool to customize advanced GNOME 3 options..
@@ -143,7 +143,7 @@ Some useful options are:
 * Exit the serial session: *Control-A X*
 * Communication parameters: *Control-A P*
 * Serial port setup: *Control-A O* (configuration), then select *Serial port setup*.
-  Use this for configuring `Flow control <http://en.wikipedia.org/wiki/Flow_control_%28data%29>`_.
+  Use this for configuring `Flow control <https://en.wikipedia.org/wiki/Flow_control_%28data%29>`_.
 
 
 Virtual Machine applications
@@ -206,4 +206,4 @@ Install Adobe Flash Player::
 
   yum install flash-plugin
 
-This advice was from this site: http://www.if-not-true-then-false.com/2010/install-adobe-flash-player-10-on-fedora-centos-red-hat-rhel/
+This advice was from this site: https://www.if-not-true-then-false.com/2010/install-adobe-flash-player-10-on-fedora-centos-red-hat-rhel/

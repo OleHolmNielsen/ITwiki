@@ -15,16 +15,16 @@ Documentation and software
 
 Dell Support_ provides R650_ information:
 
-* R650_manuals_.
-* R650_downloads_.
-* iDRAC9_manuals_.
+* `R650 manuals`_.
+* `R650 downloads`_.
+* `iDRAC9 manuals`_.
 * Dell blog: `Intel Ice Lake - BIOS Characterization for HPC <https://infohub.delltechnologies.com/p/intel-ice-lake-bios-characterization-for-hpc/>`_.
 
-.. _R650_manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r650/manuals
-.. _R650_downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r650/drivers
+.. _R650 manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r650/manuals
+.. _R650 downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r650/drivers
 .. _Support: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r650/research
 .. _iDRAC: https://en.wikipedia.org/wiki/Dell_DRAC
-.. _iDRAC9_manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
+.. _iDRAC9 manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
 
 Booting and BIOS configuration
 ==============================
@@ -186,7 +186,9 @@ The Dell iDRAC9_ (BMC) setup is accessed via the *System Setup* menu item *iDRAC
 * In the *User Configuration* page set the *User 2* (**root**) Administrator user name and change the **password**.
   The Dell iDRAC_ **default password** for *root* is **calvin** and you will be asked to change this at the first login.
 
-  **IMPORTANT:** The iDRAC9_ keyboard layout is **US English**!  Do not use characters that differ from the US layout!
+  .. important::
+
+     The iDRAC9_ keyboard layout is **US English**!  Do not use characters that differ from the US layout!
 
 * Optional: In the *Thermal* page set Thermal: **Maximum Performance**.
 

@@ -20,24 +20,24 @@ Documentation and software
 
 Dell Support_ provides R640_ information:
 
-* R640_manuals_.
-* R640_downloads_.
-* iDRAC9_manuals_.
+* `R640 manuals`_.
+* `R640 downloads`_.
+* `iDRAC9 manuals`_.
 * Dell OpenManage_.
-* Dell Linux_Engineering_ site.
-* Dell Linux_repository_.
-* Dell EMC OpenManage_Ansible_Modules_.
+* Dell `Linux Engineering`_ site.
+* Dell `Linux repository`_.
+* Dell EMC `OpenManage Ansible Modules`_.
 
-.. _R640_manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/manuals
-.. _R640_downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/drivers
+.. _R640 manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/manuals
+.. _R640 downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/drivers
 .. _Support: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/research
 .. _OpenManage: https://www.dell.com/support/article/us/en/04/sln310664/dell-emc-openmanage-systems-management-portfolio-overview?lang=en
-.. _Linux_Engineering: https://linux.dell.com/
-.. _Linux_repository: https://linux.dell.com/repo/hardware/
+.. _Linux Engineering: https://linux.dell.com/
+.. _Linux repository: https://linux.dell.com/repo/hardware/
 .. _iDRAC: https://en.wikipedia.org/wiki/Dell_DRAC
-.. _iDRAC9_manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
-.. _OpenManage_Ansible_Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
-.. _Function_key: https://en.wikipedia.org/wiki/Function_key
+.. _iDRAC9 manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
+.. _OpenManage Ansible Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
+.. _Function key: https://en.wikipedia.org/wiki/Function_key
 
 PERC H330 RAID controller
 =========================
@@ -46,7 +46,7 @@ The R640_ comes with a PERC H330_ RAID controller.
 
 By default the installed disks are unallocated, and you have to configure their usage.
 
-Press the **F2** Function_key_ during start-up to enter the setup menus.
+Press the **F2** `Function key`_ during start-up to enter the setup menus.
 Go to the *Device Settings* menu.
 
 Configure the H330_ via the menu item *Device Settings* and select the RAID controller item:
@@ -113,16 +113,16 @@ NVDIMM Optane persistent memory setup
 =========================================
 
 Note that Intel has discontinued NVDIMM_ Optane persistent memory with recent processor generations
-as described in the Optane_EOL_ page.
+as described in the `Optane EOL`_ page.
 Documentation of NVDIMM_ Optane persistent memory:
 
-* NVDIMM_Wiki_ at kernel.org.
+* `NVDIMM Wiki`_ at kernel.org.
 * `Using NVDIMM persistent memory storage <https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/managing_storage_devices/using-nvdimm-persistent-memory-storage_managing-storage-devices>`_.
 
 Configuration of persistent memory in Dell PowerEdge servers is described in the manual *Dell EMC PMem 200 Series User's Guide* 
 in the `server documentation <https://www.dell.com/support/home/en-uk/product-support/product/poweredge-r750/docs>`_:
 
-* To configure NVDIMM_ 3D_XPoint_ known as *Intel Optane* persistent memory DIMM modules go to the *System BIOS Settings* boot menus.
+* To configure NVDIMM_ `3D XPoint`_ known as *Intel Optane* persistent memory DIMM modules go to the *System BIOS Settings* boot menus.
   Select the menu::
 
     Memory Settings > Persistent Memory > Intel Persistent Memory > Persistent Memory DIMM Configuration
@@ -159,9 +159,9 @@ List namespaces::
 To correlate a namespace to a PMem device, use the ``lsblk`` command.
 
 .. _NVDIMM: https://en.wikipedia.org/wiki/NVDIMM
-.. _NVDIMM_Wiki: https://nvdimm.wiki.kernel.org/
-.. _3D_XPoint: https://en.wikipedia.org/wiki/3D_XPoint
-.. _Optane_EOL: https://www.intel.com/content/www/us/en/support/articles/000057951/memory-and-storage/intel-optane-memory.html
+.. _NVDIMM Wiki: https://nvdimm.wiki.kernel.org/
+.. _3D XPoint: https://en.wikipedia.org/wiki/3D_XPoint
+.. _Optane EOL: https://www.intel.com/content/www/us/en/support/articles/000057951/memory-and-storage/intel-optane-memory.html
 .. _ndctl-create-namespace: https://docs.pmem.io/ndctl-user-guide/ndctl-man-pages/ndctl-create-namespace
 
 Managing NVDIMMs with ipmctl

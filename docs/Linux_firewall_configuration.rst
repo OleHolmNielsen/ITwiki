@@ -6,18 +6,22 @@ Linux firewall and SSH protection configuration
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 The Linux kernel's built-in firewall function (netfilter_ packet filtering framework) is administered by the Linux firewalld_.
 
-.. _iptables: http://en.wikipedia.org/wiki/Iptables
+.. _iptables: https://en.wikipedia.org/wiki/Iptables
 .. _netfilter: https://en.wikipedia.org/wiki/Netfilter
 
 General information about the concept of a firewall_.
 
-.. _firewall: http://en.wikipedia.org/wiki/Firewall_%28computing%29
+.. _firewall: https://en.wikipedia.org/wiki/Firewall_%28computing%29
 
 The documentation on this page includes:
 
-* IP_sets_ for handling large numbers of subnets.
+* `IP sets`_ for handling large numbers of subnets.
   This is useful for special treatment of entire countries or large ISPs, for example, by firewalld_.
 * SSH brute force attacks handled by firewalld_.
 * SSH failed logins causing blacklisting using sshblack_ and firewalld_.
@@ -55,7 +59,7 @@ Whitelisting IP addresses with firewalld
 ----------------------------------------
 
 It is important to be able to whitelist internal IP addresses.
-Insert a firewalld_ direct_rule_ so that any incoming source IP packet (src) from a specific IP subnet gets accepted, for example::
+Insert a firewalld_ `direct rule`_ so that any incoming source IP packet (src) from a specific IP subnet gets accepted, for example::
 
   firewall-cmd --direct --add-rule ipv4 filter INPUT_direct 0 -s 192.168.1.0/24 -j ACCEPT
 
@@ -79,15 +83,15 @@ List the rules by::
 Iptables IP sets and country blocking
 =====================================
 
-IP_sets_ are a framework inside the Linux 2.4.x and 2.6.x kernel which can be used efficiently to create firewall rules for large numbers of IP subnets.
+`IP sets`_ are a framework inside the Linux 2.4.x and 2.6.x kernel which can be used efficiently to create firewall rules for large numbers of IP subnets.
 
 Depending on the type, currently an IP set may store IP addresses, (TCP/UDP) port numbers or IP addresses with MAC addresses in a way, which ensures lightning speed when matching an entry against a set.
-The IP_sets_ can be administered by the ipset_ utility. 
+The `IP sets`_ can be administered by the ipset_ utility. 
 
-.. _IP_sets: http://ipset.netfilter.org/
-.. _ipset: http://ipset.netfilter.org/ipset.man.html
+.. _IP sets: https://ipset.netfilter.org/
+.. _ipset: https://ipset.netfilter.org/ipset.man.html
 
-Install IP_sets_ by::
+Install `IP sets`_ by::
 
   yum install ipset                # RHEL/CentOS 6 and 7
 
@@ -96,14 +100,14 @@ Read the ``man ipset`` manual page.
 Country IP blocks
 -----------------
 
-There are providers of country IP blocks available for download and eventual inclusion into IP_sets_ block lists:
+There are providers of country IP blocks available for download and eventual inclusion into `IP sets`_ block lists:
 
 * `Country IP Blocks <https://www.countryipblocks.net/country_selection.php>`_ (up-to-date service commercially available).
-* `Block Visitors by Country <http://www.ip2location.com/free/visitor-blocker>`_.
+* `Block Visitors by Country <https://www.ip2location.com/free/visitor-blocker>`_.
 * IPdeny_ (contains all country zone files)
 * `freegeoip.net <http://freegeoip.net>`_ is a public REST API for searching geolocation of IP addresses and host names.
 
-.. _IPdeny: http://www.ipdeny.com/ipblocks
+.. _IPdeny: https://www.ipdeny.com/ipblocks
 
 For example,
 the IP blocks for China may start with::
@@ -199,7 +203,7 @@ There is an important problem, however, in CentOS 8.3:
 
 * **Overlapping network ranges in the IPsets causes firewalld failures**.
 
-This is described in Bugzilla_1836571_ *firewalld startup failure: COMMAND_FAILED: 'python-nftables' failed: internal:0:0-0: Error: Could not process rule: File exists* (reported on Fedora FC32).
+This is described in `Bugzilla 1836571`_ *firewalld startup failure: COMMAND_FAILED: 'python-nftables' failed: internal:0:0-0: Error: Could not process rule: File exists* (reported on Fedora FC32).
 See error messages in `Comment 12 <https://bugzilla.redhat.com/show_bug.cgi?id=1836571#c12>`_.
 
 The current status (Dec. 2020) is:
@@ -210,7 +214,7 @@ The current status (Dec. 2020) is:
 
 **Conclusion: Do not (accidentally) use overlapping IPsets in CentOS 8.3.**
 
-.. _Bugzilla_1836571: https://bugzilla.redhat.com/show_bug.cgi?id=1836571
+.. _Bugzilla 1836571: https://bugzilla.redhat.com/show_bug.cgi?id=1836571
 .. _nftables: https://wiki.nftables.org/wiki-nftables/index.php/Main_Page
 
 Aggregate CIDR addresses
@@ -288,11 +292,11 @@ See below for how to start the *ipset service*.
 Using ipset with firewalld (RHEL7/CentOS7 and Fedora)
 -----------------------------------------------------
 
-Insert an firewalld_ direct_rule_ so that any incoming source IP packet (src) gets matched against the set of IP addresses in geoblock::
+Insert an firewalld_ `direct rule`_ so that any incoming source IP packet (src) gets matched against the set of IP addresses in geoblock::
 
   firewall-cmd --direct --add-rule ipv4 filter INPUT_direct 1 -m set --match-set geoblock src -j DROP
 
-.. _direct_rule: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Security_Guide/sec-Using_Firewalls.html#sec-Understanding_the_Direct_Interface
+.. _direct rule: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Security_Guide/sec-Using_Firewalls.html#sec-Understanding_the_Direct_Interface
 
 Here the value *1* is the *priority* of the rule (smaller numbers have higher priority, so 0 is the highest priority).
 
@@ -304,7 +308,7 @@ If testing is OK, you can make this rule permanent::
 
   firewall-cmd --permanent --direct --add-rule ipv4 filter INPUT_direct 1  -m set --match-set geoblock src -j DROP
 
-The file ``/etc/firewalld/direct.xml`` will contain this direct_rule_.
+The file ``/etc/firewalld/direct.xml`` will contain this `direct rule`_.
 
 Blocking SSH brute force attacks with firewalld (RHEL7/CentOS7 and Fedora)
 ==========================================================================
@@ -336,9 +340,11 @@ created using various firewalling tools -- such as iptables_ -- available in mos
 The blacklist is simply a list of source IP addresses that are prohibited from making ssh connections to the protected host. 
 Once a predetermined amount of time has passed, the offending IP address is removed from the blacklist.
 
-**NOTICE:** Since modern RHEL (and clones) as well as Fedora
-use firewalld_ in stead of iptables_, the sshblack_ version 2.8.1 from the web-site **does not work**.
-All ``iptables`` commands in the sshblack_ scripts need to be replaced by similar ``firewall-cmd`` commands.
+.. note::
+
+   Since modern RHEL (and clones) as well as Fedora
+   use firewalld_ in stead of iptables_, the sshblack_ version 2.8.1 from the web-site **does not work**.
+   All ``iptables`` commands in the sshblack_ scripts need to be replaced by similar ``firewall-cmd`` commands.
 
 See also this page `Further Securing OpenSuSE 11.1 Against SSH Script Attacks <https://www.suse.com/communities/conversations/further-securing-opensuse-111-against-ssh-script-attacks/>`_.
 
@@ -349,26 +355,28 @@ Installing and configuring sshblack
 
 Unpack the sshblack_ tar-ball,
 a local copy is here: :download:`sshblackv281.tar.gz <attachments/sshblackv281.tar.gz>`.
-Consult the sshblack_install_ instructions,
+Consult the `sshblack install`_ instructions,
 a local copy is here: :download:`sshblack-install.txt <attachments/sshblack-install.txt>`.
 
-.. _sshblack_install: http://www.pettingers.org/media/sshblack-install.txt
+.. _sshblack install: http://www.pettingers.org/media/sshblack-install.txt
 
 Copy the executable files to a standard executable directory::
 
   cp sshblack.pl bl unbl list unlist /usr/local/sbin/
 
-Configure the ``sshblack.pl`` script, at a minimum define the sshblack_Whitelist_ for your local network by tailoring this line::
+Configure the ``sshblack.pl`` script, at a minimum define the `sshblack Whitelist`_ for your local network by tailoring this line::
 
   my($LOCALNET) = '^(?:127\.0\.0\.1|192\.168\.0)';
 
-.. _sshblack_Whitelist: http://www.pettingers.org/code/sshblack-whitelist.html
+.. _sshblack Whitelist: http://www.pettingers.org/code/sshblack-whitelist.html
 
 For security reasons the sshblack_ *CACHE* should be in a private directory rather than the world-writable volatile directory ``/var/tmp``, for example::
 
   my($CACHE) = '/var/lib/sshblack/ssh-blacklist-pending';
 
-**Note:** The same *CACHE* variable must also be defined in the helper scripts ``list`` and ``unlist``.
+.. note::
+
+   The same *CACHE* variable must also be defined in the helper scripts ``list`` and ``unlist``.
 
 Create the private directory (RHEL/CentOS conventional location)::
 
@@ -394,9 +402,9 @@ To blacklist such IPs add an additional rule::
 
   my($REASONS) = '(Failed password|Failed none|Invalid user|Bye Bye \[preauth\])';
 
-See also the sshblack_config_ page for additional advice.
+See also the `sshblack config`_ page for additional advice.
 
-.. _sshblack_config: http://www.pettingers.org/code/sshblack-config.html
+.. _sshblack config: http://www.pettingers.org/code/sshblack-config.html
 
 sshblack logfiles
 -----------------
@@ -467,7 +475,7 @@ The sshblack_ daemon must be started::
 
   systemctl start sshblack.service
 
-There are some useful sshblack_notes_ explaining some additional useful commands
+There are some useful `sshblack notes`_ explaining some additional useful commands
 (a local copy is here :download:`sshblack-notes.html <attachments/sshblack-notes.html>`):
 
 * list -- manually adds an IP address to the blacklist and modifies the $CACHE file accordingly
@@ -476,7 +484,7 @@ There are some useful sshblack_notes_ explaining some additional useful commands
 * unbl -- a manual UNblacklisting tool (one liner that modifies the iptables_ configuration only)
 * iptables-setup -- a few shell commands to set up the iptables_ chains if you don't want to do it manually.
 
-.. _sshblack_notes: http://www.pettingers.org/code/sshblack-notes.html
+.. _sshblack notes: http://www.pettingers.org/code/sshblack-notes.html
 
 If you want a list of blacklisted IP-addresses, display the ``BLACKLIST`` chain::
 
@@ -513,7 +521,7 @@ In general this is accomplished by this command::
 Summary of RHEL7/CentOS7 and Fedora firewalld settings
 ======================================================
 
-Summarizing the direct_rule_ commands in the above will result in permanent firewalld_ settings in the file ``/etc/firewalld/direct.xml``::
+Summarizing the `direct rule`_ commands in the above will result in permanent firewalld_ settings in the file ``/etc/firewalld/direct.xml``::
 
   <?xml version="1.0" encoding="utf-8"?>
   <direct>

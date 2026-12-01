@@ -6,6 +6,10 @@ Dovecot configuration
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Dovecot_ is an open-source IMAP and POP3 server for Linux/UNIX-like systems.
 
 This page refers mainly to the RHEL/CentOS installation of Dovecot_, versions are:

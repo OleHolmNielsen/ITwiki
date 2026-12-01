@@ -79,9 +79,11 @@ To list or uninstall Extension Packs see the VBoxManage_ extpack_ documentation:
 
 USB devices on the host are enabled as explained in https://www.virtualbox.org/manual/ch03.html#settings-usb.
 
-**Important:** Make sure to add the desktop user to the *vboxusers* group::
+.. important::
 
-  usermod -a -G vboxusers <username>
+   Make sure to add the desktop user to the *vboxusers* group::
+
+     usermod -a -G vboxusers <username>
 
 and check the current groups in another GUI window::
 
@@ -93,10 +95,11 @@ and check the current groups in another GUI window::
 Managing VirtualBox users
 =========================
 
-**Important:** 
-Make sure to add the desktop user to the *vboxusers* group::
+.. important::
 
-  usermod -a -G vboxusers <username>
+   Make sure to add the desktop user to the *vboxusers* group::
+
+     usermod -a -G vboxusers <username>
 
 The user must re-login to become a member of the *vboxusers* UNIX group.
 Then open VirtualBox, go to *Settings->USB* and enable the USB 2.0 controller.

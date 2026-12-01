@@ -6,6 +6,10 @@ IPv6 configuration
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 This page describes how we perform IPv6_ configuration.
 Please see also the accompanying page about :ref:`IPv6_deployment` at the departmental (local network) level.
 
@@ -14,23 +18,23 @@ IPv6 information
 
 Internet Protocol version 6 (IPv6_) is the latest revision of the Internet Protocol (IP), the communications protocol that routes traffic across the Internet. 
 
-.. _IPv6: http://en.wikipedia.org/wiki/Ipv6
+.. _IPv6: https://en.wikipedia.org/wiki/Ipv6
 
-General books about IPv6_ can be searched at `Amazon <http://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Dstripbooks&field-keywords=ipv6>`_.
+General books about IPv6_ can be searched at `Amazon <https://www.amazon.co.uk/s/ref=nb_sb_noss_1?url=search-alias%3Dstripbooks&field-keywords=ipv6>`_.
 
 Internet pages discussing IPv6:
 
 * `Linux IPv6 HOWTO <http://www.tldp.org/HOWTO/Linux+IPv6-HOWTO/>`_
 * `Why is IPv6 Important? <http://technet.microsoft.com/en-us/library/bb726954.aspx>`_ (Microsoft)
 * `IPv6 for Microsoft Windows: Frequently Asked Questions <http://technet.microsoft.com/en-us/network/cc987595.aspx>`_
-* IPv6 `Link-local address <http://en.wikipedia.org/wiki/Link-local_address>`_
+* IPv6 `Link-local address <https://en.wikipedia.org/wiki/Link-local_address>`_
 
 IPv6 addressing
 ---------------
 
 An IPv6_ address consists of exactly 8 *quartets* (i.e., 4 hexadecimal digits) separated by : characters.
 The notation :: signifies one or more quartets containing zeroes (can be used only once in an address).
-Read more about IPv6_addressing_.
+Read more about `IPv6 addressing <IPv6_addressing_>`__.
 
 .. _IPv6_addressing: http://www.ipv6.com/articles/general/IPv6-Addressing.htm
 
@@ -42,7 +46,7 @@ Usually a /64 (64 bits out of 128) subnet is allocated to the departmental level
 Router Advertisements
 ---------------------
 
-In order for IPv6 to function, Router_Advertisement_ (RA) is required by our routers to advertise to hosts on our local network basic information about the IPv6 network prefix and the default gateway address.
+In order for IPv6 to function, `Router Advertisement`_ (RA) is required by our routers to advertise to hosts on our local network basic information about the IPv6 network prefix and the default gateway address.
 RAs are part of the *Neighbor Discovery Protocol* [NDP_][RFC4861_]:
 
 * RA: used by routers to advertise their presence together with various link and Internet parameters.
@@ -52,8 +56,8 @@ RAs are part of the *Neighbor Discovery Protocol* [NDP_][RFC4861_]:
 
 There is a good description of `IPv6 Neighbor Discovery <http://packetlife.net/blog/2008/aug/28/ipv6-neighbor-discovery/>`_.
 
-.. _Router_Advertisement: http://www.networksorcery.com/enp/protocol/icmp/msg9.htm
-.. _NDP: http://en.wikipedia.org/wiki/Neighbor_Discovery_Protocol
+.. _Router Advertisement: http://www.networksorcery.com/enp/protocol/icmp/msg9.htm
+.. _NDP: https://en.wikipedia.org/wiki/Neighbor_Discovery_Protocol
 
 There may be possible security/functionality issues with RAs, see *Rogue IPv6 Router Advertisement Problem Statement* [RFC6104_].
 
@@ -81,7 +85,7 @@ To install Wireshark_ on RPM-based Linux distributions::
 
 (or possibly ``wireshark-gtk+``).
 
-.. _Wireshark: http://www.wireshark.org/
+.. _Wireshark: https://www.wireshark.org/
 
 On Linux hosts you can display the IPv6 routing information by either of these commands::
 
@@ -91,7 +95,7 @@ On Linux hosts you can display the IPv6 routing information by either of these c
 Router Advertisement flags
 ..........................
 
-NDP_ Router_Advertisement_ messages contains several one-bit flags, see *IPv6 Router Advertisement Flags Option* RFC5175_ (section 3).
+NDP_ `Router Advertisement`_ messages contains several one-bit flags, see *IPv6 Router Advertisement Flags Option* RFC5175_ (section 3).
 Of particular relevance are:
 
 * M - **Managed Address Configuration** Flag [RFC4861_] implies the use of DHCPv6_.
@@ -107,10 +111,10 @@ Each prefix has L and A flags:
 * A – **Autonomous** Address Configuration Flag. The prefix can be used for stateless address configuration (SLAAC), see RFC4862_.
 * R – **Router Address** flag.  When set, indicates that the Prefix field contains a complete IP address assigned to the sending router, see RFC6275_.
 
-For further details see IPv6 Router_Advertisements_Deep_Dive_ and Managed-Config-Flag_is_just_a_hint_ (contains Cisco IOS config information).
+For further details see IPv6 `Router Advertisements Deep Dive`_ and `Managed-Config-Flag is just a hint`_ (contains Cisco IOS config information).
 
-.. _Router_Advertisements_Deep_Dive: http://blog.ioshints.info/2012/11/ipv6-router-advertisements-deep-dive.html
-.. _Managed-Config-Flag_is_just_a_hint: http://blog.ioshints.info/2012/01/ipv6-nd-managed-config-flag-is-just.html
+.. _Router Advertisements Deep Dive: http://blog.ioshints.info/2012/11/ipv6-router-advertisements-deep-dive.html
+.. _Managed-Config-Flag is just a hint: http://blog.ioshints.info/2012/01/ipv6-nd-managed-config-flag-is-just.html
 
 IPv4-mapped IPv6 addresses
 --------------------------
@@ -121,9 +125,9 @@ One may see these addresses with the first 96 bits written in the standard IPv6 
 
 For example, ::ffff:192.0.2.128 represents the IPv4 address 192.0.2.128.
 
-See http://en.wikipedia.org/wiki/Ipv6#IPv4-mapped_IPv6_addresses
+See https://en.wikipedia.org/wiki/Ipv6#IPv4-mapped_IPv6_addresses
 
-.. _IPv4: http://en.wikipedia.org/wiki/Ipv4
+.. _IPv4: https://en.wikipedia.org/wiki/Ipv4
 
 DTU IPv6 network
 ================
@@ -157,9 +161,9 @@ This page has *Fix it Solutions* to enable or to disable IPv6 or to selectively 
 IPv6 on Raspberry Pi Raspbian "wheezy"
 ======================================
 
-The Raspberry_pi_ device with Raspbian_ "wheezy" doesn't enable IPv6 by default, but there is a well-known procedure at http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&t=15886.
+The `Raspberry pi`_ device with Raspbian_ "wheezy" doesn't enable IPv6 by default, but there is a well-known procedure at http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&t=15886.
 
-.. _Raspberry_pi: http://en.wikipedia.org/wiki/Raspberry_pi
+.. _Raspberry pi: https://en.wikipedia.org/wiki/Raspberry_pi
 .. _Raspbian: http://www.raspbian.org/
 
 Add the text ``ipv6`` to ``/etc/modules``, then reboot the computer.
@@ -170,12 +174,12 @@ Configuring DHCPv6 client
 -------------------------
 
 The Raspbian_ "wheezy" IPv6 network interface does unfortunately **not** include a DHCPv6 client for dynamically managed addresses.
-A working method for Debian Linux is described in http://www.rjsystems.nl/en/2100-dhcpv6-stateful-autocfg.php
+A working method for Debian Linux is described in https://www.rjsystems.nl/en/2100-dhcpv6-stateful-autocfg.php
 
 This will install the package *wide-dhcpv6-client*, and furthermore some configuration files need to be edited.
-There is a WIDE_DHCPv6_ homepage.
+There is a `WIDE DHCPv6`_ homepage.
 
-.. _WIDE_DHCPv6: http://sourceforge.net/projects/wide-dhcpv6/
+.. _WIDE DHCPv6: http://sourceforge.net/projects/wide-dhcpv6/
 
 IPv6 on RHEL5/CentOS5
 =====================
@@ -230,7 +234,7 @@ DHCPv6_ uses UDP **port number 546** for clients and **port number 547** for ser
 It is required to run a DHCPv6_ server on the local subnet, even if client addresses are auto-configured.
 At a minimum, addresses of IPv6_ DNS recursive resolver servers must be provided to clients by the DHCPv6_ server.
 
-.. _DHCPv6: http://en.wikipedia.org/wiki/DHCPv6
+.. _DHCPv6: https://en.wikipedia.org/wiki/DHCPv6
 
 DHCPv6 address assignment
 -------------------------
@@ -242,8 +246,8 @@ How this happens on various host operating systems is **really confusing** as di
 
 There are some other interesting papers:
 
-* Managed-Config-Flag_is_just_a_hint_.
-* Router_Advertisements_Deep_Dive_.
+* `Managed-Config-Flag is just a hint`_.
+* `Router Advertisements Deep Dive`_.
 
 Probably the correct (or optimal) DHCPv6_ address assignment method must be combined with the following *Router Advertisements* configuration:
 
@@ -273,7 +277,7 @@ DHCPv6 documentation
 
 * `DHCPv6 – a presentation <http://www.nanog.org/meetings/nanog45/presentations/Tuesday/Brzozow_dhcpv6_v7_N45.pdf>`_ by John Jason Brzozowski - very detailed.
 
-* xCat_DHCPv6_management_ (discusses usage of DUID_ and UUID_)
+* `xCat DHCPv6 management`_ (discusses usage of DUID_ and UUID_)
 
 * `IPv6 - Auto Configuration vs DHCPv6 <http://www.ipv6.com/articles/general/Auto-Configuration-vs-DHCPv6.htm>`_ (IPv6.com_ Tech Spotlight).
 
@@ -284,8 +288,8 @@ DHCPv6 documentation
 * `I Don’t Have Any Neighbors – A Deep Dive into DHCPv6, Part 1 <http://www.insinuator.net/2014/10/i-dont-have-any-neighbors-a-deep-dive-into-dhcpv6-part-1/>`_ 
   and `Router Advertisement Options to the Rescue – A Deep Dive into DHCPv6, Part 2 <http://www.insinuator.net/2014/10/router-advertisement-options-to-the-rescue-a-deep-dive-into-dhcpv6-part-2/>`_.
 
-.. _xCat_DHCPv6_management: http://sourceforge.net/apps/mediawiki/xcat/index.php?title=DHCPv6_management
-.. _DHCP_Surprises: http://blog.geoff.co.uk/2011/07/08/dhcpv6-surprises/
+.. _xCat DHCPv6 management: http://sourceforge.net/apps/mediawiki/xcat/index.php?title=DHCPv6_management
+.. _DHCP Surprises: http://blog.geoff.co.uk/2011/07/08/dhcpv6-surprises/
 .. _IPv6.com: http://www.ipv6.com/
 
 Defining documents are in the IETF_ RFCs:
@@ -295,7 +299,7 @@ Defining documents are in the IETF_ RFCs:
   * RFC6355_: Definition of the UUID-Based DHCPv6 Unique Identifier (DUID-UUID)
   * RFC6939_: Client Link-Layer Address Option in DHCPv6 (defining a new DHCPv6 option in 2013).
 
-.. _IETF: http://www.ietf.org/
+.. _IETF: https://www.ietf.org/
 .. _RFC4361: http://tools.ietf.org/html/rfc4361
 .. _RFC6355: http://tools.ietf.org/html/rfc6355
 .. _RFC6939: https://tools.ietf.org/rfc/rfc6939
@@ -311,24 +315,24 @@ DHCPv6 server software
 
 There are several implementations of DHCPv6 servers:
 
-* The ISC_DHCP_ software (see ISC_DHCP_documentation_) is the most widely used open source DHCP implementation on the Internet. 
+* The `ISC DHCP`_ software (see `ISC DHCP documentation`_) is the most widely used open source DHCP implementation on the Internet. 
 
 * The dhcpy6d_ open source server for DHCPv6_. Can use MAC-addresses for client identification.
 
 * The Dibbler_ portable DHCPv6 implementation.
 
-* Discussions about the Microsoft_DHCPv6_ server:
+* Discussions about the `Microsoft DHCPv6`_ server:
 
   * `How to install a DHCP server for IPv6 (DHCPv6) on Windows Server 2008 R2 <http://4sysops.com/archives/how-to-install-a-dhcp-server-for-ipv6-dhcpv6-on-windows-server-2008-r2/>`_
   * `DHCPv6 - Understanding of address configuration in automatic mode and installation of DHCPv6 Server <http://blogs.technet.com/b/teamdhcp/archive/2009/03/03/dhcpv6-understanding-of-address-configuration-in-automatic-mode-and-installation-of-dhcpv6-server.aspx>`_
 
-.. _ISC_DHCP: http://www.isc.org/software/dhcp
-.. _ISC_DHCP_documentation: http://www.isc.org/software/dhcp/documentation
-.. _ISC_DHCP_HowTo: http://www.tldp.org/HOWTO/Linux+IPv6-HOWTO/hints-daemons-isc-dhcp.html
-.. _ISC_DHCP_hints: http://www.tldp.org/HOWTO/Linux+IPv6-HOWTO/hints-daemons-dhcpv6..html
+.. _ISC DHCP: http://www.isc.org/software/dhcp
+.. _ISC DHCP documentation: http://www.isc.org/software/dhcp/documentation
+.. _ISC DHCP HowTo: http://www.tldp.org/HOWTO/Linux+IPv6-HOWTO/hints-daemons-isc-dhcp.html
+.. _ISC DHCP hints: http://www.tldp.org/HOWTO/Linux+IPv6-HOWTO/hints-daemons-dhcpv6..html
 .. _dhcpy6d: http://dhcpy6d.ifw-dresden.de/
 .. _Dibbler: http://klub.com.pl/dhcpv6/
-.. _Microsoft_DHCPv6: http://technet.microsoft.com/en-us/windowsserver/dd448608.aspx
+.. _Microsoft DHCPv6: http://technet.microsoft.com/en-us/windowsserver/dd448608.aspx
 
 DHCPv6 Unique IDentifier (DUID)
 -------------------------------
@@ -336,7 +340,7 @@ DHCPv6 Unique IDentifier (DUID)
 The *DHCP Unique Identifier* (DUID_) is defined by RFC3315_ (section 9).
 It is used by a DHCPv6_ servers and clients as part of the IPv6_ address assignment process.
 
-.. _DUID: http://en.wikipedia.org/wiki/DHCPv6#DHCP_Unique_Identifier
+.. _DUID: https://en.wikipedia.org/wiki/DHCPv6#DHCP_Unique_Identifier
 
 You can no longer simply use the MAC address of an interface to assign a fixed IP address via DHCPv6_. 
 However, you **can use MAC-addresses as client identifiers** if you deploy the dhcpy6d_ open source server for DHCPv6_.
@@ -373,7 +377,7 @@ For example (please note that the ISC dhclient6 stores the DUID_ value in a bina
 From `NetworkManager 0.9.7.997 Released with Minor Fixed <http://thelinuxsite.wordpress.com/2013/02/11/networkmanager-0-9-7-997-released-with-minor-fixed/>`_ (Fedora 18 and onwards)
 the DHCPv6 DUID_ will be generated using the machine identifier file ``/etc/machine-id`` as input, in stead of the *dhclient* DHCPv6 client daemon.
 
-.. _NetworkManager: http://en.wikipedia.org/wiki/NetworkManager
+.. _NetworkManager: https://en.wikipedia.org/wiki/NetworkManager
 
 UUID-Based DHCPv6 Unique Identifier (DUID-UUID)
 ...............................................
@@ -385,7 +389,7 @@ If a long-term stable hardware identifier is required, the DUID_ could be config
   DUID-UUID makes it possible for devices to use UUIDs to identify themselves to DHC servers and vice versa.
   UUIDs are globally unique and readily available on many systems, making them convenient identifiers to leverage within DHCP.
 
-.. _UUID: http://en.wikipedia.org/wiki/Universally_unique_identifier
+.. _UUID: https://en.wikipedia.org/wiki/Universally_unique_identifier
 
 Thus the system's RFC6355_ DUID-UUID value must have a 2-byte value of *4* (i.e., ``0004``) followed by the 32-byte (128-bit) hardware UUID_::
 
@@ -405,10 +409,10 @@ The system's UUID_ can be found by these commands:
   * - ESXi
     - ``vsish -e get /hardware/machineUUID``
 
-The DHCPv6 DUID_ based upon the UUID may be configured as in the examples in xCat_DHCPv6_management_.
+The DHCPv6 DUID_ based upon the UUID may be configured as in the examples in `xCat DHCPv6 management`_.
 
 Intel's Ethernet PXE_ booting uses a GUID_ (a synonym for UUID_) which might be useful for network booting.
-The PXE GUID_/UUID_ is defined in Intel's PXE_specification_ document, 
+The PXE GUID_/UUID_ is defined in Intel's `PXE specification`_ document, 
 and its hexadecimal value is usually displayed next to the Ethernet MAC address on a PC's PXE network boot screen, for example:
 
 .. figure:: attachments/PXE.png
@@ -423,9 +427,9 @@ PXE-booting and GUID/UUID
 The PXElinux_ page explains how the BIOS PXE_ booting uses TFTP to download configuration files.
 The first file name being tried is the value of the GUID_/UUID_, so that PXE_ boot actions can be configured based upon this value.
 
-.. _PXE: http://en.wikipedia.org/wiki/Preboot_Execution_Environment
-.. _PXE_specification: http://download.intel.com/design/archives/wfm/downloads/pxespec.pdf
-.. _GUID: http://en.wikipedia.org/wiki/Globally_Unique_Identifier
+.. _PXE: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
+.. _PXE specification: http://download.intel.com/design/archives/wfm/downloads/pxespec.pdf
+.. _GUID: https://en.wikipedia.org/wiki/Globally_Unique_Identifier
 .. _PXElinux: http://www.syslinux.org/wiki/index.php/Doc/pxelinux
 
 Firewall rules for the DHCPv6 server
@@ -476,17 +480,17 @@ Installation on RHEL7/CentOS7
 Configuring dhcpy6d
 -------------------
 
-Please consult the dhcpy6d_configuration_ page.
+Please consult the `dhcpy6d configuration`_ page.
 The configuration file is ``/etc/dhcpy6d.conf``.
 We have chosen a simple text file ``/etc/dhcpy6d-clients.conf`` for client definitions and a simple SQLite_ database for the DHCP leases.
 
-.. _dhcpy6d_configuration: http://dhcpy6d.ifw-dresden.de/documentation/config/
-.. _SQLite: http://en.wikipedia.org/wiki/SQLite
+.. _dhcpy6d configuration: http://dhcpy6d.ifw-dresden.de/documentation/config/
+.. _SQLite: https://en.wikipedia.org/wiki/SQLite
 
 Starting the dhcpy6d service
 ----------------------------
 
-When you have completed the dhcpy6d_configuration_, add the dhcpy6d_ service:
+When you have completed the `dhcpy6d configuration`_, add the dhcpy6d_ service:
 
 * RHEL7/CentOS7::
 
@@ -500,21 +504,21 @@ When you have completed the dhcpy6d_configuration_, add the dhcpy6d_ service:
 Leases database in dhcpy6d
 --------------------------
 
-The dhcpy6d leases database is described in dhcpy6d_configuration_.
+The dhcpy6d leases database is described in `dhcpy6d configuration`_.
 
 If using an SQLite_ database, its contents can be dumped to stdout by::
 
   sqlite3 /var/lib/dhcpy6d/volatile.sqlite .dump
 
 so that you can view the DHCP leases in the database.
-SQLite_ commands are described in `Command Line Shell For SQLite <http://www.sqlite.org/sqlite.html>`_.
+SQLite_ commands are described in `Command Line Shell For SQLite <https://www.sqlite.org/sqlite.html>`_.
 
 Managing DHCPv6 clients with the ISC DHCPv6 server
 --------------------------------------------------
 
 In many organizations the ability to identify client computers on the network will be required for IT security reasons.
 Therefore we want to restrict our DHCP servers so that they grant addresses only to registered and authorized client computers.
-In the ISC_DHCP_ server this is done in the configuration file (see ``man dhcpd.conf``) by::
+In the `ISC DHCP`_ server this is done in the configuration file (see ``man dhcpd.conf``) by::
 
   deny unknown-clients;
 

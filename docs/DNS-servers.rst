@@ -12,15 +12,17 @@ DNS server configuration files
 The DNS configuration files are:
 
 * Named configuration file ``/var/named/chroot/etc/named.conf`` (soft-linked as ``/etc/named.conf``).
-* Domain `DNS zone files <http://en.wikipedia.org/wiki/Zone_file>`_ for each domain are located
+* Domain `DNS zone files <https://en.wikipedia.org/wiki/Zone_file>`_ for each domain are located
   in ``/var/named/chroot/var/named/`` (soft-linked as ``/etc/named/``).
 
-  `Reverse-DNS <http://en.wikipedia.org/wiki/Reverse_DNS_lookup>`_ is the lookup of IP-addresses to DNS-names, configured in the files ``*.in-addr.arpa``.
+  `Reverse-DNS <https://en.wikipedia.org/wiki/Reverse_DNS_lookup>`_ is the lookup of IP-addresses to DNS-names, configured in the files ``*.in-addr.arpa``.
 
 DNS serial number and Time-To-Live (TTL)
 ----------------------------------------
 
-In each DNS zone file there is a DNS serial number and *Time-To-Live* (TTL) listed at the top, for example::
+In each DNS zone file there is a DNS serial number and *Time-To-Live* (TTL) listed at the top, for example:
+
+.. code-block:: none
 
   $TTL 86400
   @ IN SOA      XXX.fysik.dtu.dk. postmaster.fysik.dtu.dk. (
@@ -151,7 +153,7 @@ To make a server a DNS cache server, install this RPM package::
 DNS root servers
 =================
 
-The ``/etc/named.conf`` file on caching DNS servers refers to the `DNS root servers <http://en.wikipedia.org/wiki/Root_nameserver>`_ which are static servers for the *Domain Name System's* root zone. 
+The ``/etc/named.conf`` file on caching DNS servers refers to the `DNS root servers <https://en.wikipedia.org/wiki/Root_nameserver>`_ which are static servers for the *Domain Name System's* root zone. 
 Download the up-to-date root server file from ftp://ftp.internic.net/domain/named.root
 
 On RHEL/CentOS the RPM package *caching-nameserver* contains this file as ``/var/named/chroot/var/named/named.ca``.

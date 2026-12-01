@@ -6,6 +6,10 @@ Applications on RHEL and clones
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 .. _EPEL: https://fedoraproject.org/wiki/EPEL
 
 Google Chrome browser
@@ -26,17 +30,19 @@ and then do::
 
   yum install google-chrome-stable
 
-**Warning:** If the user's home directory is NFS mounted, Chrome may fail to start with a message like::
+.. warning::
 
-  Failed to create /home/XXX/.pki/nssdb directory.
+   If the user's home directory is NFS mounted, Chrome may fail to start with a message like::
 
-This is due to SE:ref:`Linux`, see https://bugzilla.redhat.com/show_bug.cgi?id=1184848.
+     Failed to create /home/XXX/.pki/nssdb directory.
+
+This is due to SELinux, see https://bugzilla.redhat.com/show_bug.cgi?id=1184848.
 Solution is unknown (except to set SELinux to permissive).'
 
 Google Authenticator for Linux (MFA)
 =============================================================
 
-Google_Authenticator_ provides a two-step authentication procedure using one-time passcodes (OTP_). 
+`Google Authenticator`_ provides a two-step authentication procedure using one-time passcodes (OTP_). 
 The OTP_ generator application is available for iOS, Android and Blackberry. 
 Similar to S/KEY Authentication the authentication mechanism integrates into the Linux PAM system. 
 
@@ -107,7 +113,7 @@ Then edit your ``/etc/pam.d/sshd`` and add the line at the top::
   #%PAM-1.0
   auth [success=1 default=ignore] pam_access.so accessfile=/etc/security/access-local.conf
 
-.. _Google_Authenticator: https://github.com/google/google-authenticator
+.. _Google Authenticator: https://github.com/google/google-authenticator
 .. _OTP: https://en.wikipedia.org/wiki/One-time_password
 .. _TOTP: https://en.wikipedia.org/wiki/Time-based_One-Time_Password
 .. _RFC6238: https://datatracker.ietf.org/doc/html/rfc6238
@@ -137,7 +143,7 @@ Desktop PCs and workstations which have an NVIDIA graphics card should have driv
 
     dnf install gcc kernel-devel kernel-headers
 
-  Disable SE:ref:`Linux` in ``/etc/selinux/config``::
+  Disable SELinux in ``/etc/selinux/config``::
 
     SELINUX=permissive
 
@@ -197,7 +203,9 @@ See instructions in:
 NVIDIA GPUs
 ==============
 
-**Note:** Desktop PCs and workstations should be installed as shown in the above section.
+.. note::
+
+   Desktop PCs and workstations should be installed as shown in the above section.
 
 Install prerequisites from EPEL_::
 
@@ -255,7 +263,7 @@ CUDA
 ----
 
 The CUDA_ toolkit can be downloaded from https://developer.nvidia.com/cuda-downloads.
-There is an installation guide at http://docs.nvidia.com/cuda/cuda-installation-guide-linux
+There is an installation guide at https://docs.nvidia.com/cuda/cuda-installation-guide-linux
 
 Download the repo file and install the CUDA_ tools::
 
@@ -339,7 +347,7 @@ VLC media player
 ==============--
 
 VLC_ media player for Red Hat Enterprise Linux is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. 
-Installation requires EPEL_ and RPM_Fusion_ repositories.
+Installation requires EPEL_ and `RPM Fusion`_ repositories.
 
 .. _VLC: https://www.videolan.org/vlc/download-redhat.html
-.. _RPM_Fusion: https://rpmfusion.org/Configuration/
+.. _RPM Fusion: https://rpmfusion.org/Configuration/

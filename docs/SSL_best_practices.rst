@@ -12,17 +12,17 @@ Introduction
 Configuring web servers to use TLS_ (SSL_) securely is a fairly difficult problem given the currently known security holes in old encryption methods and the plethora of encryption ciphers available.
 This page collects some configuration information for Apache_ web servers in particular, however, some links contain information about other web servers as well.
 
-.. _SSLv2: http://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0.2C_2.0_and_3.0
-.. _SSLv3: http://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0.2C_2.0_and_3.0
-.. _Apache: http://httpd.apache.org/
+.. _SSLv2: https://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0.2C_2.0_and_3.0
+.. _SSLv3: https://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0.2C_2.0_and_3.0
+.. _Apache: https://httpd.apache.org/
 
 Transport Layer Security
 ========================
 
 *Transport Layer Security* (TLS_) and its predecessor, *Secure Sockets Layer* (SSL_), are cryptographic protocols designed to provide communication security over the Internet.
 
-In the most secure web servers, only the latest TLS_1.2_ should be used.
-However, for compatibility with old web clients (*Internet Explorer* on Windows XP and Vista, for example) the older TLS_1.1_ or even TLS_1.0_ may have to be allowed.
+In the most secure web servers, only the latest `TLS 1.2`_ should be used.
+However, for compatibility with old web clients (*Internet Explorer* on Windows XP and Vista, for example) the older `TLS 1.1`_ or even `TLS 1.0`_ may have to be allowed.
 
 SSLv2 and SSLv3 MUST NOT be used
 --------------------------------
@@ -31,11 +31,11 @@ The obsolete protocol SSLv2_ **MUST NOT be used**, see:
 
 * IETF: Official deprecation of SSLv2_: `Prohibiting Secure Sockets Layer (SSL) Version 2.0 <http://tools.ietf.org/html/rfc6176>`_ (RFC6176).
 
-.. _TLS: http://en.wikipedia.org/wiki/Transport_Layer_Security
-.. _SSL: http://en.wikipedia.org/wiki/Transport_Layer_Security
-.. _TLS_1.0: http://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.0
-.. _TLS_1.1: http://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.1
-.. _TLS_1.2: http://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.2
+.. _TLS: https://en.wikipedia.org/wiki/Transport_Layer_Security
+.. _SSL: https://en.wikipedia.org/wiki/Transport_Layer_Security
+.. _TLS 1.0: https://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.0
+.. _TLS 1.1: https://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.1
+.. _TLS 1.2: https://en.wikipedia.org/wiki/Transport_Layer_Security#TLS_1.2
 
 The insecure protocol SSLv3_ **MUST NOT be used**, see:
 
@@ -58,17 +58,17 @@ SSL Cipher Suite configuration
 The SSLCipherSuite_ (*Cipher Suite available for negotiation in SSL handshake*) configuration is really complicated.
 Very important recommendations for a number of different web servers are in:
 
-* Server_Side_TLS_
+* `Server Side TLS`_
 * tls-ssl-cipher-hardening_
 
-.. _Server_Side_TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
-.. _tls-ssl-cipher-hardening: http://www.acunetix.com/blog/articles/tls-ssl-cipher-hardening/
+.. _Server Side TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
+.. _tls-ssl-cipher-hardening: https://www.acunetix.com/blog/articles/tls-ssl-cipher-hardening/
 
 In fact, one may generate an appropriate SSL_ configuration (including SSLCipherSuite_ for Apache_) in the page:
 
 * https://mozilla.github.io/server-side-tls/ssl-config-generator/
 
-.. _SSLCipherSuite: http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslciphersuite
+.. _SSLCipherSuite: https://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslciphersuite
 
 Configuring SSL and TLS in browsers
 -----------------------------------
@@ -88,8 +88,8 @@ Linux configuration files
 The RHEL_/CentOS_ default Apache_ config files are in ``/etc/httpd/conf.d/``.
 Apache_ loads config files in alphanumeric order, so file names starting with digits will be read first.
 
-.. _RHEL: http://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
-.. _CentOS: http://www.centos.org
+.. _RHEL: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
+.. _CentOS: https://www.centos.org
 
 Apache ssl.conf file
 --------------------
@@ -117,15 +117,15 @@ Apache_ v2.2 documentation:
 * SSLProtocol_  control the SSL protocol flavors mod_ssl should use when establishing its server environment.
 * SSLHonorCipherOrder_ server's cipher preference order in stead of client's order.
 
-.. _SSLEngine: http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslengine
-.. _SSLProtocol: http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslprotocol
-.. _SSLHonorCipherOrder: http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslhonorcipherorder
+.. _SSLEngine: https://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslengine
+.. _SSLProtocol: https://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslprotocol
+.. _SSLHonorCipherOrder: https://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslhonorcipherorder
 
 It is necessary to disable TLS 1.0 SSLCompression_ to avoid CRIME_ attacks, and in Apache_ 2.2.24 and above one must configure::
 
   SSLCompression off
 
-.. _SSLCompression: http://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslcompression
+.. _SSLCompression: https://httpd.apache.org/docs/2.2/mod/mod_ssl.html#sslcompression
 .. _CRIME: http://www.acunetix.com/vulnerabilities/vulnerability/CRIME_SSL_TLS_attack/
 
 Testing SSL security

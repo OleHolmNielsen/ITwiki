@@ -13,42 +13,42 @@ Getting started with Ansible
 
 Tutorials on Ansible_:
 
-* Getting_started_ tutorial and Installation_Guide_.
+* `Getting started`_ tutorial and `Installation Guide`_.
 * Server World: https://www.server-world.info/en/note?os=CentOS_7&p=ansible&f=1
 * An Ansible Tutorial: https://serversforhackers.com/c/an-ansible-tutorial
-* Ansible_blog_
+* `Ansible blog`_
 * `Introduction To Ad-Hoc Commands <http://docs.ansible.com/ansible/latest/intro_adhoc.html>`_.
 * `How to Use Ansible: A Reference Guide <https://www.digitalocean.com/community/cheatsheets/how-to-use-ansible-cheat-sheet-guide>`_.
 
 Further documentation:
 
 * Glossary_ of term definitions used elsewhere in the Ansible_ documentation.
-* Best_practices_.
-* YAML_Syntax_ for playbooks etc.
+* `Best practices`_.
+* `YAML Syntax`_ for playbooks etc.
 
 .. _Glossary: http://docs.ansible.com/ansible/latest/glossary.html
-.. _Best_practices: http://docs.ansible.com/ansible/latest/playbooks_best_practices.html
-.. _YAML_Syntax: http://docs.ansible.com/ansible/latest/YAMLSyntax.html
-.. _Ansible_blog: https://www.ansible.com/blog
+.. _Best practices: http://docs.ansible.com/ansible/latest/playbooks_best_practices.html
+.. _YAML Syntax: http://docs.ansible.com/ansible/latest/YAMLSyntax.html
+.. _Ansible blog: https://www.ansible.com/blog
 
-There is an Ansible_github_ repository.
+There is an `Ansible github`_ repository.
 
 .. _Ansible: https://www.ansible.com/
-.. _Getting_started: https://docs.ansible.com/ansible/latest/getting_started/index.html
-.. _Installation_Guide: https://docs.ansible.com/ansible/2.9/installation_guide/intro_installation.html
-.. _Ansible_github: https://github.com/ansible/
+.. _Getting started: https://docs.ansible.com/ansible/latest/getting_started/index.html
+.. _Installation Guide: https://docs.ansible.com/ansible/2.9/installation_guide/intro_installation.html
+.. _Ansible github: https://github.com/ansible/
 
 Inventory
 ---------
 
 Ansible_ works against multiple systems in your infrastructure at the same time. 
-It does this by selecting portions of systems listed in Ansible_’s inventory_file_, which defaults to being saved in the location::
+It does this by selecting portions of systems listed in Ansible_’s `inventory file`_, which defaults to being saved in the location::
 
   /etc/ansible/hosts
 
 You can specify a different inventory file using the ``-i <path>`` option on the command line.
 
-.. _inventory_file: http://docs.ansible.com/ansible/latest/intro_inventory.html
+.. _inventory file: http://docs.ansible.com/ansible/latest/intro_inventory.html
 
 Modules
 -------
@@ -174,7 +174,7 @@ Setting up the Ansible server
 Configuration file
 ------------------
 
-The Ansible_ configuration_file_ is ``/etc/ansible/ansible.cfg``.
+The Ansible_ `configuration file <configuration_file_>`__ is ``/etc/ansible/ansible.cfg``.
 
 .. _configuration_file: http://docs.ansible.com/ansible/intro_configuration.html
 
@@ -292,7 +292,7 @@ Playbook error handlers
 -----------------------
 
 Sometimes you want to ignore the **changed** status of a task.
-Use the Playbook_error_handlers_ for Overriding The Changed Result::
+Use the `Playbook error handlers <Playbook_error_handlers_>`__ for Overriding The Changed Result::
 
   # this will never report 'changed' status
   - shell: wall 'beep'

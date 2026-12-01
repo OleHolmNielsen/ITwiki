@@ -21,17 +21,17 @@ This page contains information about Lenovo servers and racks deployed in our cl
 
 Lenovo product pages:
 
-* Lenovo_rack_ cabinet solutions.
-* Lenovo_PDU_ power distribution units.
-* Lenovo_Neptune_ liquid cooling technology.
-* Lenovo_EveryScale_ framework for data center solutions (formerly *Lenovo Scalable Infrastructure* or LeSI).
-  See also Lenovo EveryScale_Best_Recipes_.
+* `Lenovo rack`_ cabinet solutions.
+* `Lenovo PDU`_ power distribution units.
+* `Lenovo Neptune`_ liquid cooling technology.
+* `Lenovo EveryScale`_ framework for data center solutions (formerly *Lenovo Scalable Infrastructure* or LeSI).
+  See also Lenovo `EveryScale Best Recipes`_.
 
-.. _Lenovo_rack: https://lenovopress.lenovo.com/lp1287-lenovo-rack-cabinet-reference#availability=Available
-.. _Lenovo_PDU: https://lenovopress.lenovo.com/lp1556-lenovo-1u-switched-monitored-3-phase-pdu
-.. _Lenovo_EveryScale: https://lenovopress.lenovo.com/lp0900-lenovo-everyscale-lesi
-.. _Lenovo_Neptune: https://www.lenovo.com/us/en/servers-storage/neptune/
-.. _EveryScale_Best_Recipes: https://support.lenovo.com/us/en/solutions/HT510136
+.. _Lenovo rack: https://lenovopress.lenovo.com/lp1287-lenovo-rack-cabinet-reference#availability=Available
+.. _Lenovo PDU: https://lenovopress.lenovo.com/lp1556-lenovo-1u-switched-monitored-3-phase-pdu
+.. _Lenovo EveryScale: https://lenovopress.lenovo.com/lp0900-lenovo-everyscale-lesi
+.. _Lenovo Neptune: https://www.lenovo.com/us/en/servers-storage/neptune/
+.. _EveryScale Best Recipes: https://support.lenovo.com/us/en/solutions/HT510136
 
 Lenovo firmware and software download pages:
 
@@ -55,7 +55,7 @@ You can also print the system information by these Linux commands::
   dmidecode -s system-serial-number
   dmidecode -s bios-version
 
-Go to the Data_Center_Support_ page and click on the ``Servers`` tile and select your server model:
+Go to the `Data Center Support`_ page and click on the ``Servers`` tile and select your server model:
 
 * Select series: ``ThinkSystem``.
 * Select subseries and search for the ``system product name``.
@@ -63,7 +63,7 @@ Go to the Data_Center_Support_ page and click on the ``Servers`` tile and select
 
 Alternatively, just type in the ``System serial number`` in the search bar.
 
-* The Data_Center_Support_ page including download pages.
+* The `Data Center Support`_ page including download pages.
 * Firmware `Best practices <https://lenovopress.lenovo.com/lp0656-lenovo-thinksystem-firmware-and-driver-update-best-practices>`_.
 
-.. _Data_Center_Support: https://datacentersupport.lenovo.com/us/en
+.. _Data Center Support: https://datacentersupport.lenovo.com/us/en

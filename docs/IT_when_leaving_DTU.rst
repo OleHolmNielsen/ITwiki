@@ -14,7 +14,7 @@ DTUbasen and what it means to you
 =================================
 
 The IT-management of people at DTU is governed by the DTUbasen_ personnel database.
-See also this page on Identity_Management_ (in Danish only).
+See also this page on `Identity Management`_ (in Danish only).
 
 By logging in to DTUbasen_ you can view your own personnel data.
 
@@ -29,7 +29,7 @@ A Profile may have a status of *Active* or *Deactivated*, as defined by the Prof
 
 .. _DTUbasen: https://www.dtubasen.dtu.dk/
 .. _Inside: https://www.inside.dtu.dk/
-.. _Identity_Management: https://www.inside.dtu.dk/da/medarbejder/it-og-telefoni/it-support-og-kontakt/it-systemer-og-vaerktoejer/it-systemer-ait/dtubasen
+.. _Identity Management: https://www.inside.dtu.dk/da/medarbejder/it-og-telefoni/it-support-og-kontakt/it-systemer-og-vaerktoejer/it-systemer-ait/dtubasen
 
 Requirement of an active Profile
 --------------------------------

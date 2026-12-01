@@ -31,7 +31,9 @@ Sendmail listening on port 587
 Roaming SMTP clients may often be blocked from sending mail on the usual port 25, which ISPs block for reasons of spam control.
 
 A solution of this problem is to have the SMTP AUTH session connect to the SMTP server at another port in addition to port 25.
-This is described in the RHEL file ``/etc/mail/sendmail.mc``::
+This is described in the RHEL file ``/etc/mail/sendmail.mc``:
+
+.. code-block:: none
 
   dnl # The following causes sendmail to additionally listen to port 587 for
   dnl # mail from MUAs that authenticate. Roaming users who can't reach their
@@ -41,7 +43,9 @@ This is described in the RHEL file ``/etc/mail/sendmail.mc``::
   DAEMON_OPTIONS(`Port=submission, Name=MSA, M=Ea')dnl
 
 **But**, this configuration will make the server **only** listen on port 587 and **not** on port 25 !
-You can add port 25 in addition to port 587 by adding also these lines::
+You can add port 25 in addition to port 587 by adding also these lines:
+
+.. code-block:: none
 
   dnl # This line will add the usual port 25 as well
   DAEMON_OPTIONS(`Port=smtp, Name=MTA')dnl
@@ -52,7 +56,7 @@ The port names *smtp* and *submission* are defined in the ``/etc/services`` file
 
 Do a ``make`` and restart the sendmail daemon.
 The Sendmail configuration option is explained in this page:
-http://www.sendmail.org/~gshapiro/8.10.Training/DaemonPortOptions.html
+https://www.sendmail.org/~gshapiro/8.10.Training/DaemonPortOptions.html
 
 We must also make sure that port 587 is open in the DTU router filters (firewall).
 
@@ -66,8 +70,8 @@ Sendmail with SSL
 Delivery of mail using the SMTP protocol with the Sendmail mail-server software can be authenticated and encrypted with SSL.
 There is an excellent guide `Using SMTP AUTH and STARTTLS with sendmail <http://www.joreybump.com/code/howto/smtpauth.html>`_
 which is much easier to use than the authoritative pages on 
-`Sendmail AUTH <http://www.sendmail.org/~ca/email/auth.html>`_
-and `Sendmail STARTTLS <http://www.sendmail.org/~ca/email/starttls.html>`_.
+`Sendmail AUTH <https://www.sendmail.org/~ca/email/auth.html>`_
+and `Sendmail STARTTLS <https://www.sendmail.org/~ca/email/starttls.html>`_.
 
 Even though the procedure shown below works correctly for SMTP AUTH and STARTTLS, please beware of these issues:
 
@@ -139,7 +143,7 @@ Configure SASL authentication
 The SMTP AUTH service requires SASL authentication to be available.
 
 Simple Authentication and Security Layer (SASL) is a framework for authentication and data security in Internet protocols, see
-`Simple_Authentication_and_Security_Layer <http://en.wikipedia.org/wiki/Simple_Authentication_and_Security_Layer>`_.
+`Simple_Authentication_and_Security_Layer <https://en.wikipedia.org/wiki/Simple_Authentication_and_Security_Layer>`_.
 
 Configure the SASL authentication daemon to run when the server boots, then start it::
 

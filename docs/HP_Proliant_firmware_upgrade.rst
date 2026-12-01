@@ -70,7 +70,7 @@ The correct script programming would replace the above line by::
 
 (yes, it's that simple!).
 
-.. _bash: http://en.wikipedia.org/wiki/Bash
+.. _bash: https://en.wikipedia.org/wiki/Bash
 
 LO100 firmware upgrade
 ======================

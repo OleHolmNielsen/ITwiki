@@ -16,11 +16,11 @@ Documentation and software
 ==========================
 
 * `Lenovo XClarity Administrator Product Guide <https://lenovopress.lenovo.com/tips1200-lenovo-xclarity-administrator>`_.
-* Lenovo XClarity Essentials OneCLI_ and OneCLI_User_Guide_.
+* Lenovo XClarity Essentials OneCLI_ and `OneCLI User Guide`_.
 * `Lenovo XClarity Provisioning Manager <https://sysmgt.lenovofiles.com/help/index.jsp?topic=%2Flxpm_frontend%2Flxpm_product_page.html&cp=7>`_.
 
 .. _OneCLI: https://support.lenovo.com/us/en/solutions/ht116433-lenovo-xclarity-essentials-onecli-onecli
-.. _OneCLI_User_Guide: https://pubs.lenovo.com/lxce-onecli/onecli_bk.pdf
+.. _OneCLI User Guide: https://pubs.lenovo.com/lxce-onecli/onecli_bk.pdf
 
 Lenovo XClarity Essentials Bootable Media Creator (BoMC)
 ===========================================================
@@ -58,9 +58,11 @@ Press the *Export* button and the file will be stored in your ``$HOME/Downloads/
 Then upload the file to the `Lenovo Upload page <https://logupload.lenovo.com/>`_.
 You must enter the case number (3000xxxx).
 
-**Note:** Browsers on Linux (Firefox, Chrome) may refuse this web page with a
-`Secure Connection Failed error page <https://support.mozilla.org/en-US/kb/secure-connection-failed-firefox-did-not-connect>`_.
-We currently do not have a workaround for this issue.
+.. note::
+
+   Browsers on Linux (Firefox, Chrome) may refuse this web page with a
+   `Secure Connection Failed error page <https://support.mozilla.org/en-US/kb/secure-connection-failed-firefox-did-not-connect>`_.
+   We currently do not have a workaround for this issue.
 
 Lenovo has a `Repair status <https://support.lenovo.com/us/en/repairstatus>`_ page.
 
@@ -97,7 +99,7 @@ firmware and device driver updates.
 
 Download the ``lnvgy_utl_lxcer_onecli02d-5.3.0_linux_indiv`` RPM file from the OneCLI_ page and install it.
 This will create a soft-link ``/usr/bin/onecli`` to the OneCLI_ command.
-There is a OneCLI_User_Guide_ and you may read the online help::
+There is a `OneCLI User Guide`_ and you may read the online help::
 
   onecli help
 
@@ -144,7 +146,7 @@ Power management can be done locally or Out-of-band_, see the options::
 
   onecli ospower help
 
-A node Virtual_Reseat_ power cycling can be done (Out-of-band_ is recommended :-) with::
+A node `Virtual Reseat`_ power cycling can be done (Out-of-band_ is recommended :-) with::
 
   onecli ospower acpower
 
@@ -175,7 +177,7 @@ Enable promoting the primary BMC firmware to the backup firmware::
   onecli config set IMM.BackupAutoPromote Enabled
 
 .. _Out-of-band: https://en.wikipedia.org/wiki/Out-of-band_management
-.. _Virtual_Reseat: https://pubs.lenovo.com/mgt_tools_smm2/c_chassis_front_overview
+.. _Virtual Reseat: https://pubs.lenovo.com/mgt_tools_smm2/c_chassis_front_overview
 .. _IPMI: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface
 .. _LAN: https://en.wikipedia.org/wiki/Local_area_network
 .. _ipmilan: https://pubs.lenovo.com/lxce-onecli/misc_portctrl_ipmilan_command
@@ -198,16 +200,20 @@ A summary output will be printed and a log file created, for example::
 
 If any settings failed replicating, you should look for the reason in the log file.
 
-**Important**: Use the ``onecli config restore`` command **only** to restore previous settings on the **same** server.
+.. important::
+
+   Use the ``onecli config restore`` command **only** to restore previous settings on the **same** server.
 
 The parameters which **cannot be replicated** may be printed by the command::
 
   onecli config show noreplicate
 
-**Notice:** The **IPMI over LAN** configuration explained above **cannot** be replicated!
-You must set this parameter manually by::
+.. note::
 
-  onecli misc portctrl ipmilan on
+   The **IPMI over LAN** configuration explained above **cannot** be replicated!
+   You must set this parameter manually by::
+
+     onecli misc portctrl ipmilan on
 
 Edit the XCC system configuration file
 .......................................
@@ -272,13 +278,13 @@ The server's firmware versions can be displayed by::
 
 This command must be executed Out-of-band_ because OneCLI_ refuses to work locally on non-supported OSes (bug discovered August 2024).
 
-Updating a single firmware file on a single server can be performed with OneCLI_, but no working examples have been found in the OneCLI_User_Guide_.
+Updating a single firmware file on a single server can be performed with OneCLI_, but no working examples have been found in the `OneCLI User Guide`_.
 However, we have tested these procedures successfully:
 
 V3/V4 server firmware updates
 ..............................
 
-In case the firmware is delivered from Data_Center_Support_ as a ZIP_ archive (for V3 and V4servers):
+In case the firmware is delivered from `Data Center Support`_ as a ZIP_ archive (for V3 and V4servers):
 
 1. Unpack the firmware payload ZIP_ file in a dedicated directory (example `XCC` firmware file `lnvgy_fw_xcc_qgx330d-5.10_anyos_comp.zip`)::
 
@@ -298,7 +304,7 @@ V2 server firmware updates
 
 In case the firmware is delivered only as a Lenovo-special compressed ``.uxz`` file (for V2 servers):
 
-1. Download **both** the firmware payload ``.uxz`` file as well as the accompanying ``.xml`` file from Data_Center_Support_.
+1. Download **both** the firmware payload ``.uxz`` file as well as the accompanying ``.xml`` file from `Data Center Support`_.
 
 2. Copy the firmware payload ``.uxz`` and the ``.xml`` file to a dedicated directory, for example::
 
@@ -338,7 +344,7 @@ See also:
 * *Lenovo XClarity Administrator Quick Start Guide* `Updating firmware and software <https://sysmgt.lenovofiles.com/help/topic/com.lenovo.lxca.doc/lxca_qsg_update_sw_fw.pdf>`_.
 
 .. _ZIP: https://en.wikipedia.org/wiki/ZIP_(file_format)
-.. _Data_Center_Support: https://datacentersupport.lenovo.com/us/en
+.. _Data Center Support: https://datacentersupport.lenovo.com/us/en
 
 XCC CLI access using SSH
 ==========================
@@ -364,7 +370,7 @@ To display Vital Product Data::
 XCC Effortless Reset
 ========================
 
-It is possible to reset the system to factory default settings with the XCC Effortless_Reset_ tool 
+It is possible to reset the system to factory default settings with the XCC `Effortless Reset`_ tool 
 which is available in the *F1 Setup* console window.
 You can select one or more resets from the list:
 
@@ -374,4 +380,4 @@ You can select one or more resets from the list:
 
 3. To reset the credentials and networking of UEFI, BMC, TPM, and CMOS to factory default settings, select **Reset all system to factory default, including credentials and networking**.
 
-.. _Effortless_Reset: https://pubs.lenovo.com/lxpm-v3/effortless_reset
+.. _Effortless Reset: https://pubs.lenovo.com/lxpm-v3/effortless_reset

@@ -22,7 +22,7 @@ Disks over 2 TB with GPT
 If the machine's boot disk is 2 TB or larger, it will have a *GUID Partition Table* (GPT_).
 BIOS based machines will in this case require an extra biosboot_ partition, see https://lists.centos.org/pipermail/centos/2016-August/160561.html
 
-In the Kickstart_file_ you may define an extra first partition::
+In the `Kickstart file`_ you may define an extra first partition::
 
   part biosboot --fstype=biosboot --size=1
 
@@ -37,9 +37,9 @@ The ``--add-boot`` creates a separate ``/boot`` partition, so you should **not**
 
 .. _GPT: https://en.wikipedia.org/wiki/GUID_Partition_Table
 .. _biosboot: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/sect-disk-partitioning-setup-x86.html
-.. _reqpart: http://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#reqpart
+.. _reqpart: https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#reqpart
 .. _Kickstart: https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#chapter-1-introduction
-.. _Kickstart_file: https://anaconda-installer.readthedocs.io/en/latest/kickstart.html
+.. _Kickstart file: https://anaconda-installer.readthedocs.io/en/latest/kickstart.html
 
 Automatic installation
 ===========================
@@ -64,13 +64,13 @@ Do not forget to restart the service::
 
 The installation is performed by PXE_ booting the computer.
 This means the DHCP_ server needs to assign a well known ip address to the machine.
-You can make a copy of a skeleton host entry in the the ``dhcpd.conf`` and add the unknown MAC_address_ to this entry.
+You can make a copy of a skeleton host entry in the the ``dhcpd.conf`` and add the unknown `MAC address`_ to this entry.
 Please put the entries in alphabetical order. Do not forget to::
 
   systemctl restart dhcpd
 
 .. _DHCP: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
-.. _MAC_address: https://en.wikipedia.org/wiki/MAC_address
+.. _MAC address: https://en.wikipedia.org/wiki/MAC_address
 
 Installation procedure
 ============================
@@ -130,8 +130,8 @@ You may wish to install some packages from EPEL_::
 RPM Fusion repository
 ---------------------
 
-Some RPMs are not in CentOS or EPEL, so you can enable the RPM_Fusion_ repository::
+Some RPMs are not in CentOS or EPEL, so you can enable the `RPM Fusion`_ repository::
 
   yum install https://download1.rpmfusion.org/free/el/rpmfusion-free-release-7.noarch.rpm
 
-.. _RPM_Fusion: https://rpmfusion.org/Configuration/
+.. _RPM Fusion: https://rpmfusion.org/Configuration/

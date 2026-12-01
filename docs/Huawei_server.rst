@@ -15,43 +15,43 @@ XH620 V3 server
 ---------------
 
 * XH620_ product information.From
-* XH620_Documentation_.
-* XH620_Downloads_.
+* `XH620 Documentation`_.
+* `XH620 Downloads`_.
 * iBMC_ management processor.
 
-.. _XH620_Documentation: http://support.huawei.com/enterprise/productNewOffering?idAbsPath=7919749|9856522|21782478|21149952|21456501&pid=21456501&tab=doc&docType=DOCTYPE0&productname=XH620%20V3
-.. _XH620_Downloads: http://support.huawei.com/enterprise/en/server/xh620-v3-pid-21456501/software
+.. _XH620 Documentation: http://support.huawei.com/enterprise/productNewOffering?idAbsPath=7919749|9856522|21782478|21149952|21456501&pid=21456501&tab=doc&docType=DOCTYPE0&productname=XH620%20V3
+.. _XH620 Downloads: http://support.huawei.com/enterprise/en/server/xh620-v3-pid-21456501/software
 .. _XH620: http://e.huawei.com/en/products/cloud-computing-dc/servers/x-series/xh620-v3
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
 
 RH2288H V3 server
 -----------------
 
-* RH2288H_User_Guide_.
-* RH2288H_Software_downloads_ are at the bottom of the RH2288H_ page *Technical Support* section.
+* `RH2288H User Guide`_.
+* `RH2288H Software downloads`_ are at the bottom of the RH2288H_ page *Technical Support* section.
   The latest software (topmost on the list) *Version and Patch Number* should be used.
   The software includes drivers for supported OSes, and BIOS_ and iBMC_ firmware updates.
 
 .. _RH2288H: http://e.huawei.com/en/products/cloud-computing-dc/servers/rh-series/rh2288h-v3
-.. _RH2288H_User_Guide: http://support.huawei.com/enterprise/docinforeader.action?contentId=DOC1000054727&partNo=10072
-.. _RH2288H_Software_downloads: http://support.huawei.com/enterprise/productNewOffering?tab=software&pid=9901881&lang=en
+.. _RH2288H User Guide: http://support.huawei.com/enterprise/docinforeader.action?contentId=DOC1000054727&partNo=10072
+.. _RH2288H Software downloads: http://support.huawei.com/enterprise/productNewOffering?tab=software&pid=9901881&lang=en
 
 X6800 chassis
 -------------
 
 * FusionServer X6800_ Data Center Server.
-* X6800_White_paper_.
-* X6800_Documentation_.
-* X6800_Software_ downloads.
+* `X6800 White paper`_.
+* `X6800 Documentation`_.
+* `X6800 Software`_ downloads.
 
-Rack cabinet requirements from the X6800_White_paper_:
+Rack cabinet requirements from the `X6800 White paper`_:
 
 * The depth of an X6800 chassis is 898 mm, and therefore the cabinet depth must be no less than 1200 mm.
 
 .. _X6800: http://e.huawei.com/en/products/cloud-computing-dc/servers/x-series/x6800
-.. _X6800_Documentation: http://support.huawei.com/enterprise/en/server/x6800-pid-21149487/
-.. _X6800_Software: http://support.huawei.com/enterprise/en/server/x6800-pid-21149487/software/
-.. _X6800_White_paper: http://e.huawei.com/en/marketing-material/onLineView?MaterialID={FA9AF2F4-FB8A-4157-95B5-4B4AD20A6157}
+.. _X6800 Documentation: http://support.huawei.com/enterprise/en/server/x6800-pid-21149487/
+.. _X6800 Software: http://support.huawei.com/enterprise/en/server/x6800-pid-21149487/software/
+.. _X6800 White paper: http://e.huawei.com/en/marketing-material/onLineView?MaterialID={FA9AF2F4-FB8A-4157-95B5-4B4AD20A6157}
 
 SUMMARY: How to manage a Huawei server
 ======================================
@@ -79,7 +79,7 @@ The following steps must be taken in numerical order:
 
    - For a X6800_ chassis only: Configure the *Aggregation* chassis management Ethernet port.
 
-5. In BIOS_ Setup press the F10 Function_key_ to save the changes and exit to reset the server.
+5. In BIOS_ Setup press the F10 `Function key`_ to save the changes and exit to reset the server.
 
 6. Connect Ethernet cables to the server port 1 and the iBMC_ *Mgmt* ports.
 
@@ -89,7 +89,7 @@ The following steps must be taken in numerical order:
 
    - Make sure that the iBMC_ responds to network ping_ packets.
 
-8. Use the Huawei *uMate* tool (from the FusionServer_tools_ web page) to reconfigure BIOS_ settings as required (*uMate* works through the iBMC_).
+8. Use the Huawei *uMate* tool (from the `FusionServer tools <FusionServer_tools_>`__ web page) to reconfigure BIOS_ settings as required (*uMate* works through the iBMC_).
 
    - It is a good idea to update also the BIOS_ and iBMC_ firmware.
 
@@ -100,12 +100,12 @@ The following steps must be taken in numerical order:
 .. _DHCP: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
 .. _ping: https://en.wikipedia.org/wiki/Ping_%28networking_utility%29
 .. _PXE: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
-.. _Function_key: https://en.wikipedia.org/wiki/Function_key
+.. _Function key: https://en.wikipedia.org/wiki/Function_key
 
 Booting and BIOS configuration
 ==============================
 
-A boot menu with Function_key_ choices will be presented:
+A boot menu with `Function key`_ choices will be presented:
 
 * F5 to select keyboard: Only US English and French are available!
 * DEL to enter BIOS_ setup
@@ -146,7 +146,7 @@ Configure BIOS settings
 
 Press DELETE to enter the BIOS_ setup.
 The (silly) Huawei password **Huawei12#$** is required to enter BIOS_ setup!
-Press the F9 Function_key_ to set defaults, press F10 to Save and Exit.
+Press the F9 `Function key`_ to set defaults, press F10 to Save and Exit.
 
 Consider changing the defaults:
 
@@ -165,7 +165,11 @@ Consider changing the defaults:
   * In **Intel RC Group**:
 
     * Go to **Advanced Power Management Configuration** and set **Power Policy Select** to **Performance** for HPC computing.
-      **Notice:** Setting this will (unexpectedly) reset other unrelated parameters such as Hyper-Threading!
+
+      .. note::
+
+         Setting this will (unexpectedly) reset other unrelated parameters such as Hyper-Threading!
+
     * Go to *Processor Configuration*.  Set **Hyper-Threading** to **Disabled** for HPC computing.
 
   * Go to **PXE configuration** to write down the on-board **Ethernet MAC address**.
@@ -280,33 +284,33 @@ UEFI Secure Boot configuration
 
 First set the system's *Boot Type* to UEFI_, see :ref:`configure_bios`.
 
-The UEFI_ Secure_Boot_ configuration can be set using the system console:
+The UEFI_ `Secure Boot`_ configuration can be set using the system console:
 
-1. Reboot the system and press the F11 Function_key_ *Boot Manager* during startup.
+1. Reboot the system and press the F11 `Function key`_ *Boot Manager* during startup.
 
-2. In the *Boot Manager* menu press the Esc_key_ to skip the *EFI* boot device list,
+2. In the *Boot Manager* menu press the `Esc key`_ to skip the *EFI* boot device list,
    returning to a higher-level *Boot Manager* main menu with a list of action items.
 
 3. Here select the *Administer Secure Boot* item,
    which causes the system to restart into the *Administer Secure Boot* menu.
 
-4. Important: If enabling Secure_Boot_ for the first time, 
+4. Important: If enabling `Secure Boot`_ for the first time, 
    you must select the menu item *Restore Secure Boot to Factory Settings* 
    and select *Enabled* from the pull-down menu.
 
-5. Press F10 *Save and exit* and the system will restart in Secure_Boot_ mode.
+5. Press F10 *Save and exit* and the system will restart in `Secure Boot`_ mode.
 
 See also Huawei's 
 `Setting UEFI Secure Boot <https://info.support.huawei.com/hedex/api/pages/EDOC1000053358/YEF0907R/25/resources/en-us_topic_0000001193429384.html>`_ page.
 
 .. _UEFI: https://en.wikipedia.org/wiki/UEFI
-.. _Secure_Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
-.. _Esc_key: https://en.wikipedia.org/wiki/Esc_key
+.. _Secure Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
+.. _Esc key: https://en.wikipedia.org/wiki/Esc_key
 
 iBMC network configuration
 --------------------------
 
-Go to the XH620_Documentation_ page and find the document entitled *X6800 Server Node V100R003 iBMC User Guide*,
+Go to the `XH620 Documentation`_ page and find the document entitled *X6800 Server Node V100R003 iBMC User Guide*,
 this contains the full iBMC_ documentation.
 
 The server's factory default is for the iBMC_ to connect to the *Dedicated port* on the server cabinet (label: *Mgmt*).
@@ -372,10 +376,12 @@ SSH login to iBMC
 The integrated management module (referred to as the **iMana**) is a control unit used to manage servers.
 When the iBMC_ network interface has been configured correctly, it is possible to login to the iBMC_ CLI using SSH.
 
-**Note:** If you have several SSH authentication key files ($HOME/.ssh/id_*) they will be tried in turn, and since the iBMC_ accepts a maximum of 3 login attempts,
-SSH logins may fail with the error::
+.. note::
 
-  Received disconnect from 10.x.x.x port 22:2: Too many authentication failures
+   If you have several SSH authentication key files ($HOME/.ssh/id_*) they will be tried in turn, and since the iBMC_ accepts a maximum of 3 login attempts,
+   SSH logins may fail with the error::
+
+     Received disconnect from 10.x.x.x port 22:2: Too many authentication failures
 
 Workaround: Specify only 1 of the keys to the SSH command, for example::
 
@@ -384,9 +390,9 @@ Workaround: Specify only 1 of the keys to the SSH command, for example::
 iBMC operation
 ==============
 
-See the HUAWEI Server iMana_200_User_Guide_ which explains iBMC_ GUI and CLI operations.
+See the HUAWEI Server `iMana 200 User Guide`_ which explains iBMC_ GUI and CLI operations.
 
-.. _iMana_200_User_Guide: http://support.huawei.com/enterprise/docinforeader.action?contentId=DOC1000038843&partNo=10072
+.. _iMana 200 User Guide: http://support.huawei.com/enterprise/docinforeader.action?contentId=DOC1000038843&partNo=10072
 
 For example, iBMC_ and BIOS_ upgrades can be performed using the iBMC_ CLI interface via SSH login.
 The guide instructions in *3.4.11 Upgrading the Software (upgrade)* are::
@@ -438,7 +444,7 @@ The IRC_ does not depend on the browser or JRE version, but comes with its own J
 
 .. _IRC: http://support.huawei.com/onlinetoolsweb/itexpress/kvmclient/en.html
 
-Download IRC_ Linux package ``kvm_client_linux.zip`` from the FusionServer_tools_ page.
+Download IRC_ Linux package ``kvm_client_linux.zip`` from the `FusionServer tools <FusionServer_tools_>`__ page.
 Unpack the files to a new directory::
 
   mkdir kvm_client_linux
@@ -519,7 +525,9 @@ When the password complexity check function is enabled, the password must meet t
 
 * Must contain 8 to 20 characters.
 
-* Must contain at least one space or one of the following special characters::
+* Must contain at least one space or one of the following special characters:
+
+  .. code-block:: none
 
    `~!@#$%^&*()-_=+\|[{}];:'",<.>/?
 
@@ -554,7 +562,7 @@ Examine the dump_info log files for errors, for example, looking for DIMM errors
 Firmware upgrades
 =================
 
-From the XH620_downloads_ page get the firmware upgrade document named HUAWEI Rack Server *Upgrade Guide (iBMC)*.
+From the `XH620 downloads`_ page get the firmware upgrade document named HUAWEI Rack Server *Upgrade Guide (iBMC)*.
 Unpack the zip-file to get the PDF document.
 Also download the iBMC_ and BIOS_ upgrade files and unzip them to separate directories (because of a conflicting file *version.xml*) on your PC (not the server).
 
@@ -562,10 +570,10 @@ The *Upgrade Guide (iBMC)* instructs the user to log in to the iBMC_ GUI.
 Use a web browser and enter the iBMC_ IP address or hostname.
 Login to the GUI web page with user name *root* and password are discussed above.
 
-**WARNING**: 
+.. warning::
 
-* Performing firmware upgrades may require the server to be in a OS shutdown mode, since upgrades are performed through the iBMC_ interface.
-* It is apparently not possible to update BIOS_, for example, while the server is operating.
+   * Performing firmware upgrades may require the server to be in a OS shutdown mode, since upgrades are performed through the iBMC_ interface.
+   * It is apparently not possible to update BIOS_, for example, while the server is operating.
 
 iBMC IP address
 ---------------
@@ -627,16 +635,16 @@ X6800 chassis management
 The X6800_ chassis containing a number of independent server nodes also has an *Hyper Management Module* (HMM).
 However, the chassis HMM module has no GUI interface, but only CLI access through its serial port or the network port.
 
-NOTICE from the X6800_White_paper_:
+NOTICE from the `X6800 White paper`_:
 
 * The active/standby switchover feature of the X6800 HMMs is not available at present. 
   Therefore, the X6800 comes with only one HMM.
 
 Documentation:
 
-* X6800_Documentation_.
-* X6800_Software_ downloads.
-* Locate the *HMM Command Reference* manual under X6800_Documentation_.
+* `X6800 Documentation`_.
+* `X6800 Software`_ downloads.
+* Locate the *HMM Command Reference* manual under `X6800 Documentation`_.
 
 X6800 Management Principles
 ---------------------------
@@ -698,10 +706,12 @@ Log in to the chassis IP address:
 * Login: root
 * Password: Huawei12#$ (yes, the publicly known Huawei password!)
 
-**Note:** If you have several SSH authentication key files ($HOME/.ssh/id_*) they will be tried in turn, and since the iBMC_ accepts a maximum of 3 login attempts,
-SSH logins may fail with the error::
+.. note::
 
-  Received disconnect from 10.x.x.x port 22:2: Too many authentication failures
+   If you have several SSH authentication key files ($HOME/.ssh/id_*) they will be tried in turn, and since the iBMC_ accepts a maximum of 3 login attempts,
+   SSH logins may fail with the error::
+
+     Received disconnect from 10.x.x.x port 22:2: Too many authentication failures
 
 Workaround: Specify only 1 of the keys to the SSH command, for example::
 
@@ -777,7 +787,9 @@ When logged into the X6800_ chassis iBMC_ show the MAC address and set the IP ad
 Read the chassis iBMC MAC address from the output.
 The MAC address must be configured in your DHCP_ server.
 
-**Warning:** After the following point **network contact will be lost to the chassis** until it receives a response from a DHCP_ server on the network!
+.. warning::
+
+   After the following point **network contact will be lost to the chassis** until it receives a response from a DHCP_ server on the network!
 
 Now configure the iBMC as a DHCP client::
 
@@ -841,7 +853,9 @@ Quoting the *HMM Upgrade Guide*, first upgrade the standby HMM image:
 
 After the upgrade is complete, the HMM system automatically restarts.
 
-**Important:** Log in after the restart and **repeat all steps** (SFTP_, notimeout, upgrade) in order to upgrade the original HMM image.
+.. important::
+
+   Log in after the restart and **repeat all steps** (SFTP_, notimeout, upgrade) in order to upgrade the original HMM image.
 
 .. _SFTP: https://www.ssh.com/ssh/sftp/
 
@@ -866,7 +880,7 @@ To inquire the chassis HMM Alarm Information health info::
 FusionServer tools
 ==================
 
-In the *Support > Product Support > IT > Server > TaiShan* web page you may find the FusionServer_tools_ page.
+In the *Support > Product Support > IT > Server > TaiShan* web page you may find the `FusionServer tools <FusionServer_tools_>`__ page.
 Se documentation files under the *Documentation* tab.
 
 .. _FusionServer_tools: http://support.huawei.com/enterprise/productNewOffering?idAbsPath=7919749|9856522|9856629|21015513&pid=21015513
@@ -883,7 +897,9 @@ uMate tool
 
 The *uMate* is a Java-based tool used for log collection, firmware upgrade, configuration of BIOS_, iBMC, HMM, and System.
 
-**WARNING:** It seems that *uMate* does not work on EL8 Linux, and that CentOS/RHEL 7 is required!
+.. warning::
+
+   It seems that *uMate* does not work on EL8 Linux, and that CentOS/RHEL 7 is required!
 
 The following prerequisites must be installed (this is for CentOS/RHEL)::
 
@@ -934,7 +950,7 @@ However, it is **easier** to use the iBMC_ web page *One-Click Info Collect* as 
 
 If you want to collect hardware log(iBMC, iMana, MM board, Switch), please use *InfoCollect_BMC_MM_Switch*.
 
-Read the *FusionServer Tools V2R2 InfoCollect User Guide* from the FusionServer_tools_ page.
+Read the *FusionServer Tools V2R2 InfoCollect User Guide* from the `FusionServer tools <FusionServer_tools_>`__ page.
 
 
 .. _InfoCollect: http://support.huawei.com/enterprise/SoftwareVersionAction!getSoftwareInfo.action?nodePath=fixnode01|7919749|9856522|9856629|21015513|21802824|21802825|21964551&idAbsPath=fixnode01|7919749|9856522|9856629|21015513&version=FusionServer+Tools+V2R2C00RC2SPC200&hidExpired=&contentId=SW1000185794

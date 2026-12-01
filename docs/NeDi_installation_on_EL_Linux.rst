@@ -11,15 +11,15 @@ Please see first the general information in the NeDi_.
 
 This page describes how to install NeDi_ on RHEL (and clones such as AlmaLinux, RockyLinux) Linux servers.
 Please note that CentOS_ is end-of-life.
-See also the general NeDi_installation_ page.
+See also the general `NeDi installation`_ page.
 
 On the dedicated server for NeDi_ download the file ``nedi-XXX.tgz`` 
 (select the current version in stead of ``XXX``)
 from the `NeDi download <https://www.nedi.ch/download/>`_ page.
-Paying customers may download the latest version (currently 2.3) from the NeDi_customer_ page.
+Paying customers may download the latest version (currently 2.3) from the `NeDi customer`_ page.
 
 .. _NeDi: https://www.nedi.ch/
-.. _NeDi_customer: https://www.nedi.ch/services/customer-area/index.html
+.. _NeDi customer: https://www.nedi.ch/services/customer-area/index.html
 .. _CentOS: https://en.wikipedia.org/wiki/CentOS
 
 NeDi installation on EL8 
@@ -115,7 +115,9 @@ Create some dynamic subdirectories needed, then unpack the files to the ``nedi``
 
   chmod -R g+w /var/nedi/*
 
-**Note:** It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
+.. note::
+
+   It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
 
 Protect configuration files which might reveal important information about your network::
 
@@ -203,7 +205,7 @@ Secure the database (root password etc.) by running::
 Initialize NeDi database
 ............................
 
-See the NeDi_installation_ page about database initialization.
+See the `NeDi installation`_ page about database initialization.
 If this is an **initial installation** of NeDi_,
 initialize a **completely blank** Nedi_ database by::
 
@@ -319,10 +321,10 @@ Advice about SSL security in Apache_:
 The SSLCipherSuite_ (*Cipher Suite available for negotiation in SSL handshake*) configuration is really complicated.
 Strong recommendations are in:
 
-* Server_Side_TLS_
+* `Server Side TLS`_
 * tls-ssl-cipher-hardening_
 
-.. _Server_Side_TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
+.. _Server Side TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
 .. _tls-ssl-cipher-hardening: https://www.acunetix.com/blog/articles/tls-ssl-cipher-hardening/
 
 In fact, one may generate an appropriate Apache_ SSL configuration including SSLCipherSuite_ in the page:
@@ -380,7 +382,7 @@ and comment out the discovery scripts in crontab::
 
   crontab -e -u nedi
 
-Now make a **database backup** as shown in the Database_backup_ section below, just for safety.
+Now make a **database backup** as shown in the `Database backup <Database_backup_>`__ section below, just for safety.
 
 The ``/var/nedi`` directory contains a lot of NeDi_ state information (RRD graphs, switch configurations, etc.) which you want to preserve across the update.
 So first make a **backup** of the old version ``/var/nedi``::
@@ -425,18 +427,20 @@ Set correct user and group ownership::
   chown -R nedi.apache /var/nedi/*
   chmod -R g+w /var/nedi/*
 
-**Note:** It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
+.. note::
+
+   It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
 
 Notice: The web interface user *admin* now has the default password *admin*.
 Change the *admin* password as described in our NeDi_ page.
 
 For major releases only, the **MySQL database structures may need updating**.
 This is **not required** for patch-releases!
-See the database_service_ section above before doing::
+See the `database service <database_service_>`__ section above before doing::
 
   ./nedi.pl -i updatedb
 
-.. _NeDi_installation: https://www.nedi.ch/installation/
+.. _NeDi installation: https://www.nedi.ch/installation/
 
 When the upgrading has completed successfully, restart all NeDi_ services (as *root* user)::
 
@@ -471,8 +475,10 @@ In order to backup the entire NeDi_ server to a different location (for disaster
 
    Write permission to $BACKUPFILE is required.
 
-   **IMPORTANT:** Only the ``nedi`` database should be backed up with ``-B nedi``,
-   if you include *all* databases in the dump you will get an error while restoring the database.
+   .. important::
+
+      Only the ``nedi`` database should be backed up with ``-B nedi``,
+      if you include *all* databases in the dump you will get an error while restoring the database.
 
 Make regular database dumps, for example by a *crontab* job::
 
@@ -511,7 +517,7 @@ Upgrade of MySQL/MariaDB
 If you restore a database dump onto a different server running a **newer MySQL or MariaDB version**
 there are some extra steps:
 
-* Consult the Upgrading_MariaDB_ page with detailed instructions for upgrading between MariaDB_ versions or from MySQL_.
+* Consult the `Upgrading MariaDB`_ page with detailed instructions for upgrading between MariaDB_ versions or from MySQL_.
 
 You should run the mysql_upgrade_ command whenever **major (or even minor) version upgrades** are made , or when migrating from MySQL_ to MariaDB_::
 
@@ -529,4 +535,4 @@ When migrating a database from CentOS/RHEL 7 (EL7) to RHEL 8 (and EL8 clones) yo
 since there are some incompatible changes between 5.5 and 10.
 
 .. _mysql_upgrade: https://mariadb.com/kb/en/library/mysql_upgrade/
-.. _Upgrading_MariaDB: https://mariadb.com/kb/en/upgrading/
+.. _Upgrading MariaDB: https://mariadb.com/kb/en/upgrading/

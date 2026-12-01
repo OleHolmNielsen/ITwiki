@@ -123,19 +123,19 @@ which therefore becomes useless.
 Google Authenticator PAM module
 -------------------------------
 
-Google provides an example Linux PAM_module_ demonstrating two-factor authentication for logging into servers via SSH_, OpenVPN_, etc.:
+Google provides an example Linux `PAM module`_ demonstrating two-factor authentication for logging into servers via SSH_, OpenVPN_, etc.:
 
 * google-authenticator-libpam_
 
-.. _PAM_module: https://en.wikipedia.org/wiki/Pluggable_authentication_module
+.. _PAM module: https://en.wikipedia.org/wiki/Pluggable_authentication_module
 .. _google-authenticator-libpam: https://github.com/google/google-authenticator-libpam
 .. _SSH: https://en.wikipedia.org/wiki/Secure_Shell_Protocol
 .. _OpenVPN: https://en.wikipedia.org/wiki/OpenVPN
-.. _Linux_PAM: https://en.wikipedia.org/wiki/Linux_PAM
+.. _Linux PAM: https://en.wikipedia.org/wiki/Linux_PAM
 
-Google_Authenticator_ provides a two-step authentication procedure using one-time passcodes (OTP_). 
+`Google Authenticator`_ provides a two-step authentication procedure using one-time passcodes (OTP_). 
 The OTP_ generator application is available for iOS, Android and Blackberry. 
-Similar to S/KEY Authentication the authentication mechanism integrates into the Linux_PAM_ system. 
+Similar to S/KEY Authentication the authentication mechanism integrates into the `Linux PAM`_ system. 
 
 Time-based One-time Password (TOTP_) is a computer algorithm that generates a one-time password (OTP_) which uses the current time as a source of uniqueness. 
 TOTP_ is defined in RFC6238_.
@@ -171,14 +171,14 @@ The folder ``/var/authenticator/${USER}`` would have to be created and protected
 
 The folder ``/var/authenticator/`` would have to be replicated on all servers where users can login.
 
-See also the description of Storage_location_.
+See also the description of `Storage location`_.
 
-.. _Storage_location: https://wiki.archlinux.org/title/Google_Authenticator#Storage_location
+.. _Storage location: https://wiki.archlinux.org/title/Google_Authenticator#Storage_location
 
 Secret files in a root-owned location
 -------------------------------------
 
-See the description of Storage_location_ and change the secret file location path for PAM in ``/etc/pam.d/sshd``::
+See the description of `Storage location`_ and change the secret file location path for PAM in ``/etc/pam.d/sshd``::
 
   auth required pam_google_authenticator.so user=root secret=/var/authenticator/${USER}/google_authenticator
 
@@ -202,7 +202,9 @@ All user secret files must be readable only by the root user::
 sshd configuration for Time-based One-time Password
 ---------------------------------------------------
 
-**NOTE:** Make sure you have an open terminal window to the server, since you can easily lock yourself out!
+.. note::
+
+   Make sure you have an open terminal window to the server, since you can easily lock yourself out!
 
 In ``/etc/ssh/sshd_config`` configure the use of password + one-time code::
 
@@ -237,7 +239,7 @@ Finally, restart the *sshd* service::
 PAM configuration for google-authenticator
 ------------------------------------------
 
-The Linux_PAM_ configuration file syntax is described in http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html
+The `Linux PAM`_ configuration file syntax is described in http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html
 
 Edit the file ``/etc/pam.d/sshd`` and find near the top of the file this line::
 
@@ -278,10 +280,12 @@ Comments:
      sshd(pam_google_authenticator)[408484]: No secret configured for user XXX, asking for code anyway.
 
 
-**Notice:** When using the secret= option, you might want to also set the user= option. 
-The latter forces the PAM module to switch to a dedicated hard-coded user id prior to doing any file operations. 
-When using the user= option, you must not include "~" or "${HOME}" in the filename.
-The user= option can also be useful if you want to authenticate users who do not have traditional UNIX accounts on your system.
+.. note::
+
+   When using the secret= option, you might want to also set the user= option.
+   The latter forces the PAM module to switch to a dedicated hard-coded user id prior to doing any file operations. 
+   When using the user= option, you must not include "~" or "${HOME}" in the filename.
+   The user= option can also be useful if you want to authenticate users who do not have traditional UNIX accounts on your system.
 
 System administrator guide to the Radius PAM module
 ===================================================
@@ -402,7 +406,9 @@ See the `radclient manual page <https://linux.die.net/man/1/radclient>`_.
 sshd configuration for Radius authentication
 --------------------------------------------
 
-**NOTE:** Make sure you have an open terminal window to the server, since you can easily lock yourself out!
+.. note::
+
+   Make sure you have an open terminal window to the server, since you can easily lock yourself out!
 
 In ``/etc/ssh/sshd_config`` configure the use of password + Radius_ authentication::
 
@@ -425,7 +431,7 @@ Restart the *sshd* service.
 PAM Radius configuration
 ------------------------
 
-The Linux_PAM_ configuration file syntax is described in http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html
+The `Linux PAM`_ configuration file syntax is described in http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html
 
 The rules in ``/etc/pam.d/sshd`` are processed one line at a time from the top and down, see the ``man pam.conf`` manual page.
 
@@ -511,7 +517,7 @@ YubiKey_ also allows for storing static passwords for use at sites that do not s
 There is a list of YubiKey_ `Current Products <https://www.yubico.com/products/identifying-your-yubikey/>`_.
 In Denmark you can buy devices from `this vendor <https://www.dustinhome.dk/sog/Yubikey>`_, among others.
 
-There is a guide to use two factor authentication for YubiKey_and_SSH_.
+There is a guide to use two factor authentication for `YubiKey and SSH`_.
 See also the page 
 `SSH Public key+MFA with Yubikey on Centos 8/Ubuntu 20.4 LTS <https://ismailyenigul.medium.com/ssh-public-key-mfa-with-yubikey-on-centos-8-ubuntu-20-4-lts-8fb368133690>`_.
 
@@ -524,12 +530,12 @@ Steps to enable YubiKey_ on RHEL Linux and clones:
      yum/dnf install pam_yubico
 
 .. _YubiKey: https://en.wikipedia.org/wiki/YubiKey
-.. _YubiKey_and_SSH: https://developers.yubico.com/yubico-pam/YubiKey_and_SSH_via_PAM.html
+.. _YubiKey and SSH: https://developers.yubico.com/yubico-pam/YubiKey_and_SSH_via_PAM.html
 
 Configuring YubiKey on the system
 ---------------------------------
 
-Read YubiKey_and_SSH_.
+Read `YubiKey and SSH`_.
 In Administrative level, system administrators hold right to configure the user and YubiKey token ID mapping. 
 Administrators can achieve this by creating a new file that contains information about the username and the corresponding IDs of YubiKey(s) assigned.
 
@@ -561,14 +567,14 @@ To achieve this, append to ``/etc/security/access.conf`` the specific networks f
 
 The lines with ``root`` will disallow root logins from other than 192.168.0.0/24.
 
-**NOTE:** 
+.. note::
 
-* There **should not be any spaces** around the ":" separators, see ``man access.conf``.
+   * There **should not be any spaces** around the ":" separators, see ``man access.conf``.
 
-* The default configuration file for ``pam_access.so`` (in ``/etc/pam.d/sshd``) is ``/etc/security/access.conf``, 
-  but a non-default file may be specified with ``accessfile=<file>``.
+   * The default configuration file for ``pam_access.so`` (in ``/etc/pam.d/sshd``) is ``/etc/security/access.conf``, 
+     but a non-default file may be specified with ``accessfile=<file>``.
 
-.. _Google_Authenticator: https://github.com/google/google-authenticator
+.. _Google Authenticator: https://github.com/google/google-authenticator
 .. _OTP: https://en.wikipedia.org/wiki/One-time_password
 .. _TOTP: https://en.wikipedia.org/wiki/Time-based_One-Time_Password
 .. _RFC6238: https://datatracker.ietf.org/doc/html/rfc6238

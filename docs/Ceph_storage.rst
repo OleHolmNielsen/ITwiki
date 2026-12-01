@@ -6,6 +6,10 @@ Setting up a Ceph storage platform
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Ceph_ is a free-software storage platform, implements object storage on a single distributed computer cluster, and provides interfaces for object-, block- and file-level storage. 
 
 .. _Ceph: https://ceph.com/
@@ -16,7 +20,7 @@ Ceph documentation
 
 * Wikipedia article: https://en.wikipedia.org/wiki/Ceph_(software)
 * The Ceph_ homepage.
-* Ceph_documentation_.
+* `Ceph documentation <Ceph_documentation_>`__.
 * The `ceph-users <http://lists.ceph.com/listinfo.cgi/ceph-users-ceph.com/>`_ mailing list.
 * Ceph_ `Github repository <https://github.com/ceph>`_.
 * `RedHat Ceph <https://www.redhat.com/en/technologies/storage/ceph>`_ page.
@@ -24,7 +28,7 @@ Ceph documentation
 * Ceph-salt_ Salt states for Ceph cluster deployment.
 * ceph-ansible_ Ansible playbooks for Ceph
 * RedHat `Storage Cluster Installation <https://access.redhat.com/documentation/en-us/red_hat_ceph_storage/2/html/installation_guide_for_red_hat_enterprise_linux/storage_cluster_installation>`_ manual.
-* Ceph_filesystem_
+* `Ceph filesystem`_
 
 Tutorials:
 
@@ -39,7 +43,7 @@ Object storage:
 
 .. _Ceph_documentation: http://docs.ceph.com/docs/master/
 .. _ceph-ansible: http://docs.ceph.com/ceph-ansible/master/
-.. _Ceph_filesystem: http://docs.ceph.com/docs/master/cephfs/
+.. _Ceph filesystem: http://docs.ceph.com/docs/master/cephfs/
 .. _Ceph-salt: https://github.com/komljen/ceph-salt
 
 Ceph installation
@@ -47,9 +51,9 @@ Ceph installation
 
 Get an overview of current stable and development versions:
 
-* The Ceph_releases_ page.
+* The `Ceph releases`_ page.
 
-.. _Ceph_releases: https://ceph.com/category/releases/
+.. _Ceph releases: https://ceph.com/category/releases/
 
 Preflight instructions
 ----------------------
@@ -202,7 +206,7 @@ Configure Ceph with Ansible
 ===========================
 
 Instructions are in the ceph-ansible_ page.
-onsult the Ceph_releases_ page for
+onsult the `Ceph releases`_ page for
 Check out the *master* branch::
 
   git clone https://github.com/ceph/ceph-ansible.git
@@ -220,7 +224,7 @@ Ceph Filesystem (CephFS)
 The CephFS_ filesystem (Ceph FS) is a POSIX-compliant filesystem that uses a Ceph Storage Cluster to store its data. 
 The Ceph_ filesystem uses the same Ceph_ Storage Cluster system as Ceph_ Block Devices, Ceph_ Object Storage with its S3 and Swift APIs, or native bindings (librados).
 
-See the CephFS_best_practices_ for recommendations for best results when deploying CephFS_.
+See the `CephFS best practices`_ for recommendations for best results when deploying CephFS_.
 For RHEL/CentOS 7 with kernel 3.10 the following recommendation of the FUSE_ client applies::
 
   As a rough guide, as of Ceph 10.x (Jewel), you should be using a least a 4.x kernel.
@@ -228,7 +232,7 @@ For RHEL/CentOS 7 with kernel 3.10 the following recommendation of the FUSE_ cli
 
 For a configuration guide for CephFS, please see the CephFS_ instructions.
 
-.. _CephFS_best_practices: http://docs.ceph.com/docs/master/cephfs/best-practices/
+.. _CephFS best practices: http://docs.ceph.com/docs/master/cephfs/best-practices/
 .. _CephFS: http://docs.ceph.com/docs/master/cephfs/
 .. _FUSE: http://docs.ceph.com/docs/mimic/cephfs/fuse/
 

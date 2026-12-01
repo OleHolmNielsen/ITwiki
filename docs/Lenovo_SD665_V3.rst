@@ -6,40 +6,40 @@ Lenovo SD665_V3 server
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-This page contains information about Lenovo SD665_V3_ servers deployed in our cluster.
-The Lenovo ThinkSystem SD665_V3_ is a 2-socket ½U server that features the AMD EPYC 9004 "Genoa" family of processors. 
+This page contains information about Lenovo `SD665 V3`_ servers deployed in our cluster.
+The Lenovo ThinkSystem `SD665 V3`_ is a 2-socket ½U server that features the AMD EPYC 9004 "Genoa" family of processors. 
 
 The nodes are housed in the upgraded ThinkSystem DW612S_ enclosure with SMM2_ management module.
 See the SMM2_ page with SMM2_ functions and IPMItool_ commands for managing the SMM2_.
 
 To offer solution-level interoperability support for HPC and AI configurations based on the Lenovo ThinkSystem portfolio and OEM components,
-Lenovo_EveryScale_ extensively tests the components and their combinations.
-The extensive testing results in a EveryScale_Best_Recipes_ release of software and firmware levels.
-Lenovo warrants EveryScale_Best_Recipes_ components to work seamlessly together as a fully integrated data center solution instead of a collection of individual components at the time of implementation.
+`Lenovo EveryScale`_ extensively tests the components and their combinations.
+The extensive testing results in a `EveryScale Best Recipes`_ release of software and firmware levels.
+Lenovo warrants `EveryScale Best Recipes`_ components to work seamlessly together as a fully integrated data center solution instead of a collection of individual components at the time of implementation.
 
 .. _SMM2: https://pubs.lenovo.com/mgt_tools_smm2/
-.. _SD665_V3: https://lenovopress.lenovo.com/lp1612-lenovo-thinksystem-sd665-v3-server
+.. _SD665 V3: https://lenovopress.lenovo.com/lp1612-lenovo-thinksystem-sd665-v3-server
 .. _DW612S: https://pubs.lenovo.com/dw612s_neptune_enclosure/
 .. _IPMI: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface
 .. _IPMItool: https://github.com/ipmitool/ipmitool
-.. _Lenovo_EveryScale: https://lenovopress.lenovo.com/lp0900-lenovo-everyscale-lesi
-.. _NVIDIA_Lenovo_EveryScale: https://network.nvidia.com/support/firmware/lenovo-intelligent-cluster/
-.. _Lenovo_Archive: https://network.nvidia.com/support/firmware/lenovo-archive/
-.. _EveryScale_Best_Recipes: https://support.lenovo.com/us/en/solutions/HT510136
+.. _Lenovo EveryScale: https://lenovopress.lenovo.com/lp0900-lenovo-everyscale-lesi
+.. _NVIDIA Lenovo EveryScale: https://network.nvidia.com/support/firmware/lenovo-intelligent-cluster/
+.. _Lenovo Archive: https://network.nvidia.com/support/firmware/lenovo-archive/
+.. _EveryScale Best Recipes: https://support.lenovo.com/us/en/solutions/HT510136
 
 NVIDIA InfiniBand Adapter (SharedIO)
 =======================================
 
-The SD665_V3_ has a water-cooled NVIDIA 2-Port PCIe Gen5 x16 InfiniBand Adapter (SharedIO) 
+The `SD665 V3`_ has a water-cooled NVIDIA 2-Port PCIe Gen5 x16 InfiniBand Adapter (SharedIO) 
 `ThinkSystem NVIDIA ConnectX-7 NDR200 InfiniBand QSFP112 Adapters <https://lenovopress.lenovo.com/lp1693-thinksystem-nvidia-connectx-7-ndr200-infiniband-qsfp112-adapters>`_.
-The adapter is located in the right-hand SD665_V3_ node and connects both servers in the tray.
+The adapter is located in the right-hand `SD665 V3`_ node and connects both servers in the tray.
 https://datacentersupport.lenovo.com/de/en/solutions/ht510888
 
 There is important information regarding SharedIO for older SD650 servers in the article 
 `Considerations when using ThinkSystem SD650, SD650 V2, SD650 V3 and ConnectX-6 HDR, ConnectX-7 NDR SharedIO <https://support.lenovo.com/us/en/solutions/ht510888-thinksystem-sd650-and-connectx-6-hdr-sharedio-lenovo-servers-and-storage>`_.
-The issues have apparently been resolved in the SD665_V3_ system.
+The issues have apparently been resolved in the `SD665 V3`_ system.
 
-Please note that several Infiniband tools such as ``ibnetdiscover`` fail with an error message when executed on the SD665_V3_ "auxiliary" (left-hand) node, 
+Please note that several Infiniband tools such as ``ibnetdiscover`` fail with an error message when executed on the `SD665 V3`_ "auxiliary" (left-hand) node, 
 and you **must** execute such tools on the "primary" (right-hand) node (private communication with a Lenovo support person).
 
 For debugging purposes, Mellanox provides a linux-sysinfo-snapshot_ tool which
@@ -50,9 +50,9 @@ is designed to take a snapshot of all the configuration and relevant information
 Updating Mellanox Infiniband firmware
 -----------------------------------------------
 
-* Mellanox Infiniband and Ethernet software and firmware **MLNX_OFED / MLNX_EN for Lenovo** must be downloaded from the special NVIDIA_Lenovo_EveryScale_ site.
+* Mellanox Infiniband and Ethernet software and firmware **MLNX_OFED / MLNX_EN for Lenovo** must be downloaded from the special `NVIDIA Lenovo EveryScale`_ site.
   Click on the ``Firmware`` tab to download the latest firmware.
-* Older firmware can be downloaded from the Lenovo_Archive_.
+* Older firmware can be downloaded from the `Lenovo Archive`_.
 * There is also an `NVIDIA Firmware Tools (MFT) <https://network.nvidia.com/products/adapter-software/firmware-tools/>`_ page.
 
 The Lenovo Mellanox adapters' firmware **must** be updated with the special Lenovo firmware executable, for example::
@@ -61,12 +61,13 @@ The Lenovo Mellanox adapters' firmware **must** be updated with the special Leno
 
 Adding the ``--query`` flag will display firmware versions.
 
-**WARNING:**
-There seems to be an undocumented restriction that node Virtual_Reseat_ (performed virtually using the SMM2_ module)
-are **required** whenever SharedIO adapter firmwares are updated!! 
-Both the **left and right nodes** of a tray have to be reseated simultaneously!
+.. warning::
 
-The node Virtual_Reseat_ may be performed in several alternative ways:
+   There seems to be an undocumented restriction that node `Virtual Reseat`_ (performed virtually using the SMM2_ module)
+   are **required** whenever SharedIO adapter firmwares are updated!! 
+   Both the **left and right nodes** of a tray have to be reseated simultaneously!
+
+The node `Virtual Reseat`_ may be performed in several alternative ways:
 
 * Using Lenovo Confluent_ software.
 * Using the DW612S_ SMM2_ web GUI (see the SMM2_ page).
@@ -89,8 +90,8 @@ To select only a specific firmware family: **TBD**
 
 .. _OneCLI: https://support.lenovo.com/us/en/solutions/ht116433-lenovo-xclarity-essentials-onecli-onecli
 .. _Confluent: https://hpc.lenovo.com/users/documentation/whatisconfluent.html
-.. _Virtual_Reseat: https://pubs.lenovo.com/mgt_tools_smm2/c_chassis_front_overview
-.. _EveryScale_Best_Recipes: https://support.lenovo.com/us/en/solutions/HT510136
+.. _Virtual Reseat: https://pubs.lenovo.com/mgt_tools_smm2/c_chassis_front_overview
+.. _EveryScale Best Recipes: https://support.lenovo.com/us/en/solutions/HT510136
 
 Procedure for Updating Mellanox Infiniband firmware
 ----------------------------------------------------
@@ -112,14 +113,14 @@ Therefore we have developed the following procedure:
   *Virtual Reseat* is a feature of the *System Management Module* (SMM2_) which simulates physically removing the node from AC power and reconnecting the node to AC power.
   In the SMM2_ *Enclosure Rear Overview* page the entire enclosure can be reseated at once.
 
-The Lenovo EveryScale_Best_Recipes_ lists the latest available firmware and software versions.
+The Lenovo `EveryScale Best Recipes`_ lists the latest available firmware and software versions.
 
 
 Hostlist expressions for left-hand and right-hand nodes
 ........................................................
 
 When managing separately the left-hand and right-hand nodes in a Lenovo compute tray,
-the ClusterShell_tool_ comes in handily for selecting subsets of nodes.
+the `ClusterShell tool`_ comes in handily for selecting subsets of nodes.
 Let us assume that nodes are named numerically so that left-hand nodes have odd numbers,
 whereas right-hand nodes have even numbers, for example::
 
@@ -131,7 +132,7 @@ The clush_ command can now perform commands separately::
   clush -bw e[002-024/2] echo I am a right-hand node
 
 Unfortunately, Slurm_ doesn't recognize this syntax of node number increments.
-Here you can use the ClusterShell_tool_'s command nodeset_ to print Slurm_ compatible nodelists to be used as Slurm_ command arguments::
+Here you can use the `ClusterShell tool`_'s command nodeset_ to print Slurm_ compatible nodelists to be used as Slurm_ command arguments::
 
   $ nodeset -f e[001-024/2]
   e[001,003,005,007,009,011,013,015,017,019,021,023]
@@ -145,14 +146,14 @@ An example where we assign nodelists to variables::
   $ export right=`nodeset -f e[002-024/2]`
   $ sinfo -n $left
 
-.. _ClusterShell_tool: https://clustershell.readthedocs.io/en/latest/intro.html
+.. _ClusterShell tool: https://clustershell.readthedocs.io/en/latest/intro.html
 .. _clush: https://clustershell.readthedocs.io/en/latest/tools/clush.html
 .. _nodeset: https://clustershell.readthedocs.io/en/latest/tools/nodeset.html
 
 The detailed steps in the procedure 
 ........................................
 
-1. All trays/pairs of SD665_V3_ nodes must be upgraded together because of the SharedIO adapter.
+1. All trays/pairs of `SD665 V3`_ nodes must be upgraded together because of the SharedIO adapter.
 
    Make a Slurm_ system reservation of the nodes or drain the nodes in Slurm_,
    so they don't run any jobs before you proceed to the next step.
@@ -190,9 +191,11 @@ The detailed steps in the procedure
 6. Now make *Virtual Reseat* of all the nodes using the *Lenovo System Management Module 2* (SMM2_) web GUI interface.
    This will activate the new Mellanox firmware when nodes are powered up again.
 
-   **Note:** If any nodes are having errors (PCIe adapter, BMC, etc.),
-   it is recommended to shutdown the nodes and make a **physical reseat** of the tray.
-   The experience is that physically disconneting the tray from the DW612S_ chassis is more thorough than Lenovo's recommended *Virtual Reseat*.
+   .. note::
+
+      If any nodes are having errors (PCIe adapter, BMC, etc.),
+      it is recommended to shutdown the nodes and make a **physical reseat** of the tray.
+      The experience is that physically disconneting the tray from the DW612S_ chassis is more thorough than Lenovo's recommended *Virtual Reseat*.
 
 7. Power up all the **right-hand** (SharedIO Primary) nodes.
    If using IPMI_ this may be performed using the power_ipmi_ script, for example::
@@ -236,7 +239,7 @@ If it is necessary to reset the firmware on a Mellanox device, this command may 
 Documentation and software
 ==========================
 
-Lenovo provides SD665_V3_ information and downloads:
+Lenovo provides `SD665 V3`_ information and downloads:
 
 * https://pubs.lenovo.com/sd665-v3/
 
@@ -265,19 +268,21 @@ OFED software and drivers
 -------------------------
 
 The OpenFabrics Enterprise Distribution (OFED_) is open-source software for RDMA and kernel bypass applications,
-as provided by the `OpenFabrics Alliance <http://en.wikipedia.org/wiki/OFED>`_.
-Mellanox provides some information about Inbox_drivers_ from various OS vendors,
+as provided by the `OpenFabrics Alliance <https://en.wikipedia.org/wiki/OFED>`_.
+Mellanox provides some information about `Inbox drivers`_ from various OS vendors,
 but it is not stated whether they can be used in place of the drivers from NVIDIA/Mellanox described below.
 
-**IMPORTANT:** The NVIDIA `Red Hat Enterprise Linux (RHEL) 8.10 Driver Documentation <https://docs.nvidia.com/networking/display/rhel810/general+support>`_
-has the statement::
+.. important::
 
-  Warning
-  ConnectX-7 is only supported as technical preview (i.e., the feature is not fully supported for production).
+   The NVIDIA `Red Hat Enterprise Linux (RHEL) 8.10 Driver Documentation <https://docs.nvidia.com/networking/display/rhel810/general+support>`_
+   has the statement::
 
-Since the SD665_V3_ nodes have ``ConnectX-7`` adapters, these are **NOT SUPPORTED** by the Inbox_drivers_ of RHEL drivers at present! 
+     Warning
+     ConnectX-7 is only supported as technical preview (i.e., the feature is not fully supported for production).
 
-.. _Inbox_drivers: https://network.nvidia.com/products/adapter-software/ethernet/inbox-drivers/
+Since the `SD665 V3`_ nodes have ``ConnectX-7`` adapters, these are **NOT SUPPORTED** by the `Inbox drivers`_ of RHEL drivers at present! 
+
+.. _Inbox drivers: https://network.nvidia.com/products/adapter-software/ethernet/inbox-drivers/
 
 Installing NVIDIA OFED drivers
 ..................................
@@ -340,10 +345,10 @@ Verify the installed OFED package name and version::
 If your kernel version does not match with any of the offered pre-built RPMs,
 you can add your kernel version by using the ``mlnx_add_kernel_support.sh`` script located inside the MLNX_OFED package.
 
-**Notices**:
+.. note::
 
-* On Redhat and SLES distributions with errata kernel installed there is no need to use the ``mlnx_add_kernel_support.sh`` script.
-  The regular installation can be performed and weak-updates mechanism will create symbolic links to the MLNX_OFED kernel modules.
-* OFED_ software includes kernel modules for the running kernel, and these must be rebuilt if the kernel is upgraded!
+   * On Redhat and SLES distributions with errata kernel installed there is no need to use the ``mlnx_add_kernel_support.sh`` script.
+     The regular installation can be performed and weak-updates mechanism will create symbolic links to the MLNX_OFED kernel modules.
+   * OFED_ software includes kernel modules for the running kernel, and these must be rebuilt if the kernel is upgraded!
 
 .. _OFED: https://www.openfabrics.org/index.php/resources/ofed-for-linux-ofed-for-windows/ofed-overview.html

@@ -11,18 +11,18 @@ See also this `Wikipedia article <https://en.wikipedia.org/wiki/ROCm>`_.
 .. _AMD: https://www.amd.com
 .. _Instinct: https://www.amd.com/en/graphics/instinct-server-accelerators
 .. _ROCm: https://www.amd.com/en/graphics/servers-solutions-rocm
-.. _ROCm_for_HPC: https://www.amd.com/en/graphics/servers-solutions-rocm-hpc
+.. _ROCm for HPC: https://www.amd.com/en/graphics/servers-solutions-rocm-hpc
 
 ROCm documentation
 ======================
 
-* AMD_ ROCm_Documentation_.
+* AMD_ `ROCm Documentation <ROCm_Documentation_>`__.
 
 * `HowTo Material <https://rocmdocs.amd.com/en/latest/how_to/all.html>`_.
-* GPU-Enabled_MPI_.
+* `GPU-Enabled MPI`_.
 
 .. _ROCm_Documentation: https://rocmdocs.amd.com/en/latest/
-.. _GPU-Enabled_MPI: https://rocmdocs.amd.com/en/latest/how_to/gpu_aware_mpi.html
+.. _GPU-Enabled MPI: https://rocmdocs.amd.com/en/latest/how_to/gpu_aware_mpi.html
 
 Compilers and libraries
 ========================
@@ -42,8 +42,8 @@ Compilers and libraries
 Software installation
 =========================
 
-The ROCm_installation_for_Linux_ guide documents installation on RHEL.
-See also the Quick_Start_ guide.
+The `ROCm installation for Linux`_ guide documents installation on RHEL.
+See also the `Quick Start`_ guide.
 
 Note: Use this matrix to view the ROCm compatibility across successive major and minor releases:
 https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html
@@ -102,9 +102,9 @@ Some useful commands are:
 
 The directory name depends on the installed versions of ROCm_.
 
-.. _ROCm_installation_for_Linux: https://rocm.docs.amd.com/projects/install-on-linux/en/latest/
-.. _Linux_installation: https://rocm.docs.amd.com/en/latest/deploy/linux/os-native/install.html
-.. _Quick_Start: https://rocm.docs.amd.com/en/latest/deploy/linux/quick_start.html
+.. _ROCm installation for Linux: https://rocm.docs.amd.com/projects/install-on-linux/en/latest/
+.. _Linux installation: https://rocm.docs.amd.com/en/latest/deploy/linux/os-native/install.html
+.. _Quick Start: https://rocm.docs.amd.com/en/latest/deploy/linux/quick_start.html
 .. _EPEL: https://docs.fedoraproject.org/en-US/epel/
 
 Add UNIX groups render and video
@@ -115,7 +115,10 @@ Two new UNIX groups ``video,render`` should be created::
   sudo usermod -a -G render,video $LOGNAME
 
 and all ROCm_ users must be added to those groups.
-**Note:** If a ``modules`` user is used for building modules, this user must also be added to those groups.
+
+.. note::
+
+   If a ``modules`` user is used for building modules, this user must also be added to those groups.
 
 On some Linuxes (unfortunately not EL8 Linux) you can configure all new users to have these groups by appending to the file ``/etc/default/useradd``::
 
@@ -130,12 +133,12 @@ However, such a file is **not** used by EL Linux installations.
 Install ROCm runtimes
 ---------------------------
 
-The Quick_Start_ guide shows how to install the ``rocm-hip-libraries`` meta-package on EL8::
+The `Quick Start`_ guide shows how to install the ``rocm-hip-libraries`` meta-package on EL8::
 
   dnf install rocm-hip-libraries 
 
-Install the ROC_tracer_ library::
+Install the `ROC tracer`_ library::
 
   dnf install roctracer roctracer-devel
 
-.. _ROC_tracer: https://rocm.docs.amd.com/projects/roctracer/en/latest/
+.. _ROC tracer: https://rocm.docs.amd.com/projects/roctracer/en/latest/

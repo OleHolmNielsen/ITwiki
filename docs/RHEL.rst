@@ -11,33 +11,33 @@ RHEL and CentOS documentation
 
 There is some relevant documentation:
 
-* `CentOS 7 Release Notes <http://wiki.centos.org/Manuals/ReleaseNotes/CentOS7>`_ and CentOS7_FAQ_.
+* `CentOS 7 Release Notes <http://wiki.centos.org/Manuals/ReleaseNotes/CentOS7>`_ and `CentOS7 FAQ`_.
 
 * `RHEL7 documentation <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/>`_
   including `Release Notes <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/>`_.
 
-.. _CentOS7_FAQ: http://wiki.centos.org/FAQ/CentOS7
+.. _CentOS7 FAQ: http://wiki.centos.org/FAQ/CentOS7
 
 AlmaLinux documentation
 ============================
 
-Alma:ref:`Linux` resources:
+AlmaLinux resources:
 
 * `AlmaLinux Wiki <https://wiki.almalinux.org/>`_
 * Mirror list at https://mirrors.almalinux.org/
 * We have a local AlmaLinux_ mirror at https://mirror.fysik.dtu.dk/linux/almalinux/
-* To switch from CentOS 8 to Alma:ref:`Linux` use the EL to AlmaLinux migration tool in https://github.com/AlmaLinux/almalinux-deploy.
+* To switch from CentOS 8 to AlmaLinux use the EL to AlmaLinux migration tool in https://github.com/AlmaLinux/almalinux-deploy.
 
 .. _AlmaLinux: https://almalinux.org/
 
 RockyLinux documentation
 ============================
 
-The Rocky:ref:`Linux` has a `download page <https://rockylinux.org/download>`_ and a `FAQ <https://rockylinux.org/faq/>`_.
+The RockyLinux has a `download page <https://rockylinux.org/download>`_ and a `FAQ <https://rockylinux.org/faq/>`_.
 
 * We have a local RockyLinux_ mirror at https://mirror.fysik.dtu.dk/linux/rockylinux/
 
-Ansible_ 2.9.20 does not have Rocky:ref:`Linux` in the *hostname module* file */usr/lib/python3.6/site-packages/ansible/modules/system/hostname.py*.
+Ansible_ 2.9.20 does not have RockyLinux in the *hostname module* file */usr/lib/python3.6/site-packages/ansible/modules/system/hostname.py*.
 Updates have been committed to Ansible_ 2.9+ in PRs https://github.com/ansible/ansible/pull/74545 and https://github.com/ansible/ansible/issues/74565
 
 .. _RockyLinux: https://rockylinux.org/

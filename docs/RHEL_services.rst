@@ -65,7 +65,7 @@ Then reload services::
 
   systemctl daemon-reload
 
-.. _Systemd: http://en.wikipedia.org/wiki/Systemd
+.. _Systemd: https://en.wikipedia.org/wiki/Systemd
 
 Limit on number of open files
 -----------------------------
@@ -89,7 +89,9 @@ There is currently only a very simple disk management tool::
 
   /usr/bin/gnome-disks
 
-**Note:** This tool seems to be most frozen when used through an SSH connection! It works correctly on the graphical X11 system console.
+.. note::
+
+   This tool seems to be most frozen when used through an SSH connection! It works correctly on the graphical X11 system console.
 
 There is no LVM GUI tool like *system-config-lvm*, so command-line tools must be used.
 
@@ -130,9 +132,9 @@ Also, each NFS client must permit user home directories on NFS by::
 Networking services
 ========================
 
-Networking documentation is in the Networking_Guide_.
+Networking documentation is in the `Networking Guide`_.
 
-.. _Networking_Guide: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html-single/configuring_and_managing_networking/index
+.. _Networking Guide: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html-single/configuring_and_managing_networking/index
 
 iftop network monitoring
 ------------------------------
@@ -154,7 +156,7 @@ Configuration of interfaces uses the NetworkManager_ tool::
 
   nmtui
 
-For other tools see the Networking_Guide_.
+For other tools see the `Networking Guide`_.
 
 Controlling the ``/etc/resolv.conf`` configuration is discussed in https://wiki.archlinux.org/index.php/resolv.conf.
 
@@ -166,7 +168,7 @@ VLAN 802.1Q trunk configuration
 For certain servers it may be desirable to connect directly to different VLAN_ subnets. 
 This requires connecting to a switch port which has the desired VLANs configured in the switch.
 
-.. _VLAN: http://en.wikipedia.org/wiki/Virtual_LAN
+.. _VLAN: https://en.wikipedia.org/wiki/Virtual_LAN
 
 To configure a VLAN_ network interface for, for example, VLAN ID 2 with parent interface enp5s0f1 and IP 10.54.2.xx using ``nmtui`` do:
 
@@ -267,10 +269,10 @@ To query all rules in zones::
 IP_set firewall rules
 -------------------------
 
-IP_sets_ are a framework inside the Linux 2.4.x and 2.6.x kernel which can be used efficiently to create firewall rules for large numbers of IP subnets.
+`IP sets`_ are a framework inside the Linux 2.4.x and 2.6.x kernel which can be used efficiently to create firewall rules for large numbers of IP subnets.
 We document configuration of this in :ref:`Linux_firewall_configuration`.
 
-.. _IP_sets: http://ipset.netfilter.org/
+.. _IP sets: https://ipset.netfilter.org/
 
 DNS servers
 ================
@@ -281,7 +283,7 @@ ISC BIND DNS nameserver
 -------------------------
 
 The ISC_ distributes the latest stable and development releases of the BIND_ DNS nameserver
-available from the ISC_Downloads_ page which also has *Release Notes*.
+available from the `ISC Downloads`_ page which also has *Release Notes*.
 Some important bug fixes in recent ISC_ releases are:
 
 * `Repeated priming queries when doing forwarding <https://gitlab.isc.org/isc-projects/bind9/-/issues/752>`_.
@@ -302,7 +304,9 @@ Start the ISC_ BIND_ named service by::
   systemctl start isc-bind-named
   systemctl enable isc-bind-named
 
-**Important:** Remember to first stop and disable the OS's default named service!
+.. important::
+
+   Remember to first stop and disable the OS's default named service!
 
 Note that due to the nature of Software Collections,
 no BIND_ 9 daemon or utility installed by these packages is available in $PATH by default.
@@ -313,7 +317,7 @@ To be able to use them, do the following:
 
 
 .. _ISC: https://www.isc.org/
-.. _ISC_Downloads: https://www.isc.org/download/
+.. _ISC Downloads: https://www.isc.org/download/
 .. _BIND: https://en.wikipedia.org/wiki/BIND
 .. _Copr: https://copr.fedorainfracloud.org/
 
@@ -355,10 +359,12 @@ Configuring DNS caching server
 For setup of **DNS cache server** see http://www.fatmin.com/2011/10/rhel6-how-to-setup-a-caching-only-dns-server.html.
 An example file is in ``intra4:/etc/named.conf``.
 
-**IMPORTANT:** In order for the DNS caching server to work correctly, it **must** be configured in the *DTU router filters*.
-The caching server's IP-address must be defined as in this example::
+.. important::
 
-  permit udp any eq domain host 130.225.87.35 gt 1023	! DNS cache return
+   In order for the DNS caching server to work correctly, it **must** be configured in the *DTU router filters*.
+   The caching server's IP-address must be defined as in this example::
+
+     permit udp any eq domain host 130.225.87.35 gt 1023   ! DNS cache return
 
 Configuring DNS slave server
 --------------------------------
@@ -392,10 +398,10 @@ Start the DNS server by::
 NFS server configuration
 =============================
 
-RHEL 8 documentation: RHEL8_NFS_server_.
+RHEL 8 documentation: `RHEL8 NFS server`_.
 See `Chapter 3. Exporting NFS shares <https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/deploying_different_types_of_servers/exporting-nfs-shares_deploying-different-types-of-servers>`_.
 
-.. _RHEL8_NFS_server: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/deploying_different_types_of_servers/deploying-an-nfs-server_deploying-different-types-of-servers
+.. _RHEL8 NFS server: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/deploying_different_types_of_servers/deploying-an-nfs-server_deploying-different-types-of-servers
 
 First install these RPMs::
 
@@ -524,10 +530,12 @@ See some advice about installing a TFTP server:
 
 * http://www.bo-yang.net/2015/08/31/centos7-install-tftp-server
 
-**Note:** Multi-homed TFTP servers will likely have problems serving UDP-based requests from clients, for example, by TFTP.
-See:
+.. note::
 
-* https://www.humboldt.co.uk/a-working-tftp-server-for-multi-homed-linux-systems/
+   Multi-homed TFTP servers will likely have problems serving UDP-based requests from clients, for example, by TFTP.
+   See:
+
+   * https://www.humboldt.co.uk/a-working-tftp-server-for-multi-homed-linux-systems/
 
 Install the TFTP server and client package by::
 
@@ -590,7 +598,9 @@ The required configuration files in ``/etc/mail/`` include:
      win.dtu.dk              smtp:[smtp.ait.dtu.dk] 
      student.dtu.dk          smtp:[smtp.ait.dtu.dk]
 
-3. Comment out the line in sendmail.mc blocking all remote connections::
+3. Comment out the line in sendmail.mc blocking all remote connections:
+
+   .. code-block:: none
 
      DAEMON_OPTIONS(`Port=smtp,Addr=127.0.0.1, Name=MTA')dnl
 
@@ -808,7 +818,7 @@ installed by the *net-tools* RPM package.
 Git version control system
 ===============================
 
-To install G:ref:`it` see `Getting Started - Installing Git <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>`_::
+To install Git see `Getting Started - Installing Git <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>`_::
 
   yum install git-all
 

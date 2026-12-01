@@ -6,6 +6,10 @@ OpenSSH configuration of an SSH server
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Secure Shell, or SSH_, is a cryptographic (encrypted) network protocol for initiating text-based shell sessions on remote machines in a secure way.
 
 Due to the increased security issues in SSH_ remote login servers, we collect some information about OpenSSH_ configuration best practices.
@@ -37,20 +41,20 @@ OS-specific documentation:
 OpenSSH security issues
 =======================
 
-* Blog Secure_Secure_Shell_ and its corresponding Secure_Secure_Shell_Wiki_.
+* Blog `Secure Secure Shell`_ and its corresponding `Secure Secure Shell Wiki`_.
 
 * `On OpenSSH and Logjam <https://jbeekman.nl/blog/2015/05/ssh-logjam/>`_.
 
 * `Guide to Deploying Diffie-Hellman for TLS <https://weakdh.org/sysadmin.html>`_.
 
-* A paper Applied_Crypto_Hardening_ (see section 2.2.1 on OpenSSH_ configuration) from https://bettercrypto.org/.
+* A paper `Applied Crypto Hardening`_ (see section 2.2.1 on OpenSSH_ configuration) from https://bettercrypto.org/.
 
-* Mozilla Wiki Security_Guidelines_OpenSSH_.
+* Mozilla Wiki `Security Guidelines OpenSSH`_.
 
-.. _Secure_Secure_Shell: https://stribika.github.io/2015/01/04/secure-secure-shell.html
-.. _Secure_Secure_Shell_Wiki: https://github.com/stribika/stribika.github.io/wiki/Secure-Secure-Shell
-.. _Applied_Crypto_Hardening: https://bettercrypto.org/static/applied-crypto-hardening.pdf
-.. _Security_Guidelines_OpenSSH: https://wiki.mozilla.org/Security/Guidelines/OpenSSH
+.. _Secure Secure Shell: https://stribika.github.io/2015/01/04/secure-secure-shell.html
+.. _Secure Secure Shell Wiki: https://github.com/stribika/stribika.github.io/wiki/Secure-Secure-Shell
+.. _Applied Crypto Hardening: https://bettercrypto.org/static/applied-crypto-hardening.pdf
+.. _Security Guidelines OpenSSH: https://wiki.mozilla.org/Security/Guidelines/OpenSSH
 
 OpenSSH configuration
 =====================
@@ -85,7 +89,7 @@ OpenSSH 5.3
 
 The version 5.3 is found in RHEL/CentOS 6.
 
-In Security_Guidelines_OpenSSH_ is recommended in ``sshd_config``::
+In `Security Guidelines OpenSSH`_ is recommended in ``sshd_config``::
 
   HostKey /etc/ssh/ssh_host_rsa_key
   HostKey /etc/ssh/ssh_host_ecdsa_key
@@ -119,7 +123,7 @@ OpenSSH 6.6
 
 The version 6.6 is found in RHEL/CentOS 7.
 
-The Mozilla Wiki Security_Guidelines_OpenSSH_ recommends for OpenSSH 6.7+::
+The Mozilla Wiki `Security Guidelines OpenSSH`_ recommends for OpenSSH 6.7+::
 
   # Supported HostKey algorithms by order of preference.
   HostKey /etc/ssh/ssh_host_ed25519_key
@@ -153,7 +157,7 @@ The Mozilla Wiki Security_Guidelines_OpenSSH_ recommends for OpenSSH 6.7+::
   # Systrace on OpenBSD, Seccomp on Linux, seatbelt on MacOSX/Darwin, rlimit elsewhere.
   UsePrivilegeSeparation sandbox
 
-The paper Applied_Crypto_Hardening_ recommends::
+The paper `Applied Crypto Hardening`_ recommends::
 
   Protocol 2
   # HostKeys for protocol version 2
@@ -168,7 +172,7 @@ The paper Applied_Crypto_Hardening_ recommends::
   MACs hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-512,hmac-sha2-256,hmac-ripemd160
   KexAlgorithms curve25519-sha256@libssh.org,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1
 
-The Secure_Secure_Shell_Wiki_ recommends for RHEL7.1/CentOS7.1::
+The `Secure Secure Shell Wiki`_ recommends for RHEL7.1/CentOS7.1::
 
   HostKey /etc/ssh/ssh_host_ed25519_key
   HostKey /etc/ssh/ssh_host_rsa_key
@@ -180,7 +184,7 @@ The Secure_Secure_Shell_Wiki_ recommends for RHEL7.1/CentOS7.1::
 --------------------
 
 You may want to check or even recreate the ``/etc/ssh/moduli`` file.
-From Blog Secure_Secure_Shell_:
+From Blog `Secure Secure Shell`_:
 
 If you chose to enable 5 (*diffie-hellman-group-exchange-sha256: Custom DH with SHA2*), 
 open /etc/ssh/moduli if exists, and delete lines where the 5th column is less than 2000::
@@ -198,10 +202,12 @@ If it does not exist, create it::
 
 This will take a while (maybe some hours).
 
-**Note added:**
-If your system runs SELinux_, set the SELinux_ security context::
+.. note::
 
-  chcon -v --type=etc_t /etc/ssh/moduli
+   Added later:
+   If your system runs SELinux_, set the SELinux_ security context::
+
+     chcon -v --type=etc_t /etc/ssh/moduli
 
 Please verify the correct SELinux_ settings::
 

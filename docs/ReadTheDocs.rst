@@ -7,7 +7,7 @@ Click on a heading to expand or collapse it, or use the menu bar on the left.
 If you have a ``Restructured Text`` (RST_) and Sphinx_ based Wiki you can migrate it to ReadTheDocs_ 
 For ``MoinMoin`` based Wikis see also the Moin2Sphinx_ page.
 
-Please read the Example_projects_ page which describes **requirements** for your documentation project.
+Please read the `Example projects`_ page which describes **requirements** for your documentation project.
 You may choose the example-sphinx-basic_ setup.
 
 ReadTheDocs_ is a *Continuous Documentation Deployment* platform for your software project.
@@ -17,7 +17,7 @@ Every time you change something in your documentation, ReadTheDocs_ will detect 
 .. _RST: https://docutils.sourceforge.io/rst.html
 .. _ReadTheDocs: https://readthedocs.org/
 .. _Moin2Sphinx: https://github.com/OleHolmNielsen/Moin2Sphinx
-.. _Example_projects: https://docs.readthedocs.io/en/stable/examples.html
+.. _Example projects: https://docs.readthedocs.io/en/stable/examples.html
 .. _example-sphinx-basic: https://github.com/readthedocs-examples/example-sphinx-basic/
 
 Prerequisites
@@ -59,10 +59,12 @@ Login to ReadTheDocs
 
 Go to the ReadTheDocs_ page and login, or sign up if you are a new user.
 
-**WARNING:** Do **not** login with your GitHub_, GitLab_ or Bitbucket_ login!
-If you do so, ReadTheDocs_ will be granted **full access** to your entire Git_ repository!
-For security reasons you probably do not want to allow this access!
-In stead, create your own personal login account.
+.. warning::
+
+   Do **not** login with your GitHub_, GitLab_ or Bitbucket_ login!
+   If you do so, ReadTheDocs_ will be granted **full access** to your entire Git_ repository!
+   For security reasons you probably do not want to allow this access!
+   In stead, create your own personal login account.
 
 .. _GitHub: https://github.com/
 .. _GitLab: https://about.gitlab.com/
@@ -77,8 +79,11 @@ from the Dashboard_ page.
 Now click the ``Import Manually`` button so that you do not divulge your Git_ login information!
 
 In the *Project Details* page **select carefully a suitable name** for your project.
-**Note:** This name will become the DNS domain name of your documentation pages,
-for example, the name ``My nice documentation`` will become ``https://my-nice-documentation.readthedocs.io``.
+
+.. note::
+
+   This name will become the DNS domain name of your documentation pages,
+   for example, the name ``My nice documentation`` will become ``https://my-nice-documentation.readthedocs.io``.
 
 In the ``Repository URL`` field enter the URL of your Git_ project.
 It is the same URL which you use to make a ``git clone`` command of your code,

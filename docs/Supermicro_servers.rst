@@ -29,7 +29,9 @@ Startup menus:
 
 * One-time boot settings may also be selected in the BIOS **Save&Exit** screen from the list below **Boot override**.
 
-**Note:** The NIC MAC addresses must be read from the BMC web interface, or from the printed server configuration report.
+.. note::
+
+   The NIC MAC addresses must be read from the BMC web interface, or from the printed server configuration report.
 
 Setting a one-time PXE boot
 ----------------------------
@@ -54,8 +56,10 @@ The default is *Dual*.
 
 In *FIXED BOOT ORDER priorities* the *Hard disk* should be first and the *Network:IBA* second (or if desired the other way around).
 
-**NOTE:** UEFI network booting will not work immediately with this setup!
-You must first configure *Onboard LAN Option ROM Type* as shown below!
+.. note::
+
+   UEFI network booting will not work immediately with this setup!
+   You must first configure *Onboard LAN Option ROM Type* as shown below!
 
 Advanced menu
 --------------
@@ -83,13 +87,15 @@ To enable *Sub NUMA Cluster* (SNC_):
 PCIe/PCI/PnP Configuration
 ..........................
 
-**NOTE:** This is where you must configure **UEFI network booting** for the LAN adapter:
+.. note::
 
-* Onboard LAN1 Option ROM (OROM): EFI
+   This is where you must configure **UEFI network booting** for the LAN adapter:
 
-* Network stack configuration:
+   * Onboard LAN1 Option ROM (OROM): EFI
 
-  * IPv6 PXE support: Disabled.
+   * Network stack configuration:
+
+     * IPv6 PXE support: Disabled.
 
 IPMI
 ----
@@ -113,7 +119,9 @@ https://www.supermicro.com/en/support/BMC_Unique_Password
 
 The system unique password for the ADMIN user is located on the top cover of the cabinet in the front left corner.
 
-**Note:** Servers delivered by Nextron have a modified BMC password: *Nextronipmi1*
+.. note::
+
+   Servers delivered by Nextron have a modified BMC password: *Nextronipmi1*
 
 BMC reboot
 ------------
@@ -163,10 +171,12 @@ Log into the BMC web page and go to the **Maintenance** tab:
 
    Browse for the firmware file, it may be like ``BMC_X11AST2500-4101MS_20240624_01.74.15_STDsp.bin``, and start the upgrade.
 
-   **NOTE:** The *IPMI Firmware Update* PDF document states::
+   .. note::
 
-     NOTE !!! Uncheck preserve configuration box during flashing (very important step for FW to work properly). All settings will be reset to default.
-     Uncheck "Preserve configuration" and "Preserve SDR".
+      The *IPMI Firmware Update* PDF document states::
+
+        NOTE !!! Uncheck preserve configuration box during flashing (very important step for FW to work properly). All settings will be reset to default.
+        Uncheck "Preserve configuration" and "Preserve SDR".
 
    **Uncheck** this box::
 
@@ -269,7 +279,7 @@ CUDA
 ----
 
 The CUDA_ toolkit can be downloaded from https://developer.nvidia.com/cuda-downloads.
-There is an installation guide at http://docs.nvidia.com/cuda/cuda-installation-guide-linux
+There is an installation guide at https://docs.nvidia.com/cuda/cuda-installation-guide-linux
 
 Download the repo file and install the CUDA_ tools::
 

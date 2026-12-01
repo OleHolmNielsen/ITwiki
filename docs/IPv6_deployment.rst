@@ -20,11 +20,11 @@ who employ `Cisco routers <http://www.cisco.com/en/US/products/hw/routers/index.
 
 Many technical details of IPv6_ network protocols have been described in the accompanying page :ref:`IPv6_configuration`.
 To learn about IPv6 in general you should first consult that page.
-In particular, you need to understand the new 128-bit IPv6_addressing_.
+In particular, you need to understand the new 128-bit `IPv6 addressing`_.
 
-.. _IPv6: http://en.wikipedia.org/wiki/Ipv6
-.. _IPv4: http://en.wikipedia.org/wiki/Ipv4
-.. _IPv6_addressing: http://www.ipv6.com/articles/general/IPv6-Addressing.htm
+.. _IPv6: https://en.wikipedia.org/wiki/Ipv6
+.. _IPv4: https://en.wikipedia.org/wiki/Ipv4
+.. _IPv6 addressing: http://www.ipv6.com/articles/general/IPv6-Addressing.htm
 
 The IPv6_ deployment steps are presented below and may be summarized as:
 
@@ -34,13 +34,13 @@ The IPv6_ deployment steps are presented below and may be summarized as:
 * In your DNS server configure IPv6_ AAAA records for the testing hosts.
 * Define your DHCPv6_ address allocation strategy.
 * Configure a DHCPv6_ server on your network.
-* Enable Router_Advertisements_.
+* Enable `Router Advertisements`_.
 
 At this point the IPv6_ deployment has been completed.
 
-.. _DHCPv6: http://en.wikipedia.org/wiki/DHCPv6
+.. _DHCPv6: https://en.wikipedia.org/wiki/DHCPv6
 
-.. _Router_Advertisements: https://wiki.fysik.dtu.dk/it/IPv6_configuration#router-advertisements
+.. _Router Advertisements: https://wiki.fysik.dtu.dk/it/IPv6_configuration#router-advertisements
 
 Documentation of IPv6 deployment
 --------------------------------
@@ -74,7 +74,7 @@ Usually a /64 (64 bits out of 128) subnet is allocated to the departmental level
 
 Note that an IPv6_ address consists of exactly 8 *quartets* (i.e., 4 hexadecimal digits) separated by : characters.
 The notation **::** signifies one or more quartets containing zeroes (can be used only once in an address).
-Read more about IPv6_addressing_.
+Read more about `IPv6 addressing`_.
 
 This document assumes that you have chosen appropriate addresses for any fixed-address host in the form::
 
@@ -104,7 +104,7 @@ You should select computers which do not provide any kind of services, for examp
 Select addresses such as 2001:0878:0200:xxxx:yyyy::zzzz with different values for zzzz for each host.
 
 First make sure that your testing hosts have IPv6_ enabled in the OS:
-They should already have Link_Local_ addresses (network fe80::/10, see IPv6_addressing_) which are non-routable, i.e., confined to your local network.
+They should already have `Link Local`_ addresses (network fe80::/10, see `IPv6 addressing`_) which are non-routable, i.e., confined to your local network.
 Check the status of the network interfaces::
 
   ifconfig -a    (Linux)
@@ -141,10 +141,10 @@ On Linux use ``ping6``.
 Reverse-DNS IPv6 setup
 ----------------------
 
-To configure IPv6_ Reverse_DNS_lookup_ (certainly you want this for your servers), your DNS server must be configured for this.
+To configure IPv6_ `Reverse DNS lookup`_ (certainly you want this for your servers), your DNS server must be configured for this.
 This is a bit more involved than the simple forward DNS lookups.
 
-.. _Reverse_DNS_lookup: http://en.wikipedia.org/wiki/Reverse_DNS_lookup
+.. _Reverse DNS lookup: https://en.wikipedia.org/wiki/Reverse_DNS_lookup
 
 Whereas IPv4_ uses the special DNS domain *in-addr.arpa.* for reverse DNS, IPv6_ uses the special domain *ip6.arpa*.
 As with IPv4_, you also need to contact your upstream (university) network administrator to delegate authority of your reverse-DNS domain to your DNS server.
@@ -169,7 +169,7 @@ Strategies for DHCPv6 address allocations
 
 At this stage strategic choices must be made about client authorization and address selection according to your organization's IT security policies.
 
-The Router_Advertisement_flags_ determine how hosts on your local network will configure their IPv6_ addresses:
+The `Router Advertisement flags`_ determine how hosts on your local network will configure their IPv6_ addresses:
 
 * RA flag M=off: Clients are **unmanaged** and will form IPv6_ addresses automatically on their own.
 
@@ -184,7 +184,7 @@ The **managed** strategy may be required by your organization's IT security poli
 The **unmanaged** strategy will prohibit the above IT security related points.
 This may be acceptable in a public area network, for example.
 
-.. _Router_Advertisement_flags: https://wiki.fysik.dtu.dk/it/IPv6_configuration#router-advertisement-flags
+.. _Router Advertisement flags: https://wiki.fysik.dtu.dk/it/IPv6_configuration#router-advertisement-flags
 
 For further information read the dhcpv6-service_ page.
 
@@ -194,7 +194,7 @@ Setting up a DHCPv6 server
 It is **mandatory** that your network has a DHCPv6_ server on your local network.
 At a minimum the DHCPv6 service has the following function:
 
-* Inform DHCPv6 clients about the addresses of their local recursive DNS_resolvers_.
+* Inform DHCPv6 clients about the addresses of their local recursive `DNS resolvers`_.
 
 Optionally, a number of other data may be offered by the DHCPv6_ server, for example:
 
@@ -205,29 +205,29 @@ For further information read the dhcpv6-service_ page.
 
 .. _dhcpv6-service: https://wiki.fysik.dtu.dk/it/IPv6_configuration#dhcpv6-service
 
-.. _DNS_resolvers: http://en.wikipedia.org/wiki/Domain_Name_System#DNS_resolvers
+.. _DNS resolvers: https://en.wikipedia.org/wiki/Domain_Name_System#DNS_resolvers
 
 
 Testing the DHCPv6 service
 --------------------------
 
-Even in the absence of Router_Advertisements_, you can start the dhcpv6-service_ and test it.
+Even in the absence of `Router Advertisements`_, you can start the dhcpv6-service_ and test it.
 The DHCPv6_ server will be listening on port 547 and offer DHCPv6_ address leases to all IPv6_-enabled clients.
 You should monitor the server's log to see if things are working correctly.
 
 Client machines IPv6_ address setup should be monitored at this stage to make sure the correct IPv6_ addresses have been assigned from the DHCPv6_ server.
-Any additional automatically formed IPv6_ addresses (besides the required fe80:: Link_Local_ network) outside the scope of the DHCPv6_ server should be investigated,
+Any additional automatically formed IPv6_ addresses (besides the required fe80:: `Link Local`_ network) outside the scope of the DHCPv6_ server should be investigated,
 as it may point to incorrect configuration.
 
 See the above section *Manual IPv6 address testing*.
 Further information is in the OS-specific subsections in :ref:`IPv6_configuration` for various operating systems (Windows, Linux) which we have tested.
 
-.. _Link_Local: http://en.wikipedia.org/wiki/Link-local_address
+.. _Link Local: https://en.wikipedia.org/wiki/Link-local_address
 
 Enabling IPv6: Router Advertisements
 ====================================
 
-Hosts on your network will not configure routable IPv6_ addresses until Router_Advertisements_ (RA) are being sent on the Link_Local_ (see IPv6_addressing_) IPv6_ local network.
+Hosts on your network will not configure routable IPv6_ addresses until `Router Advertisements`_ (RA) are being sent on the `Link Local`_ (see `IPv6 addressing`_) IPv6_ local network.
 
 The following steps are required:
 
@@ -240,11 +240,11 @@ The following steps are required:
 
    * You must be very careful that all of the above prerequisites have been successfully configured and tested before proceeding!
 
-4. Router_Advertisements_ must be configured differently depending on your DHCPv6_ addressing standard:
+4. `Router Advertisements`_ must be configured differently depending on your DHCPv6_ addressing standard:
 
    * Auto-configured **unmanaged** IPv6_ addresses: The RA prefix length **must** be included in the RAs.
    * DHCPv6_ **managed** addresses: The RA prefix length **must not** be included in the RAs or,
-     alternatively, the Router_Advertisement_flags_ field "A" (*Address Configuration Flag*) must be set to *off*.
+     alternatively, the `Router Advertisement flags`_ field "A" (*Address Configuration Flag*) must be set to *off*.
 
 Testing IPv6
 ------------

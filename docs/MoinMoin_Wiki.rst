@@ -6,6 +6,10 @@ Management of MoinMoin wikis for beginners
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 *Rationale for this page:* 
 The official and unofficial `MoinMoin <http://moinmo.in/>`_ documentation pages are sadly difficult to use when you need to do standard system administration tasks,
 such as configuring and upgrading a `MoinMoin <http://moinmo.in/>`_ wiki.
@@ -102,7 +106,7 @@ To get ``moin`` syntax help use::
 Documentation of MoinMoin
 =========================
 
-`About MoinMoin <http://en.wikipedia.org/wiki/MoinMoin>`_ (Wikipedia article).
+`About MoinMoin <https://en.wikipedia.org/wiki/MoinMoin>`_ (Wikipedia article).
 
 There are some `MoinMoin HowTos <http://moinmo.in/HowTo>`_ and a list of `Help pages <http://moinmo.in/HelpIndex>`_.
 
@@ -145,7 +149,7 @@ The data files **must** be owned by user *apache* (so they can be changed), so i
 
 in case some files do not have the correct ownership.
 
-If your system has `SELinux <http://en.wikipedia.org/wiki/Selinux>`_ enabled and enforcing, you probably need to change the *SELinux* file context of the MoinMoin pages::
+If your system has `SELinux <https://en.wikipedia.org/wiki/Selinux>`_ enabled and enforcing, you probably need to change the *SELinux* file context of the MoinMoin pages::
 
   chcon -R -t httpd_sys_content_t /var/moin
 
@@ -211,11 +215,13 @@ For the farm's *Wiki instances*, check that the correct URL pattern is used in t
       ("it",  r"^wiki.example.com/it.*$"),
   ]
 
-**Note:** With MoinMoin version 1.9 and above the syntax is slightly different::
+.. note::
 
-  wikis = [
-      ("it",  r"^https://wiki\.example\.com/it.*$"),
-  ]
+   With MoinMoin version 1.9 and above the syntax is slightly different::
+
+     wikis = [
+         ("it",  r"^https://wiki\.example\.com/it.*$"),
+     ]
 
 Creating or adding a new Wiki
 -----------------------------
@@ -310,7 +316,7 @@ The procedure for creating a new account is:
 
 MoinMoin stores a permanent cookie in your browser so the user will remain logged in.
 
-There **does not** seem to be a MoinMoin interface to the `Linux PAM authentication <http://en.wikipedia.org/wiki/Linux_PAM>`_ modules,
+There **does not** seem to be a MoinMoin interface to the `Linux PAM authentication <https://en.wikipedia.org/wiki/Linux_PAM>`_ modules,
 so there doesn't seem to be any way to use Linux system username/password accounts.
 
 Administrators can manage user accounts in MoinMoin, please see http://moinmo.in/HelpOnUserHandling.

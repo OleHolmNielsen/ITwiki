@@ -5,6 +5,10 @@ HP DL160 G6 Intel Nehalem compute node
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 In May/June 2009 we expect to receive the first HP DL160 G6 Intel Nehalem compute nodes.
 
 HP product info and support
@@ -120,8 +124,10 @@ The initial CentOS 5.3 installation has very bad disk performance even with `pci
 
 See https://bugzilla.redhat.com/show_bug.cgi?id=439391 (postings at the end).
 
-**Note**: after the kickstart installation please make sure that ``/etc/grub.conf`` contains
-the necessary kernel flags.
+.. note::
+
+   After the kickstart installation please make sure that ``/etc/grub.conf`` contains
+   the necessary kernel flags.
 
 CentOS 5.3 does **not** fix this problem (tested with kernel 2.6.18-128.1.6.el5PAE), so `noprobe` flags are still needed.
 This solution obsoletes the kernel replacement stuff documented below.

@@ -34,24 +34,24 @@ Note that you may have to specify a single, working SSH key.
 .. _PEI: https://uefi.org/specs/PI/1.8/V1_Services_PEI.html
 .. _DXE: https://uefi.org/specs/PI/1.8/V2_Overview.html
 .. _PXE: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
-.. _MAC_address: https://en.wikipedia.org/wiki/MAC_address
+.. _MAC address: https://en.wikipedia.org/wiki/MAC_address
 .. _BMC: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface#Baseboard_management_controller
 .. _DHCP: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
 
 Ethernet MAC address from BMC GUI
 ===================================
 
-The system's Ethernet MAC_address_ required for configuring the server's
+The system's Ethernet `MAC address`_ required for configuring the server's
 Linux Ethernet interface(s) in DHCP_.
 This can be read from the BMC_ GUI interface:
 
 * In the BMC_ web GUI go to ``Inventory->PCI Adapters`` and locate the desired Ethernet interface for the Linux OS.
-  Click the right-arrow on the adapter, then select ``Physical ports`` and locate the ``Burned-in Address`` (MAC_address_).
-  The MAC_address_ must be added to the DHCP_ server's configuration.
+  Click the right-arrow on the adapter, then select ``Physical ports`` and locate the ``Burned-in Address`` (`MAC address`_).
+  The `MAC address`_ must be added to the DHCP_ server's configuration.
 
-* Optional: It *may* be possible afterwards to find the adapter MAC_address_ in the menu item ``Server Configuration``
+* Optional: It *may* be possible afterwards to find the adapter `MAC address`_ in the menu item ``Server Configuration``
   and click on the ``Adapters`` menu.
-  Identify the desired network adapter and read the MAC_address_ the ``Permanent Address`` heading.
+  Identify the desired network adapter and read the `MAC address`_ the ``Permanent Address`` heading.
 
 XClarity Provisioning Manager
 ==================================
@@ -192,7 +192,7 @@ BMC network settings
 You may change the ``BMC Configuration->Network`` settings:
 
 * Change the ``Network Interface Port`` (if available) to ``Dedicated`` (default may be LOM).
-  Note that the ports' MAC_address_ are different for the different Ethernet ports!
+  Note that the ports' `MAC address`_ are different for the different Ethernet ports!
 
 * Select ``Obtain Hostname from DHCP``.
   Alternatively, change the ``Host Name`` field to the BMC_'s DNS_ name. 
@@ -213,7 +213,7 @@ Modify the ``DNS and DDNS`` settings:
 
 * Disable ``Use DNS to discover Lenovo XClarity Administrator``.
 
-  Explanation: By default the BMC_ will periodically search DNS_ for a SRV_record_ ``_lxca._tcp`` in your DNS_ domain.
+  Explanation: By default the BMC_ will periodically search DNS_ for a `SRV record`_ ``_lxca._tcp`` in your DNS_ domain.
   If an LXCA_ instance is found, the BMC_ will attempt to announce its presence to the selected address of LXCA_ instance.
 
   Note: Your network may have a DNS_ configuration which advertises the address of a *Lenovo XClarity Administrator* (LXCA_) instance.
@@ -228,7 +228,7 @@ see the :ref:`XClarity_Essentials_OneCLI` page.
 .. _DDNS: https://en.wikipedia.org/wiki/Dynamic_DNS
 .. _LXCA: https://sysmgt.lenovofiles.com/help/index.jsp?topic=%2Fcom.lenovo.lxca.doc%2Flxca_overview.html
 .. _DNS: https://en.wikipedia.org/wiki/Domain_Name_System
-.. _SRV_record: https://en.wikipedia.org/wiki/SRV_record
+.. _SRV record: https://en.wikipedia.org/wiki/SRV_record
 
 IPMI over Lan
 ...................
@@ -243,7 +243,9 @@ When using the Linux FreeIPMI_ CLI commands use the `-I CIPHER-SUITE-ID` option,
 
   ipmipower -I 17 -D LAN_2_0 ....
 
-**NOTE:** Some BMC_ brands (HPE, SuperMicro) unfortunately only support the default cipher suite ``-I 3`` and will reject connections with ``-I 17``.
+.. note::
+
+   Some BMC_ brands (HPE, SuperMicro) unfortunately only support the default cipher suite ``-I 3`` and will reject connections with ``-I 17``.
 
 .. _FreeIPMI: https://www.gnu.org/software/freeipmi/
 
@@ -271,7 +273,7 @@ In the console go to the menu ``UEFI Setup``:
 * In ``System Settings -> Network -> Network Stack Settings`` you probably want to Disable ``IPv6 PXE Support``.
 
 * In ``System Settings -> Network -> Network Boot Settings`` you have to **unconfigure PXE**
-  for each individual NIC in the MAC_address_ submenu that will never be used for network PXE_ booting:
+  for each individual NIC in the `MAC address`_ submenu that will never be used for network PXE_ booting:
 
   - Set ``UEFI PXE Mode`` to Disabled.
   - Set ``Legacy PXE Mode`` to Disabled.

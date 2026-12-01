@@ -6,20 +6,20 @@ Lenovo SD650-N_V2 server
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-This page contains information about Lenovo SD650-N_V2_ servers deployed in our cluster.
-The Lenovo ThinkSystem SD650-N_V2_ is a 2-socket 1U server that features the Intel Xeon family of processors and 4 A100_ GPUs and an NVLink_ interconnect. 
+This page contains information about Lenovo `SD650-N V2`_ servers deployed in our cluster.
+The Lenovo ThinkSystem `SD650-N V2`_ is a 2-socket 1U server that features the Intel Xeon family of processors and 4 A100_ GPUs and an NVLink_ interconnect. 
 
 The nodes are housed in the upgraded ThinkSystem DW612S_ enclosure.
 
 .. _DW612S: https://pubs.lenovo.com/dw612s_neptune_enclosure/
-.. _SD650-N_V2: https://lenovopress.lenovo.com/lp1396-thinksystem-sd650-n-v2-server
+.. _SD650-N V2: https://lenovopress.lenovo.com/lp1396-thinksystem-sd650-n-v2-server
 .. _A100: https://www.nvidia.com/en-us/data-center/a100/
 .. _NVLink: https://en.wikipedia.org/wiki/NVLink
 
 Documentation and software
 ==========================
 
-Lenovo provides SD650-N_V2_ information and downloads:
+Lenovo provides `SD650-N V2`_ information and downloads:
 
 * https://pubs.lenovo.com/sd650-n-v2/
 
@@ -37,7 +37,7 @@ Inquire GPU status with::
 
   nvidia-smi
 
-The SD650-N_V2_ server has 4 A100_ GPUs with NVLink_ interconnect.
+The `SD650-N V2`_ server has 4 A100_ GPUs with NVLink_ interconnect.
 Inquire about the NVLink_ status::
 
   nvidia-smi nvlink --status

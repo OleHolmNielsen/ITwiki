@@ -10,14 +10,14 @@ The *XFS filesystem* may be used as an alternative to *ext3* when large disks (>
 XFS filesystems can be up to 8 Exabytes in size.
 
 XFS was created by Silicon Graphics in 1993 for their IRIX OS, but is available in Linux as well.
-See the Wikipedia article on `XFS <http://en.wikipedia.org/wiki/XFS>`_.
+See the Wikipedia article on `XFS <https://en.wikipedia.org/wiki/XFS>`_.
 
 XFS documentation
 ============================
 
-There is an `XFS information page <http://xfs.org/>`_ containing an XFS_FAQ_.
+There is an `XFS information page <http://xfs.org/>`_ containing an `XFS FAQ`_.
 
-.. _XFS_FAQ: http://xfs.org/index.php/XFS_FAQ
+.. _XFS FAQ: https://xfs.org/index.php/XFS_FAQ
 
 The developers at SGI have a *Developer Central Open Source* page at http://oss.sgi.com/projects/xfs/.
 
@@ -185,13 +185,13 @@ To address this, use the inode64 mount option. This option configures XFS to all
 
   mount -o inode64 /dev/device /mount/point
 
-See XFS_inode64_ and `8.2. Mounting an XFS File System <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Storage_Administration_Guide/xfsmounting.html>`_.
+See `XFS inode64`_ and `8.2. Mounting an XFS File System <https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/6/html/Storage_Administration_Guide/xfsmounting.html>`_.
 
 Mounting with inode64 may be the solution, but then one cannot revert this mount option later for kernels < 2.6.35!
 
-.. _XFS_inode64: http://xfs.org/index.php/XFS_FAQ#Q:_What_is_the_inode64_mount_option_for.3F
+.. _XFS inode64: https://xfs.org/index.php/XFS_FAQ#Q:_What_is_the_inode64_mount_option_for.3F
 
-There are also some warnings about applications and NFS when using XFS_inode64_: https://hpc.uni.lu/blog/2014/xfs-and-inode64/
+There are also some warnings about applications and NFS when using `XFS inode64`_: https://hpc.uni.lu/blog/2014/xfs-and-inode64/
 
 XFS performance optimization
 ============================
@@ -309,8 +309,8 @@ Assume that the XFS filesystem is mounted on ``/u3/raid``, then it is extended t
 Shrinking an XFS filesystem ?
 =======================================================
 
-If you would like to shrink an XFS filesystem, this is **not possible** as explained in this XFS_FAQ_:
-`Is there a way to make a XFS filesystem larger or smaller? <http://xfs.org/index.php/XFS_FAQ#Q:_Is_there_a_way_to_make_a_XFS_filesystem_larger_or_smaller.3F>`_.
+If you would like to shrink an XFS filesystem, this is **not possible** as explained in this `XFS FAQ`_:
+`Is there a way to make a XFS filesystem larger or smaller? <https://xfs.org/index.php/XFS_FAQ#Q:_Is_there_a_way_to_make_a_XFS_filesystem_larger_or_smaller.3F>`_.
 
 Remove a disk from a volume group
 =======================================================
@@ -383,8 +383,8 @@ XFS filesystem gives "No space left on device" errors
 This error message may be given even when there is plenty of free disk space.
 The reason is a problem with all inodes being located below 1 TB disk size, see 
 `this thread <http://oss.sgi.com/archives/xfs/2009-01/msg01031.html>`_ 
-and the `XFS FAQ on No space left <http://xfs.org/index.php/XFS_FAQ#Q:_Why_do_I_receive_No_space_left_on_device_after_xfs_growfs.3F>`_ 
-and the XFS_FAQ_ on XFS_inode64_.
+and the `XFS FAQ on No space left <https://xfs.org/index.php/XFS_FAQ#Q:_Why_do_I_receive_No_space_left_on_device_after_xfs_growfs.3F>`_ 
+and the `XFS FAQ`_ on `XFS inode64`_.
 
 There is a Red Hat `Knowledge base <https://access.redhat.com/site/solutions/657283>`_ article about this.
 

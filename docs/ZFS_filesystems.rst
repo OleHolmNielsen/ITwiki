@@ -8,31 +8,33 @@ Click on a heading to expand or collapse it, or use the menu bar on the left.
 
 The ZFS_ filesystem is an alternative to XFS_.
 While introduced originally in the Solaris_ OS,
-ZFS_ has been ported to ZFS_on_Linux_.
+ZFS_ has been ported to `ZFS on Linux`_.
 See also the OpenZFS_ developers page.
 
 .. _ZFS: https://en.wikipedia.org/wiki/ZFS
-.. _ZFS_on_Linux: https://zfsonlinux.org/
+.. _ZFS on Linux: https://zfsonlinux.org/
 .. _OpenZFS: https://openzfs.org/wiki/Main_Page
 .. _Solaris: https://en.wikipedia.org/wiki/Oracle_Solaris
-.. _XFS: http://en.wikipedia.org/wiki/XFS
+.. _XFS: https://en.wikipedia.org/wiki/XFS
 
 ZFS documentation
 ============================
 
-**NOTICE:** Aaron_Toponce_ ’s documentation is apparently not available any longer since early 2024!!
-You may find a ZFS_web_archive_ copy of this documentation.
+.. note::
 
-* Getting_Started_ with ZFS_ including an RHEL-based-distro_ guide.
+   `Aaron Toponce`_ ’s documentation is apparently not available any longer since early 2024!!
+   You may find a `ZFS web archive`_ copy of this documentation.
+
+* `Getting Started <Getting_Started_>`__ with ZFS_ including an RHEL-based-distro_ guide.
 
 * `Klara articles <https://klarasystems.com/articles/>`_
   including `DKMS vs kmod: The Essential Guide for ZFS on Linux <https://klarasystems.com/articles/dkms-vs-kmod-the-essential-guide-for-zfs-on-linux/>`_.
 
-* First time OpenZFS users are encouraged to check out Aaron_Toponce_ ’s excellent documentation.
+* First time OpenZFS users are encouraged to check out `Aaron Toponce`_ ’s excellent documentation.
 
-* Best_practices_ and caveats.
+* `Best practices`_ and caveats.
 
-* OpenZFS_Newcomers_ documentation and FAQ_.
+* `OpenZFS Newcomers`_ documentation and FAQ_.
 
 * `ZFS Basic Concepts <https://openzfs.github.io/openzfs-docs/Basic%20Concepts/index.html>`_.
 
@@ -51,17 +53,17 @@ You may find a ZFS_web_archive_ copy of this documentation.
 * `ZFS 101—Understanding ZFS storage and performance <https://arstechnica.com/information-technology/2020/05/zfs-101-understanding-zfs-storage-and-performance/>`_
   and `ZFS fans, rejoice—RAIDz expansion will be a thing very soon <https://arstechnica.com/gadgets/2021/06/raidz-expansion-code-lands-in-openzfs-master/>`_.
 
-* ZFS_checksums_ are a key feature of ZFS_ and an important differentiator for ZFS_ over other RAID implementations and filesystems. 
+* `ZFS checksums`_ are a key feature of ZFS_ and an important differentiator for ZFS_ over other RAID implementations and filesystems. 
 
 .. _Getting_Started: https://openzfs.github.io/openzfs-docs/Getting%20Started/index.html
 .. _RHEL-based-distro: https://openzfs.github.io/openzfs-docs/Getting%20Started/RHEL-based%20distro/index.html
-.. _Aaron_Toponce: https://pthree.org/2012/12/04/zfs-administration-part-i-vdevs/
-.. _ZFS_web_archive: https://web.archive.org/web/20230904234829/https://pthree.org/2012/04/17/install-zfs-on-debian-gnulinux/
-.. _Best_practices: https://pthree.org/2012/12/13/zfs-administration-part-viii-zpool-best-practices-and-caveats/
-.. _OpenZFS_Newcomers: https://openzfs.org/wiki/Newcomers
+.. _Aaron Toponce: https://pthree.org/2012/12/04/zfs-administration-part-i-vdevs/
+.. _ZFS web archive: https://web.archive.org/web/20230904234829/https://pthree.org/2012/04/17/install-zfs-on-debian-gnulinux/
+.. _Best practices: https://pthree.org/2012/12/13/zfs-administration-part-viii-zpool-best-practices-and-caveats/
+.. _OpenZFS Newcomers: https://openzfs.org/wiki/Newcomers
 .. _Lustre: https://wiki.lustre.org/Main_Page
 .. _FAQ: https://openzfs.github.io/openzfs-docs/Project%20and%20Community/FAQ.html
-.. _ZFS_checksums: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Checksums.html
+.. _ZFS checksums: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Checksums.html
 .. _zpool_concepts: https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html
 
 Installation of ZFS
@@ -72,7 +74,7 @@ Make sure to remove any old preexisting release 2.2 (or similar) repo files befo
 
   dnf remove zfs-release
 
-Following the RHEL-based-distro_ guide, enable the *zfs-release* version 3-0 repo from ZFS_on_Linux_::
+Following the RHEL-based-distro_ guide, enable the *zfs-release* version 3-0 repo from `ZFS on Linux`_::
 
   dnf install https://zfsonlinux.org/epel/zfs-release-3-0$(rpm --eval "%{dist}").noarch.rpm
 
@@ -89,7 +91,7 @@ Then activate the ZFS_ kernel module::
 
   /sbin/modprobe zfs
 
-The alternative *kABI-tracking kmod* installation method may break the ZFS_on_Linux_ software after kernel upgrades.
+The alternative *kABI-tracking kmod* installation method may break the `ZFS on Linux`_ software after kernel upgrades.
 
 .. _DKMS: https://en.wikipedia.org/wiki/Dynamic_Kernel_Module_Support
 .. _RHEL: https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux_derivatives
@@ -164,7 +166,7 @@ This can me modified like in this example::
 Trying out ZFS
 ====================
 
-Aaron_Toponce_ 's page has some initial examples.
+`Aaron Toponce`_ 's page has some initial examples.
 
 Create a simple zpool_ named *tank* with 4 unused drives (wwn-0x5000cca232ae2514 wwn-0x5000cca232aaef30 wwn-0x5000cca232adc8ac wwn-0x5000cca232add4cc)::
 
@@ -190,7 +192,9 @@ Destroy the testing zpool_ created above with zpool-destroy_::
 
   zpool destroy tank
 
-**WARNING:** The zpool-destroy_ command will **destroy your ZFS pool without any warnings!!**.
+.. warning::
+
+   The zpool-destroy_ command will **destroy your ZFS pool without any warnings!!**.
 
 .. _zpool-destroy: https://openzfs.github.io/openzfs-docs/man/master/8/zpool-destroy.8.html
 
@@ -224,7 +228,7 @@ You should make a record of the above mapping of WWN_ names to Linux disk device
 Create RAIDZ disks
 ------------------------
 
-Read the zpool_concepts_ page about VDEV_ devices, Hot_spare_ etc.
+Read the zpool_concepts_ page about VDEV_ devices, `Hot spare`_ etc.
 
 To setup a RAIDZ_ pool ``<poolname>`` with RAIDZ-1, we use zpool-create_ with the "raidz1" VDEV_, for example::
 
@@ -248,7 +252,7 @@ or add a new VDEV_ device with zpool-add_ to an existing pool::
 
   zpool add <poolname>   raidz2 wwn-0x5000cca232add7e0 wwn-0x5000cca232ae3878 wwn-0x5000cca232ae0c14 wwn-0x5000cca232aa1dec
 
-You may even designate one or more Hot_spare_ disks to the pool, for example a single spare disk ``sdm``::
+You may even designate one or more `Hot spare`_ disks to the pool, for example a single spare disk ``sdm``::
 
   zpool create <poolname>   raidz2 wwn-0x5000cca232ae2514 wwn-0x5000cca232aaef30 wwn-0x5000cca232adc8ac wwn-0x5000cca232add4cc   raidz2 wwn-0x5000cca232add7e0 wwn-0x5000cca232ae3878 wwn-0x5000cca232ae0c14 wwn-0x5000cca232aa1dec   spare sdm
 
@@ -261,19 +265,19 @@ Check the status of the pools::
 .. _zpool-set: https://openzfs.github.io/openzfs-docs/man/master/8/zpool-set.8.html
 .. _RAIDZ: https://www.raidz-calculator.com/raidz-types-reference.aspx
 .. _VDEV: https://www.45drives.com/community/articles/how-zfs-organizes-its-data/
-.. _Hot_spare: https://en.wikipedia.org/wiki/Hot_spare
+.. _Hot spare: https://en.wikipedia.org/wiki/Hot_spare
 
 Special Allocation Class
 ----------------------------
 
-Allocations in the Special_class_ are dedicated to specific block types.
+Allocations in the `Special class`_ are dedicated to specific block types.
 By default, this includes all metadata, the indirect blocks of user data, intent log (in absence of separate log device), and deduplication tables.
 The class can also be provisioned to accept small file blocks or zvol blocks on a per dataset granularity.
 
-Pros and cons of the Special_class_ is also discussed in 
+Pros and cons of the `Special class`_ is also discussed in 
 `OpenZFS – Understanding ZFS vdev Types <https://klarasystems.com/articles/openzfs-understanding-zfs-vdev-types/>`_.
 
-.. _Special_class: https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html#Special_Allocation_Class
+.. _Special class: https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html#Special_Allocation_Class
 
 Adding disks for an SLOG
 ------------------------------
@@ -293,7 +297,7 @@ Use ``/dev/disk/by-id/*`` disk names with ZFS_ in stead of ``/dev/sd*`` which co
 Add SLOG and ZIL disks
 ...........................
 
-This section shows how to configure an L2ARC_cache_ on 2 disk devices.
+This section shows how to configure an `L2ARC cache`_ on 2 disk devices.
 
 To add 2 disks, for example ``sdb`` and ``sdc``, to the SLOG, first identify the device WWN_ names::
 
@@ -340,7 +344,7 @@ Cache and mirror devices can be removed, if necessary, by the zpool-remove_ comm
 where the disks are listed by the zpool-status_ command.
 
 .. _zpool-remove: https://openzfs.github.io/openzfs-docs/man/8/zpool-remove.8.html
-.. _L2ARC_cache: https://pthree.org/2012/12/07/zfs-administration-part-iv-the-adjustable-replacement-cache/
+.. _L2ARC cache: https://pthree.org/2012/12/07/zfs-administration-part-iv-the-adjustable-replacement-cache/
 .. _WWN: https://en.wikipedia.org/wiki/World_Wide_Name
 
 Add SLOG and ZIL on Optane NVDIMM persistent memory
@@ -355,8 +359,8 @@ Display NVDIMM devices by::
 
   ipmctl show -dimm
 
-This section show how to configure an L2ARC_cache_
-using NVDIMM_ 3D_XPoint_ known as *Intel Optane* persistent memory DIMM modules.
+This section show how to configure an `L2ARC cache`_
+using NVDIMM_ `3D XPoint`_ known as *Intel Optane* persistent memory DIMM modules.
 
 Partition the NVDIMM_ disks::
 
@@ -368,7 +372,7 @@ and then add the **disk partitions 1 and 2** as ZFS_ cache and log::
   zpool add <pool-name> log mirror /dev/pmem0p1 /dev/pmem1p1 cache /dev/pmem0p2 /dev/pmem1p2 
 
 .. _NVDIMM: https://en.wikipedia.org/wiki/NVDIMM
-.. _3D_XPoint: https://en.wikipedia.org/wiki/3D_XPoint
+.. _3D XPoint: https://en.wikipedia.org/wiki/3D_XPoint
 .. _PMem: https://docs.pmem.io/persistent-memory/
 
 ARC RAM cache
@@ -378,7 +382,7 @@ ARC RAM cache
 This is accomplished by keeping track of both frequently used and recently used pages plus a recent eviction history for both.
 
 ZFS automatically uses RAM memory for ARC_ caching, and by default 50% of RAM memory is used for ARC_ caching.
-There is also a secondary ARC_ cache called L2ARC_cache_ (**Level II Adaptive Replacement Cache**) using fast persistent storage.
+There is also a secondary ARC_ cache called `L2ARC cache`_ (**Level II Adaptive Replacement Cache**) using fast persistent storage.
 
 The ``arc_summary`` command prints statistics on the ZFS_ ARC_ Cache and other information, for example::
 
@@ -403,7 +407,7 @@ The ``arc_summary`` command prints statistics on the ZFS_ ARC_ Cache and other i
         Metadata (buffer content) allocated size:       0.1 %  161.5 MiB
   ...
 
-The arcstat_ command reports ZFS ARC_ and L2ARC_cache_ statistics.
+The arcstat_ command reports ZFS ARC_ and `L2ARC cache`_ statistics.
 
 .. _ARC: https://en.wikipedia.org/wiki/Adaptive_replacement_cache
 .. _arcstat: https://openzfs.github.io/openzfs-docs/man/master/1/arcstat.1.html
@@ -411,7 +415,7 @@ The arcstat_ command reports ZFS ARC_ and L2ARC_cache_ statistics.
 ZFS pool capacity should be under 80%
 -------------------------------------------
 
-From the Best_practices_ page:
+From the `Best practices`_ page:
 
 * Keep ZFS_ pool capacity under 80% for best performance.
   Due to the copy-on-write nature of ZFS_, the filesystem gets heavily fragmented.
@@ -433,7 +437,7 @@ ZFS Compression
 ------------------
 
 Compression is transparent with ZFS_ if you enable it,
-see the Compression_and_Deduplication_ page.
+see the `Compression and Deduplication`_ page.
 This means that every file you store in your pool can be compressed.
 From your point of view as an application, the file does not appear to be compressed, but appears to be stored uncompressed. 
 
@@ -446,7 +450,7 @@ Monitor compression::
 
   zfs get compressratio <pool-name>
 
-.. _Compression_and_Deduplication: https://pthree.org/2012/12/18/zfs-administration-part-xi-compression-and-deduplication/
+.. _Compression and Deduplication: https://pthree.org/2012/12/18/zfs-administration-part-xi-compression-and-deduplication/
 
 Create ZFS filesystems
 ---------------------------
@@ -465,7 +469,7 @@ ZFS_ filesystems can be unmounted and mounted manually by zfs_mount_ commands::
 ZFS Snapshots and clones
 ------------------------
 
-zfs-snapshot_ is similar to a Linux LVM snapshot, see Snapshots_and_clones_.
+zfs-snapshot_ is similar to a Linux LVM snapshot, see `Snapshots and clones`_.
 
 You can list snapshots by two methods::
 
@@ -483,7 +487,9 @@ To destroy a snapshot use zfs-destroy_::
 
   zfs destroy [-Rdnprv] filesystem|volume@snap[%snap[,snap[%snap]]]
 
-**WARNING:** The zfs-destroy_ command will **destroy your ZFS volume without any warnings!!**.
+.. warning::
+
+   The zfs-destroy_ command will **destroy your ZFS volume without any warnings!!**.
 
 It is recommended to create a zfs-snapshot_ and use zfs-hold_ to prevent zfs-destroy_ from destroying accidentally, 
 see `prevent dataset/zvol from accidental destroy  <https://www.reddit.com/r/zfs/comments/suh9nx/prevent_datasetzvol_from_accidental_destroy/>`_.
@@ -505,13 +511,13 @@ General snapshot advice:
 
 .. _zfs-snapshot: https://openzfs.github.io/openzfs-docs/man/master/8/zfs-snapshot.8.html
 .. _zfs-destroy: https://openzfs.github.io/openzfs-docs/man/master/8/zfs-destroy.8.html
-.. _Snapshots_and_clones: https://pthree.org/2012/12/19/zfs-administration-part-xii-snapshots-and-clones/
+.. _Snapshots and clones: https://pthree.org/2012/12/19/zfs-administration-part-xii-snapshots-and-clones/
 .. _zfs-auto-snapshot: https://github.com/zfsonlinux/zfs-auto-snapshot
 
 ZFS backups
 --------------
 
-Backup of ZFS_ filesystems to a remote storage may be done by Sending_and_receiving_filesystems_.
+Backup of ZFS_ filesystems to a remote storage may be done by `Sending and receiving filesystems`_.
 
 A ZFS_ snapshot can be sent to a remote system like this example::
 
@@ -523,7 +529,7 @@ There are several tools for performing such backups:
 
 * https://serverfault.com/questions/842531/how-to-perform-incremental-continuous-backups-of-zfs-pool
 
-.. _Sending_and_receiving_filesystems: https://pthree.org/2012/12/20/zfs-administration-part-xiii-sending-and-receiving-filesystems/
+.. _Sending and receiving filesystems: https://pthree.org/2012/12/20/zfs-administration-part-xiii-sending-and-receiving-filesystems/
 
 zfs-autobackup
 ..............
@@ -612,9 +618,9 @@ Scrub and Resilver disks
 --------------------------
 
 With ZFS_ on Linux, detecting and correcting silent data errors is done through scrubbing the disks,
-see the Scrub_and_Resilver_ or Resilver_ pages.
+see the `Scrub and Resilver`_ or Resilver_ pages.
 
-.. _Scrub_and_Resilver: https://web.archive.org/web/20230828015540/https://pthree.org/2012/12/11/zfs-administration-part-vi-scrub-and-resilver/
+.. _Scrub and Resilver: https://web.archive.org/web/20230828015540/https://pthree.org/2012/12/11/zfs-administration-part-vi-scrub-and-resilver/
 
 Scrubbing can be made regularly with crontab, for example monthly::
 
@@ -642,7 +648,7 @@ Set the zpool-set_ ``autoreplace`` feature to on, for example::
 Replacing defective disks
 -------------------------------
 
-Detecting broken disks is explained in the Scrub_and_Resilver_ page.
+Detecting broken disks is explained in the `Scrub and Resilver`_ page.
 Check the zpool-status_ if any disks have failed::
 
   zpool status
@@ -700,9 +706,11 @@ for example :ref:`list-HPE-disks` may show `WWID`::
     ...
     Disk Name: /dev/sdbc 
 
-**NOTE:** The WWN_ name of a disk can differ on the last digit, here 0 and 1,
-because the disk may have multiple ports with different WWN_ names,
-so when searching for WWN_ you should omit the last digit.
+.. note::
+
+   The WWN_ name of a disk can differ on the last digit, here 0 and 1,
+   because the disk may have multiple ports with different WWN_ names,
+   so when searching for WWN_ you should omit the last digit.
 
 In this example the ``Disk bay: 55`` contains the defective disk,
 and the disk slot should be identifiable on the disk cage cabinet.
@@ -718,12 +726,14 @@ Obtain a new disk drive of the same size etc. as the defective drive.
 Remove the defective drive from the disk slot.
 **Double check** the WWN_ name, serial number, and size of the removed drive and compare with the above ``REMOVED`` drive.
 
-**Important:** Take a **photo of the disk drive label** which should display the WWN_ name, serial number, and size,
-and record this information for reference.
-Now use the zpool-replace_ command to replace a failed ZFS_ disk,
-for example the old disk ``wwn-0x5000cca232ae3fe0``, by a new disk::
+.. important::
 
-  zpool replace <pool-name> wwn-0x5000cca232ae3fe0(old) wwn-0x5000cca232af661c(new)
+   Take a **photo of the disk drive label** which should display the WWN_ name, serial number, and size,
+   and record this information for reference.
+   Now use the zpool-replace_ command to replace a failed ZFS_ disk,
+   for example the old disk ``wwn-0x5000cca232ae3fe0``, by a new disk::
+
+     zpool replace <pool-name> wwn-0x5000cca232ae3fe0(old) wwn-0x5000cca232af661c(new)
 
 The ``-f`` flag may possibly be required in case of errors such as ``invalid vdev specification``::
 
@@ -744,7 +754,7 @@ Now you can see the disk Resilver_ taking place::
 ZFS troubleshooting
 -------------------------
 
-There is a useful Troubleshooting_ page which includes a discussion of ZFS_events_.
+There is a useful Troubleshooting_ page which includes a discussion of `ZFS events`_.
 Some useful commands are::
 
   zpool events -v
@@ -761,7 +771,7 @@ There seems to be a fix in
 however, this has not been tested on EL8 yet.
 
 .. _Troubleshooting: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Troubleshooting.html
-.. _ZFS_events: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Troubleshooting.html#zfs-events
+.. _ZFS events: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Troubleshooting.html#zfs-events
 
 Disk quotas for ZFS
 ======================
@@ -775,10 +785,10 @@ Define a user's disk quota ``userquota`` and number-of-files quota ``userobjquot
 
 Using a quota value of ``none`` will remove the quota.
 
-We have written some Tools_for_managing_ZFS_disk_quotas_ providing,
+We have written some `Tools for managing ZFS disk quotas`_ providing,
 for example, commands similar to the standard Linux commands ``repquota`` and ``quota``.
 
-.. _Tools_for_managing_ZFS_disk_quotas: https://github.com/OleHolmNielsen/ZFS_tools
+.. _Tools for managing ZFS disk quotas: https://github.com/OleHolmNielsen/ZFS_tools
 
 The superuser can view the user disk usage and quotas, see the zfs-userspace_ manual page::
 
@@ -795,13 +805,13 @@ The following command allows a normal user to print disk usage and quotas::
   /usr/sbin/zfs get userquota@$USER,userused@$USER,userobjquota@$USER,userobjused@$USER <pool-name>
 
 .. _zfs-userspace: https://openzfs.github.io/openzfs-docs/man/8/zfs-userspace.8.html
-.. _Oracle_Solaris_ZFS: https://docs.oracle.com/cd/E23824_01/html/821-1448/zfsover-2.html
+.. _Oracle Solaris ZFS: https://docs.oracle.com/cd/E23824_01/html/821-1448/zfsover-2.html
 
 Default quotas
 ------------------
 
-Starting with OpenZFS_releases_ 2.4.0 there is finally a **default user quota** option,
-similar to what has been available in the Oracle_Solaris_ZFS_ implementation, see the defaultuserquota_ page.
+Starting with `OpenZFS releases`_ 2.4.0 there is finally a **default user quota** option,
+similar to what has been available in the `Oracle Solaris ZFS`_ implementation, see the defaultuserquota_ page.
 The details are reported in
 `Implement default user/group/project quotas including object quotas#17130 <https://github.com/openzfs/zfs/pull/17130>`_.
 
@@ -815,7 +825,7 @@ Unfortunately, the ``zfs set`` manual page doesn't reflect the **defaultuserquot
 
 With earlier releases of OpenZFS_ prior to 2.4.0 you must set disk quotas individually for each user as shown above.
 
-.. _OpenZFS_releases: https://github.com/openzfs/zfs/releases
+.. _OpenZFS releases: https://github.com/openzfs/zfs/releases
 .. _defaultuserquota: https://docs.oracle.com/cd/E53394_01/html/E54801/gazvb.html#SVZFSgpwey
 
 NFS sharing ZFS file systems

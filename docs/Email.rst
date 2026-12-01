@@ -9,20 +9,22 @@ Click on a heading to expand or collapse it, or use the menu bar on the left.
 Office365 at DTU
 =====================
 
-**Note:** Since May 2023 DTU users' mailboxes have been migrated to the Azure cloud service Office365_.
-Users must configure their Office365_ DTU account, and using Azure_MFA_ is required for access.
-See the DTU Inside page `Outlook mailboxes will be moved to the Cloud (Exchange Online) <https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-service-generelt/mailmigrering-foraar-2023>`_
-including links to guides.
-There is an internal `DTU Multifactor Authentication (MFA) guide <https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-support-og-kontakt/guides/mfa>`_.
+.. note::
 
-In general Office365_ only supports Microsoft's Outlook_ E-mail clients, see AIT's Guides_for_Outlook_.
+   Since May 2023 DTU users' mailboxes have been migrated to the Azure cloud service Office365_.
+   Users must configure their Office365_ DTU account, and using `Azure MFA`_ is required for access.
+   See the DTU Inside page `Outlook mailboxes will be moved to the Cloud (Exchange Online) <https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-service-generelt/mailmigrering-foraar-2023>`_
+   including links to guides.
+   There is an internal `DTU Multifactor Authentication (MFA) guide <https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-support-og-kontakt/guides/mfa>`_.
 
-AIT's Outlook_FAQ_ covers a number of questions about Office365_.
+In general Office365_ only supports Microsoft's Outlook_ E-mail clients, see AIT's `Guides for Outlook`_.
+
+AIT's `Outlook FAQ`_ covers a number of questions about Office365_.
 
 .. _Office365: https://en.wikipedia.org/wiki/Microsoft_365
-.. _Azure_MFA: https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-mfa-howitworks
-.. _Guides_for_Outlook: https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-support-og-kontakt/guides/outlook
-.. _Outlook_FAQ: https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-service-generelt/mailmigrering-foraar-2023/outlookfaq
+.. _Azure MFA: https://learn.microsoft.com/en-us/azure/active-directory/authentication/concept-mfa-howitworks
+.. _Guides for Outlook: https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-support-og-kontakt/guides/outlook
+.. _Outlook FAQ: https://www.inside.dtu.dk/en/medarbejder/it-og-telefoni/it-service-generelt/mailmigrering-foraar-2023/outlookfaq
 
 Outlook app on DTU Windows PCs
 ==================================
@@ -53,22 +55,22 @@ Please note the following points:
 * If you already had configured DTU E-mail in an Outlook_ app on Apple or Android devices,
   you probably have to **delete the old DTU account** in the app before adding your DTU account.
 
-* The Office365_ mailboxes require the so-called *Modern Authentication* (OAuth2_) using Azure_MFA_ and the Microsoft_Authenticator_ app on your smartphone.
+* The Office365_ mailboxes require the so-called *Modern Authentication* (OAuth2_) using `Azure MFA`_ and the `Microsoft Authenticator`_ app on your smartphone.
   Everyone will have to connect to this Azure mail server for IMAP_ (incoming mail) as well as SMTP_ (outgoing mail)::
 
     outlook.office365.com
 
 .. _OAuth2: https://en.wikipedia.org/wiki/OAuth
-.. _Microsoft_Authenticator: https://www.microsoft.com/en-us/security/mobile-authenticator-app
+.. _Microsoft Authenticator: https://www.microsoft.com/en-us/security/mobile-authenticator-app
 .. _IMAP: https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol
 .. _SMTP: https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
 
 iPhone/iPad E-mail clients
 -----------------------------
 
-AIT offers a number of Guides_for_Outlook_ including ``Setting up Outlook on an Iphone``.
+AIT offers a number of `Guides for Outlook`_ including ``Setting up Outlook on an Iphone``.
 You need to install the `Microsoft Outlook app for iPhone <https://apps.apple.com/us/app/microsoft-outlook/id951937596>`_.
-According to the Outlook_FAQ_ you need to install the Microsoft_Authenticator_ app on iPhones.
+According to the `Outlook FAQ`_ you need to install the `Microsoft Authenticator`_ app on iPhones.
 
 Note: ``Keyboard apps`` on the iPhone seem to be blocked by the Outlook_ app, possibly due to a DTU security policy(?).
 
@@ -83,35 +85,37 @@ In addition the following pages may be helpful:
     When having trouble with your email account,
     deleting your account and re-adding it can solve the issue.
 
-.. _Microsoft_Authenticator: https://www.microsoft.com/en-us/security/mobile-authenticator-app
+.. _Microsoft Authenticator: https://www.microsoft.com/en-us/security/mobile-authenticator-app
 
 Mac E-mail clients
 -----------------------------
 
-On Mac computers the Apple_Mail_ app works correctly with Office365_ mail and calendar:
+On Mac computers the `Apple Mail`_ app works correctly with Office365_ mail and calendar:
 
 * First you have to delete any pre-existing Exchange account.
 * Secondly, you create a new ``Exchange account`` with your username ``<DTU-initials>@dtu.dk``.
 
-AIT offers a number of Guides_for_Outlook_ including ``Setting up DTU email in Outlook on MAC``.
+AIT offers a number of `Guides for Outlook`_ including ``Setting up DTU email in Outlook on MAC``.
 
 In addition the following pages may be helpful:
 
 * `How to Configure Office 365 in Mail on macOS <https://wikis.utexas.edu/display/cnsoitpublic/How+to+Configure+Office+365+in+Mail+on+macOS>`_.
 
-.. _Apple_Mail: https://en.wikipedia.org/wiki/Apple_Mail
+.. _Apple Mail: https://en.wikipedia.org/wiki/Apple_Mail
 
 Android E-mail clients
 -----------------------------
 
-AIT offers a number of Guides_for_Outlook_ including ``Setting up Outlook on an android phone``.
+AIT offers a number of `Guides for Outlook`_ including ``Setting up Outlook on an android phone``.
 You need to install the `Microsoft Outlook app for Android <https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US>`_.
-According to the Outlook_FAQ_ you need to install the Microsoft_InTune_ app on Android phones.
+According to the `Outlook FAQ`_ you need to install the `Microsoft InTune`_ app on Android phones.
 
-**WARNING:** Do NOT install the `Microsoft Outlook Lite app <https://play.google.com/store/apps/details?id=com.microsoft.outlooklite&hl=en&gl=US>`_,
-since this app does not have the functionality of the proper Outlook_ app!
+.. warning::
 
-.. _Microsoft_InTune: https://learn.microsoft.com/en-us/mem/intune/fundamentals/what-is-intune
+   Do NOT install the `Microsoft Outlook Lite app <https://play.google.com/store/apps/details?id=com.microsoft.outlooklite&hl=en&gl=US>`_,
+   since this app does not have the functionality of the proper Outlook_ app!
+
+.. _Microsoft InTune: https://learn.microsoft.com/en-us/mem/intune/fundamentals/what-is-intune
 
 Linux E-mail clients
 -----------------------------
@@ -140,35 +144,37 @@ In all IMAP/SMTP mail clients the following server settings must be used:
     Authentication Method: OAuth2
     Username: <DTU-initials>@dtu.dk
 
-Authentication of your login will proceed with Azure_MFA_ and the Microsoft_Authenticator_ app on your smartphone.
+Authentication of your login will proceed with `Azure MFA`_ and the `Microsoft Authenticator`_ app on your smartphone.
 
 .. _Thunderbird: https://www.thunderbird.net/en-US/
 
 Safe Links in Microsoft Defender for Office 365
 =================================================
 
-At DTU it was decided (summer 2025) to enable Safe_Links_ in Microsoft Defender for Office 365 which is explained as::
+At DTU it was decided (summer 2025) to enable `Safe Links`_ in Microsoft Defender for Office 365 which is explained as::
 
   In organizations with Microsoft Defender for Office 365, Safe Links scanning protects your organization from malicious links that are used in phishing and other attacks.
   Specifically, Safe Links provides URL scanning and rewriting of inbound email messages during mail flow, and time-of-click verification of URLs and links in email messages, Teams, and supported Office 365 apps.
   Safe Links scanning occurs in addition to regular anti-spam and anti-malware protection.
 
-In Outlook_ or Outlook_Web_Access_ you can hold the mouse over the Safe_Links_ and the Mouseover_ shows the original link.
+In Outlook_ or `Outlook Web Access`_ you can hold the mouse over the `Safe Links`_ and the Mouseover_ shows the original link.
 
-.. _Safe_Links: https://learn.microsoft.com/en-us/defender-office-365/safe-links-about
+.. _Safe Links: https://learn.microsoft.com/en-us/defender-office-365/safe-links-about
 .. _Mouseover: https://en.wikipedia.org/wiki/Mouseover
 
 Thunderbird unmangle Safe Links
 ----------------------------------
 
-Since many users find Safe_Links_ annoying,
+Since many users find `Safe Links`_ annoying,
 links can be restored to normal links in the Thunderbird_ mail client 
-by installing the add-on Unmangle_Microsoft_ATP_Safelinks_ described as::
+by installing the add-on `Unmangle Microsoft ATP Safelinks`_ described as:
+
+.. code-block:: none
 
   Office 365 Advanced Threat Protection will change all url's in emails to redirect them to an Microsoft filter before opening.
   This will leak information to microsoft and makes it impossible to see if the original url was safe to open.
 
-.. _Unmangle_Microsoft_ATP_Safelinks: https://addons.thunderbird.net/en-US/thunderbird/addon/unmangle-outlook-safelinks/
+.. _Unmangle Microsoft ATP Safelinks: https://addons.thunderbird.net/en-US/thunderbird/addon/unmangle-outlook-safelinks/
 
 Calendar client setup at DTU
 ==================================
@@ -176,19 +182,19 @@ Calendar client setup at DTU
 For **configuring calendar client software on your PC** we offer the following advice:
 
 * Microsoft Outlook_ users have built-in calendar functions.
-* Microsoft Outlook_Web_Access_ (OWA).
+* Microsoft `Outlook Web Access`_ (OWA).
   Login to Office365_ using a browser:
 
     https://outlook.office365.com or the alias https://outlook.office.com
 
 .. _Outlook: https://en.wikipedia.org/wiki/Microsoft_Outlook
-.. _Outlook_Web_Access: https://en.wikipedia.org/wiki/Outlook_Web_App
+.. _Outlook Web Access: https://en.wikipedia.org/wiki/Outlook_Web_App
 
 Adding holidays to the calendar
 -----------------------------------
 
-In the Outlook_Web_Access_ or Outlook_ for Windows you can add national holidays to your calendar.
-In Outlook_Web_Access_ click on the calendar pane on the left and select ``+ Add calendar`` to open a pop-up window.
+In the `Outlook Web Access`_ or Outlook_ for Windows you can add national holidays to your calendar.
+In `Outlook Web Access`_ click on the calendar pane on the left and select ``+ Add calendar`` to open a pop-up window.
 Here you can select ``Holidays`` to add the official holidays of many different countries to your calendar.
 
 Thunderbird calendar and address book client
@@ -201,7 +207,7 @@ see the document Using-Thunderbird-with-O365_ from `University of Canterbury <ht
   Click on the ``Menu`` icon at the top right of the Thunderbird window and choose ``Addons and Themes`` from the menu.
   A new tab will open with a search bar at the top labelled ``Find more add-ons``.
 * Search for TBSync_ which should be the first result of your search. Click and follow the prompts to install it.
-* You may have noticed on the search results another add-on called Provider_for_Exchange_ActiveSync_.
+* You may have noticed on the search results another add-on called `Provider for Exchange ActiveSync`_.
   Install this too as TBSync_ requires it.
 
 Now configure the TBSync_ plugin:
@@ -229,4 +235,4 @@ Now configure the TBSync_ plugin:
 
 .. _Using-Thunderbird-with-O365: https://www.canterbury.ac.nz/media/documents/its/Using-Thunderbird-with-O365.pdf
 .. _TBSync: https://addons.thunderbird.net/en-us/thunderbird/addon/tbsync/
-.. _Provider_for_Exchange_ActiveSync: https://github.com/jobisoft/EAS-4-TbSync/
+.. _Provider for Exchange ActiveSync: https://github.com/jobisoft/EAS-4-TbSync/

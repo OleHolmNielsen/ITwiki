@@ -6,6 +6,10 @@ NFSwatch monitoring of an NFS server
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 About nfswatch
 ==============
 
@@ -15,9 +19,9 @@ Unfortunately nfswatch_ hasn't been updated since 2010.
 nfswatch_ is an **extremely useful** tool when you need to understand a server's NFS load.
 For example, if you want to identify which NFS clients are making heavy I/O traffic to the NFS server.
 
-Apparently nfswatch_ doesn't support NFS v4, see Bug_570981_.
+Apparently nfswatch_ doesn't support NFS v4, see `Bug 570981`_.
 
-.. _Bug_570981: https://bugzilla.redhat.com/show_bug.cgi?id=570981
+.. _Bug 570981: https://bugzilla.redhat.com/show_bug.cgi?id=570981
 
 .. _nfswatch: https://sourceforge.net/projects/nfswatch/
 .. _NFS: https://en.wikipedia.org/wiki/Network_File_System
@@ -124,7 +128,7 @@ However, some insights may be gleaned using these methods:
 
      watch -n 5 "netstat -plate | grep nfs | sort -r -n -k 3,2"
 
-3. Use the nfsiostat_ command on each NFS client, see `Monitoring Client NFS Storage with nfsiostat <http://www.admin-magazine.com/HPC/Articles/Monitoring-NFS-Storage-with-nfsiostat>`_.
+3. Use the nfsiostat_ command on each NFS client, see `Monitoring Client NFS Storage with nfsiostat <https://www.admin-magazine.com/HPC/Articles/Monitoring-NFS-Storage-with-nfsiostat>`_.
 
 4. Use tcpdump_ to log NFS port 2049 traffic (50000 packets)::
 

@@ -7,18 +7,18 @@ Dell BIOS settings common to servers
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
-.. _Function_key: https://en.wikipedia.org/wiki/Function_key
+.. _Function key: https://en.wikipedia.org/wiki/Function_key
 .. _OpenManage: https://www.dell.com/support/article/us/en/04/sln310664/dell-emc-openmanage-systems-management-portfolio-overview?lang=en
-.. _Linux_Engineering: https://linux.dell.com/
-.. _Linux_repository: https://linux.dell.com/repo/hardware/
+.. _Linux Engineering: https://linux.dell.com/
+.. _Linux repository: https://linux.dell.com/repo/hardware/
 .. _iDRAC: https://en.wikipedia.org/wiki/Dell_DRAC
-.. _iDRAC9_manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
-.. _OpenManage_Ansible_Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
+.. _iDRAC9 manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
+.. _OpenManage Ansible Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
 
 Booting and BIOS configuration
 ==============================
 
-Press the **F2** Function_key_ during start-up to enter system setup menus.
+Press the **F2** `Function key`_ during start-up to enter system setup menus.
 
 Minimal configuration of a new server or motherboard
 ----------------------------------------------------
@@ -80,7 +80,7 @@ The FreeIPMI_ command ipmi-raw_ may also be used.
 Boot settings menu
 ------------------
 
-Press the **F2** Function_key_ during start-up to enter the BIOS_ and firmware setup menus.
+Press the **F2** `Function key`_ during start-up to enter the BIOS_ and firmware setup menus.
 Go to the *BIOS Settings* menu.
 
 * **Boot Mode** = **UEFI**.
@@ -102,17 +102,17 @@ UEFI Secure Boot configuration
 
 First set the system's *Boot Mode* to UEFI_, see above.
 
-The UEFI_ Secure_Boot_ configuration can be set in the *System BIOS Settings* menu:
+The UEFI_ `Secure Boot`_ configuration can be set in the *System BIOS Settings* menu:
 
 1. Click on the *System Security* item.
 
 2. Set the *Secure Boot* item to *Enabled*.
 
-3. Click on the *Finish* buttons to exit *System Setup*, and the system will restart in Secure_Boot_ mode.
+3. Click on the *Finish* buttons to exit *System Setup*, and the system will restart in `Secure Boot`_ mode.
 
 .. _UEFI: https://en.wikipedia.org/wiki/UEFI
-.. _Secure_Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
-.. _Esc_key: https://en.wikipedia.org/wiki/Esc_key
+.. _Secure Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
+.. _Esc key: https://en.wikipedia.org/wiki/Esc_key
 
 Memory settings menu
 --------------------

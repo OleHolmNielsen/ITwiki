@@ -10,11 +10,11 @@ This page describes the installation of a Linux OS on a **Legacy BIOS computer**
 by means of PXE_ (*Preboot Execution Environment*) booting.
 See also our page on:
 
-* PXE_and_UEFI_ network booting.
+* `PXE and UEFI`_ network booting.
 
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
 .. _PXE: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
-.. _PXE_and_UEFI: https://wiki.fysik.dtu.dk/ITwiki/PXE_and_UEFI
+.. _PXE and UEFI: https://wiki.fysik.dtu.dk/ITwiki/PXE_and_UEFI
 .. _UEFI: https://en.wikipedia.org/wiki/UEFI
 
 SYSLINUX and PXELINUX

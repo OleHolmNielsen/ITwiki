@@ -6,8 +6,8 @@ NeDi network monitoring
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-NeDi_ (*Network Discovery*) is an open source network monitoring tool (GNU GPL_ license) with optional commercial NeDi_support_.
-There is a brief NeDi_flyer_.
+NeDi_ (*Network Discovery*) is an open source network monitoring tool (GNU GPL_ license) with optional commercial `NeDi support`_.
+There is a brief `NeDi flyer`_.
 
 |NeDi_logo|
 
@@ -16,18 +16,18 @@ There is a brief NeDi_flyer_.
 .. _GPL: http://www.gnu.org/licenses/gpl.html
 
 .. _NeDi: http://www.nedi.ch/
-.. _NeDi_support: http://www.nedi.ch/services/
+.. _NeDi support: http://www.nedi.ch/services/
 .. _NeDi_installation: http://www.nedi.ch/installation/
 .. _NeDi_documentation: http://www.nedi.ch/documentation/
-.. _NeDi_about: http://www.nedi.ch/about/
-.. _NeDi_flyer: http://www.nedi.ch/wp-content/uploads/2011/08/nedi-flyer11.pdf
+.. _NeDi about: http://www.nedi.ch/about/
+.. _NeDi flyer: http://www.nedi.ch/wp-content/uploads/2011/08/nedi-flyer11.pdf
 
 NeDi documentation
 ==================
 
 We have found the following NeDi_ documentation and tutorials:
 
-* NeDi_documentation_ page.
+* `NeDi documentation <NeDi_documentation_>`__ page.
 * `Videos on Youtube <https://www.youtube.com/user/NetworkDiscovery>`_.
 * `Video about new features in NeDi 1.5 <https://www.youtube.com/watch?v=JLU4RwUnjQA>`_.
 * `Tutorial on drawings maps in NeDi <https://www.youtube.com/watch?v=-K6wBuCkOx8&feature=youtu.be>`_.
@@ -45,11 +45,11 @@ It may even be advisable to put this server on an internal management subnet/VLA
 Alternatively, configure the server's firewall rules so that only specific clients can access the web server ports.
 
 On the dedicated server for NeDi_ download the NeDi_ tar-ball file ``nedi-XXX.tgz`` from the `NeDi download <http://www.nedi.ch/download/>`_ page.
-Paying customers may download the latest version (currently 2.0) from the NeDi_customer_ page.
+Paying customers may download the latest version (currently 2.0) from the `NeDi customer`_ page.
 
-.. _NeDi_customer: https://www.nedi.ch/customer-area/
+.. _NeDi customer: https://www.nedi.ch/customer-area/
 
-See also the general NeDi_installation_ page.
+See also the general `NeDi installation <NeDi_installation_>`__ page.
 
 NeDi installation and upgrading on RHEL Linux
 --------------------------------------------------------
@@ -58,7 +58,7 @@ To keep this page more general, the installation as well as upgrading of NeDi_ o
 
 * :ref:`NeDi_installation_on_EL_Linux`.
 
-See also the general NeDi_installation_ page.
+See also the general `NeDi installation <NeDi_installation_>`__ page.
 
 Initial configuration of NeDi
 =============================
@@ -101,10 +101,10 @@ The **Monitor** icon allows the user to monitor the network.
 Network Discovery with NeDi
 ---------------------------
 
-Network discovery by means of SNMP_ is documented in NeDi_documentation_.
+Network discovery by means of SNMP_ is documented in `NeDi documentation <NeDi_documentation_>`__.
 However, NeDi_ first needs a little configuration.
 
-.. _SNMP: http://en.wikipedia.org/wiki/Simple_Network_Management_Protocol
+.. _SNMP: https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol
 
 Configuration of nedi.conf
 ..........................
@@ -141,20 +141,20 @@ The NeDi_ main configuration file ``/etc/nedi.conf`` should first be configured:
 
   If you have RRDtool_ 1.3 or older you must remove the *new* keyword.
 
-.. _RRDtool: http://oss.oetiker.ch/rrdtool/
+.. _RRDtool: https://oss.oetiker.ch/rrdtool/
 
 Running initial device discovery
 ................................
 
-Read the NeDi_documentation_ page section *The First Time*.
+Read the `NeDi documentation <NeDi_documentation_>`__ page section *The First Time*.
 Several options define how your network should be discovered:
 
 * **-p** Use dynamic discovery protocols like CDP_ or LLDP_.
 * **-o** Search ARP_ entries for network equipment vendors matched by *ouidev* in ``nedi.conf``.
-* **-r** Use route table entries of OSI_model_ Layer 3 devices.
+* **-r** Use route table entries of `OSI model`_ Layer 3 devices.
 
-.. _CDP: http://en.wikipedia.org/wiki/Cisco_Discovery_Protocol
-.. _LLDP: http://en.wikipedia.org/wiki/Link_Layer_Discovery_Protocol
+.. _CDP: https://en.wikipedia.org/wiki/Cisco_Discovery_Protocol
+.. _LLDP: https://en.wikipedia.org/wiki/Link_Layer_Discovery_Protocol
 
 A run without any options will result in a plain static discovery using the ``seedlist`` file, or the default gateway (router) if you haven’t added any ``seedlist`` file entries yet.
 First use the CLI and the *-v* option to closely follow the discovery.
@@ -197,7 +197,7 @@ Generate device definitions for unknown devices
 
 This part is really optional: 
 Some switch devices may show up as grey icons (for example |grey|)in the *Devices-List.php* (Devices->List menu) because they are unknown to NeDi_
-The solution to this problem has been described in a Defgen_Tutorial_ video.
+The solution to this problem has been described in a `Defgen Tutorial`_ video.
 
 .. |grey| image:: attachments/csan.png
 
@@ -207,10 +207,10 @@ To configure NeDi_ device definitions for an unknown device:
 
 2. In the *Summary* pane, click on the *Edit Def File* icon |geom| to go to the *Other-Defgen.php* page.
 
-3. View the Defgen_Tutorial_ video Chapter 1 (for a chassis switch go to Chapter 2 at about 19:15 min.).
+3. View the `Defgen Tutorial`_ video Chapter 1 (for a chassis switch go to Chapter 2 at about 19:15 min.).
 
 4. In the *Main* pane look at the **SysObjId** field, below it are "similar" device definitions indicated by |geom| icons.
-   Click on one of the closest values to the **SysObjId** field to load its values into the page, and then follow the Defgen_Tutorial_ video.
+   Click on one of the closest values to the **SysObjId** field to load its values into the page, and then follow the `Defgen Tutorial`_ video.
 
 5. When the page has been completed, click on the **Write** button to write the device definition file to the server's disk.
 
@@ -218,7 +218,7 @@ To configure NeDi_ device definitions for an unknown device:
 
 After the next scheduled NeDi_ network discovery has been run, all switches of this type should appear correctly in the *Devices->List*.
 
-.. _Defgen_Tutorial: http://youtu.be/bunFHB-RoUQ
+.. _Defgen Tutorial: http://youtu.be/bunFHB-RoUQ
 .. |geom| image:: attachments/geom.png
 .. |radr| image:: attachments/radr.png
 
@@ -335,7 +335,7 @@ Click on the *Edit threshold* icon |file| field in the top pane next to the *Sho
 
 * CPU, 
 * Temperature,
-* ARP_poison_ (ARP entries per IP to detect poisoning on routers),
+* `ARP poison`_ (ARP entries per IP to detect poisoning on routers),
 * Memory,
 * PoE_ (Power over Ethernet),
 * Supply
@@ -346,8 +346,8 @@ NeDi_ 1.9 has a new feature for *Digital Optical Monitoring* in nedi.conf::
 
 Lines can be added for specific devices with different alert thresholds.
 
-.. _ARP_poison: http://hakipedia.com/index.php/ARP_Poisoning
-.. _PoE: http://en.wikipedia.org/wiki/Power_over_Ethernet
+.. _ARP poison: http://hakipedia.com/index.php/ARP_Poisoning
+.. _PoE: https://en.wikipedia.org/wiki/Power_over_Ethernet
 
 Latency Warning alerts
 ......................
@@ -446,7 +446,7 @@ Use this procedure:
 Geographical visualization of device locations
 ----------------------------------------------
 
-From the NeDi_about_ page:
+From the `NeDi about`_ page:
 
 * NeDi_ is capable of visualizing your network down to rack level! 
 
@@ -474,9 +474,9 @@ A number of 5 columns may be suitable.
 
 .. |icon| image:: attachments/icon.png
 
-There is an instructive Topology_Showcase_ video, which also describes the use of *maplo* and *nam2loc* in *nedi.conf*.
+There is an instructive `Topology Showcase`_ video, which also describes the use of *maplo* and *nam2loc* in *nedi.conf*.
 
-.. _Topology_Showcase: https://www.youtube.com/watch?v=19xBi_sQtNc&feature=youtu.be
+.. _Topology Showcase: https://www.youtube.com/watch?v=19xBi_sQtNc&feature=youtu.be
 
 Changing a device SNMP community name
 -------------------------------------
@@ -558,19 +558,19 @@ If you want to restrict the node list to a specific switch:
 Mapping MAC address to IP address
 =================================
 
-Network switches at OSI_model_ Layer 2 operate only on the Ethernet MAC_address_ and are in principle ignorant about the IP_address_ of nodes on the network.
-Then how may NeDi_ learn about the IP_address_ of nodes on the network by speaking only to network devices?
+Network switches at `OSI model`_ Layer 2 operate only on the Ethernet `MAC address`_ and are in principle ignorant about the `IP address`_ of nodes on the network.
+Then how may NeDi_ learn about the `IP address`_ of nodes on the network by speaking only to network devices?
 
-.. _MAC_address: http://en.wikipedia.org/wiki/MAC_address
-.. _IP_address: http://en.wikipedia.org/wiki/IP_address
-.. _OSI_model: http://en.wikipedia.org/wiki/OSI_model
-.. _ARP: http://en.wikipedia.org/wiki/Address_Resolution_Protocol
-.. _Router: http://en.wikipedia.org/wiki/Router_%28computing%29
-.. _SNMP: http://en.wikipedia.org/wiki/Simple_Network_Management_Protocol
+.. _MAC address: https://en.wikipedia.org/wiki/MAC_address
+.. _IP address: https://en.wikipedia.org/wiki/IP_address
+.. _OSI model: https://en.wikipedia.org/wiki/OSI_model
+.. _ARP: https://en.wikipedia.org/wiki/Address_Resolution_Protocol
+.. _Router: https://en.wikipedia.org/wiki/Router_%28computing%29
+.. _SNMP: https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol
 
-Each computer maintains its own table of the mapping from Layer 3 addresses (e.g. IP_address_) to Layer 2 addresses (e.g. Ethernet MAC_address_).
+Each computer maintains its own table of the mapping from Layer 3 addresses (e.g. `IP address`_) to Layer 2 addresses (e.g. Ethernet `MAC address`_).
 This is called the **ARP cache**.
-Your network Router_ works at the Layer 3 IP_address_ level and forwards packets between local and remote networks, 
+Your network Router_ works at the Layer 3 `IP address`_ level and forwards packets between local and remote networks, 
 hence it must have ARP_ cache information about all its network interfaces.
 
 NeDi_ will read the ARP_ cache information from your Router_ and all other SNMP_ capable devices in your network, 
@@ -608,7 +608,7 @@ To work with ARP_ caches, install the arpwatch_ package and its ``arpfetch`` scr
   yum install arpwatch arp-scan
   cp -p /usr/share/doc/arpwatch-*/arpfetch /usr/local/bin/
 
-.. _arpwatch: http://en.wikipedia.org/wiki/Arpwatch
+.. _arpwatch: https://en.wikipedia.org/wiki/Arpwatch
 .. _arp-scan: http://www.nta-monitor.com/wiki/index.php/Arp-scan_Documentation
 
 Now you can inquire any SNMP device (in particular your Router_) about its ARP_ cache::
@@ -638,11 +638,11 @@ Update May 2015: Arpwatch ethercodes.dat have now become available from this sit
 Generating ethercodes.dat from IEEE OUI Data or Nmap MAC Prefixes
 .................................................................
 
-Updating ``ethercodes.dat`` is actually a little involved, since the official IEEE_OUI_ file has become somewhat inconsistent over the years.
+Updating ``ethercodes.dat`` is actually a little involved, since the official `IEEE OUI`_ file has become somewhat inconsistent over the years.
 In stead it is recommended to download from the `Sanitized IEEE OUI Data (oui.txt) <http://linuxnet.ca/ieee/oui/>`_ page.
 Another possibility is to use the arp-scan_ tool ``get-oui`` (see ``man get-oui``)
 
-.. _IEEE_OUI: http://standards.ieee.org/regauth/oui/oui.txt
+.. _IEEE OUI: http://standards.ieee.org/regauth/oui/oui.txt
 
 The arpwatch_ requirement is similar to the `Nmap MAC Prefixes <http://linuxnet.ca/ieee/oui/nmap-mac-prefixes>`_ file,
 so you can generate ``ethercodes.dat`` with these commands::
@@ -660,16 +660,16 @@ For automated updating you can create this ``Makefile``::
 
 and run ``make``.
 
-Optional: There is also an official IEEE_IAB_ file (*Individual Address Blocks*).
+Optional: There is also an official `IEEE IAB`_ file (*Individual Address Blocks*).
 Each block represents a total of 2^12 (4,096) Ethernet MAC addresses.
 This file may be downloaded using the arp-scan_ tool ``get-iab`` (see ``man get-iab``).
 
-.. _IEEE_IAB: http://standards.ieee.org/regauth/oui/iab.txt
+.. _IEEE IAB: http://standards.ieee.org/regauth/oui/iab.txt
 
 arpwatch bugs
 .............
 
-The arpwatch_ code is dated around 2006, see the `LBL homepage <http://ee.lbl.gov/>`_, and therefore has a number of bugs that get fixed by various Linux distributions.
+The arpwatch_ code is dated around 2006, see the `LBL homepage <https://ee.lbl.gov/>`_, and therefore has a number of bugs that get fixed by various Linux distributions.
 One annoying bug is that the arpwatch_ daemon will report all DHCP lease renewals in the syslog similar to::
 
   arpwatch: changed ethernet address 0.0.0.0 0:14:5e:55:70:25 (0:14:5e:55:c2:6a)
@@ -737,12 +737,12 @@ Then run ``/sbin/sysctl -p`` to reread this configuration file.
 Receiving SNMP traps
 ====================
 
-Devices can be configured to send SNMP_traps_ to one or more SNMP servers whenever events occur.
+Devices can be configured to send `SNMP traps`_ to one or more SNMP servers whenever events occur.
 An SNMP_ server can be configured to receive and process such traps, see the tutorial TUT:Configuring_snmptrapd_.
 
 .. _TUT:Configuring_snmptrapd: http://www.net-snmp.org/wiki/index.php/TUT:Configuring_snmptrapd
 
-.. _SNMP_traps: http://en.wikipedia.org/wiki/Simple_Network_Management_Protocol#Trap
+.. _SNMP traps: https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol#Trap
 
 The NeDi_ SNMP_ trap handler is ``/var/nedi/trap.pl``.
 Configure it as follows:
@@ -774,7 +774,7 @@ Configure it as follows:
     chkconfig snmptrapd on
     service snmptrapd start
 
-Incoming SNMP_traps_ will be added to *Monitoring-Events*.
+Incoming `SNMP traps`_ will be added to *Monitoring-Events*.
 
 Upon receiving a trap, the script will check whether a device with the source IP is a device monitored by NeDi_ 
 The default event level will be set to 50 if the device is in NeDi_ otherwise it is set to the low value of 10.
@@ -814,7 +814,7 @@ Test the trap functionality by sending a test trap, see the SNMP_ tutorial `TUT:
 Configuring devices to send SNMP traps
 --------------------------------------
 
-Devices must be configured explicitly to send SNMP_traps_ to SNMP_ servers.
+Devices must be configured explicitly to send `SNMP traps`_ to SNMP_ servers.
 In these examples we use the default community *public*, but you may be using a different community name.
 
 The syntax for HP *ProCurve* switches may be::

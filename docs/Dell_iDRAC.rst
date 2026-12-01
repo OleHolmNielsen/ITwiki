@@ -8,15 +8,15 @@ Click on a heading to expand or collapse it, or use the menu bar on the left.
 
 This page contains information out Dell iDRAC_ (BMC_) controller in servers.
 
-.. _R640_manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/manuals
-.. _R640_downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/drivers
+.. _R640 manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/manuals
+.. _R640 downloads: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/drivers
 .. _Support: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/research
 .. _OpenManage: https://www.dell.com/support/article/us/en/04/sln310664/dell-emc-openmanage-systems-management-portfolio-overview?lang=en
-.. _Linux_Engineering: https://linux.dell.com/
-.. _Linux_repository: https://linux.dell.com/repo/hardware/
+.. _Linux Engineering: https://linux.dell.com/
+.. _Linux repository: https://linux.dell.com/repo/hardware/
 .. _iDRAC: https://en.wikipedia.org/wiki/Dell_DRAC
-.. _iDRAC9_manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
-.. _OpenManage_Ansible_Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
+.. _iDRAC9 manuals: https://www.dell.com/support/home/us/en/19/products/software_int/software_ent_systems_mgmt/remote_ent_sys_mgmt/rmte_ent_sys_idrac9
+.. _OpenManage Ansible Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
 .. _UEFI: https://en.wikipedia.org/wiki/UEFI
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
 .. _BMC: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface#Baseboard_management_controller
@@ -33,7 +33,9 @@ The Dell iDRAC9_ (BMC_) setup is accessed via the *System Setup* menu item *iDRA
 * In the *User Configuration* page set the *User 2* (**root**) Administrator user name and change the **password**.
   The Dell iDRAC_ **default password** for *root* is **calvin** and you will be asked to change this at the first login.
 
-  **IMPORTANT:** The iDRAC9_ keyboard layout is **US English**!  Do not use characters that differ from the US layout!
+  .. important::
+
+     The iDRAC9_ keyboard layout is **US English**!  Do not use characters that differ from the US layout!
 
 * Optional: In the *Thermal* page set Thermal: **Maximum Performance**.
 
@@ -84,7 +86,7 @@ Therefore you must always set the DNS_ name manually::
 
 Manual DNS_ settings:
 
-* Set iDRAC DNS_ Domain_name_::
+* Set iDRAC DNS_ `Domain name`_::
 
     racadm set iDRAC.NIC.DNSDomainName <DOMAIN.NAME>
 
@@ -98,7 +100,7 @@ Manual DNS_ settings:
     racadm  set System.ServerOS.HostName <Server-DNS-name>
 
 .. _DNS: https://en.wikipedia.org/wiki/Domain_Name_System
-.. _Domain_name: https://en.wikipedia.org/wiki/Domain_name
+.. _Domain name: https://en.wikipedia.org/wiki/Domain_name
 
 iDRAC web-server security Host Header enforcement
 -------------------------------------------------
@@ -169,7 +171,7 @@ Then see the guide
 
 Use the iDRAC web GUI:
 
-* In *iDRAC Settings->Connectivity->Network->Common Settings* configure the iDRAC's hostname and DNS_ Domain_name_.
+* In *iDRAC Settings->Connectivity->Network->Common Settings* configure the iDRAC's hostname and DNS_ `Domain name`_.
 
 * In *iDRAC Settings->Settings->SMTP (Email) Server Settings* configure your ``SMTP (Email) Server IP Address or FQDN / DNS Name``.
 
@@ -240,7 +242,9 @@ iDRAC or LifeCycle Controller errors
 
 If the iDRAC controller seems frozen, or if the LifeCycle Controller (LCC) has errors, one should try to perform a *deep power drain*.
 
-We have seen the R640 LCC going into a **Recovery Mode** preventing the setting of BIOS_ parameters using racadm_, and an error message on the console::
+We have seen the R640 LCC going into a **Recovery Mode** preventing the setting of BIOS_ parameters using racadm_, and an error message on the console:
+
+.. code-block:: none
 
   Couldn't locate device handle for MAS001.. System rebooting 
 

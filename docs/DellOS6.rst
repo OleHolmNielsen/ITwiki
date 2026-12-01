@@ -120,7 +120,7 @@ Ansible_ modules for automation of Dell EMC Networking OS6 switches:
 * https://www.ansible.com/integrations/networks/dell
 * https://docs.ansible.com/ansible/latest/modules/list_of_network_modules.html#dellos6
 
-Relevant roles from Ansible_Galaxy_:
+Relevant roles from `Ansible Galaxy`_:
 
 * https://galaxy.ansible.com/search?deprecated=false&order_by=-relevance&keywords=Dell-Networking
 * https://galaxy.ansible.com/dell-networking/dellos-system
@@ -130,7 +130,7 @@ Relevant roles from Ansible_Galaxy_:
 * https://galaxy.ansible.com/dell-networking/dellos-snmp
 * https://galaxy.ansible.com/dell-networking/dellos-ntp
 
-.. _Ansible_Galaxy: https://galaxy.ansible.com/
+.. _Ansible Galaxy: https://galaxy.ansible.com/
 
 .. _Ansible: https://www.ansible.com/
 

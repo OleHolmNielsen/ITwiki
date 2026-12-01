@@ -10,7 +10,7 @@ Overview
 ========
 
 This *HowTo* guide documents how to install EL/RHEL_ Linux using PXE_ on a client host booting by UEFI_
-(optionally also with Secure_Boot_).
+(optionally also with `Secure Boot`_).
 We will show how to support UEFI_ booting with PXE_, downloading files from your TFTP_ server.
 See also our pages:
 
@@ -24,7 +24,7 @@ Other useful pages:
 * https://help.ubuntu.com/community/Grub2/Passwords
 
 Configuration of UEFI_ booting is usually done in the system's *Setup* menus,
-where UEFI_ Secure_Boot_ can also be configured.
+where UEFI_ `Secure Boot`_ can also be configured.
 On a running computer you can determine if the system has booted by UEFI_ by checking for the presence of this folder::
 
   ls -d /sys/firmware/efi
@@ -32,7 +32,7 @@ On a running computer you can determine if the system has booted by UEFI_ by che
 UEFI Secure Boot
 ----------------------
 
-You can determine whether Secure_Boot_ is enabled or not using mokutil_::
+You can determine whether `Secure Boot`_ is enabled or not using mokutil_::
 
   mokutil --sb-state
 
@@ -58,7 +58,7 @@ with some recommendations:
 * Machines running legacy BIOS_ or UEFI_ in compatibility mode should be migrated to UEFI_ native mode to take advantage of new features.
 * UEFI_ should be secured using a set of administrator and user passwords appropriate for a device’s capabilities and intended use.
 * Firmware comprising UEFI_ should be updated regularly and treated as importantly as Operating System (OS) updates.
-* UEFI_ Secure_Boot_ should be enabled and configured to audit firmware modules, expansion devices, and bootable OS images.
+* UEFI_ `Secure Boot`_ should be enabled and configured to audit firmware modules, expansion devices, and bootable OS images.
 * *Trusted Platform Module* (TPM_) should be leveraged to check the integrity of UEFI_.
 
 See also:
@@ -69,13 +69,13 @@ See also:
 .. _PXE: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
 .. _TFTP: https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
 .. _DHCP: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
-.. _ISC_DHCP: http://www.isc.org/software/dhcp
-.. _DHCP_Handbook: https://www.amazon.com/DHCP-Handbook-Ralph-Droms-Ph-D/dp/0672323273
-.. _ISC_KEA: https://www.isc.org/kea/
+.. _ISC DHCP: http://www.isc.org/software/dhcp
+.. _DHCP Handbook: https://www.amazon.com/DHCP-Handbook-Ralph-Droms-Ph-D/dp/0672323273
+.. _ISC KEA: https://www.isc.org/kea/
 .. _UEFI: https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface
-.. _UEFI_specification: https://uefi.org/sites/default/files/resources/UEFI_Spec_Final_2.11.pdf
+.. _UEFI specification: https://uefi.org/sites/default/files/resources/UEFI_Spec_Final_2.11.pdf
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
-.. _Legacy_BIOS_boot: https://en.wikipedia.org/wiki/Legacy_mode
+.. _Legacy BIOS boot: https://en.wikipedia.org/wiki/Legacy_mode
 .. _TPM: https://en.wikipedia.org/wiki/Trusted_Platform_Module
 .. _GRUB2: https://fedoraproject.org/wiki/GRUB_2
 .. _NFS: https://en.wikipedia.org/wiki/Network_File_System
@@ -95,23 +95,23 @@ In this section we describe how a computer doing an UEFI_ network PXE_ boot will
 from the network's TFTP_ server and execute it.
 
 For 64-bit UEFI_ systems with the x86-64_ architecture,
-the boot file name by convention (see *Table 3.4: UEFI Image Types* in the UEFI_specification_) is ``BOOTX64.EFI``,
+the boot file name by convention (see *Table 3.4: UEFI Image Types* in the `UEFI specification`_) is ``BOOTX64.EFI``,
 but other bootloader_ images such as ``shimx64.efi`` may be used in stead.
 On a running system the bootloader_ image file is located in the folder ``/boot/efi/`` on a bootable drive.
-Other CPU architectures than x86-64_ are listed in the UEFI_specification_ section 3.5.
+Other CPU architectures than x86-64_ are listed in the `UEFI specification`_ section 3.5.
 
 The Linux boot process is explained in detail in
 `Guide to the Boot Process of a Linux System <https://www.baeldung.com/linux/boot-process>`_
 and `Booting process of Linux <https://en.wikipedia.org/wiki/Booting_process_of_Linux>`_.
 When powering up the client computer, PXE_ network booting can be selected using the console,
-typically by pressing the F12 or F10 Function_key_.
+typically by pressing the F12 or F10 `Function key`_.
 
 When you :ref:`DHCP_server_UEFI_configuration` (see below),
 and subsequently network boot the client computer,
 it will first download the bootloader_ image using TFTP_.
 This image is executed in the client computer,
 and it will subsequently download the main image ``grubx64.efi`` from the TFTP_ server,
-which subsequently loads the installation Linux_kernel_ and initrd_ images
+which subsequently loads the installation `Linux kernel`_ and initrd_ images
 (see the *Kernel* section in `Booting process of Linux <https://en.wikipedia.org/wiki/Booting_process_of_Linux>`_).
 
 The ``grubx64.efi`` image will next attempt to download GRUB2_ configuration files in sequential,
@@ -139,8 +139,8 @@ This gives flexibility when configuring multiple client computers.
 The example below shows what would happen under the IPv4_ case for an example client:
 
 * Client UUID_: 7726a678-7fc0-4853-a4f6-c85ac36a120a
-* Client MAC_address_:  52:54:00:ec:33:81
-* Client IP_address_: 10.0.0.130 (Hexadecimal_ digits: 0A000082, see :ref:`hexadecimal_ip-address`)
+* Client `MAC address`_:  52:54:00:ec:33:81
+* Client `IP address`_: 10.0.0.130 (Hexadecimal_ digits: 0A000082, see :ref:`hexadecimal_ip-address`)
 
 The GRUB2_ bootloader_ will attempt TFTP_ download of this list of configuration files in sequential order::
 
@@ -158,29 +158,29 @@ The GRUB2_ bootloader_ will attempt TFTP_ download of this list of configuration
 
 After GRUB2_ has started, files on the TFTP_ server will be accessible to GRUB2_ via the ``(tftp)`` device.
 
-The TFTP_ server IP_address_ can be controlled by changing the ``(tftp)`` device name to ``(tftp,server-ip)``.
+The TFTP_ server `IP address`_ can be controlled by changing the ``(tftp)`` device name to ``(tftp,server-ip)``.
 Note that this should be changed both in the prefix and in any references to the device name in the configuration file.
 
-.. _IPv4: http://en.wikipedia.org/wiki/Ipv4
-.. _IPv6: http://en.wikipedia.org/wiki/Ipv6
-.. _IP_address: https://en.wikipedia.org/wiki/IP_address
+.. _IPv4: https://en.wikipedia.org/wiki/Ipv4
+.. _IPv6: https://en.wikipedia.org/wiki/Ipv6
+.. _IP address: https://en.wikipedia.org/wiki/IP_address
 .. _Ethernet: https://en.wikipedia.org/wiki/Ethernet
 .. _NIC: https://en.wikipedia.org/wiki/Network_interface_controller
-.. _MAC_address: https://en.wikipedia.org/wiki/MAC_address
+.. _MAC address: https://en.wikipedia.org/wiki/MAC_address
 .. _UUID: https://en.wikipedia.org/wiki/Universally_unique_identifier
 .. _Hexadecimal: https://en.wikipedia.org/wiki/Hexadecimal
 .. _syslinux: https://en.wikipedia.org/wiki/SYSLINUX
-.. _Linux_kernel: https://en.wikipedia.org/wiki/Linux_kernel
+.. _Linux kernel: https://en.wikipedia.org/wiki/Linux_kernel
 .. _initrd: https://en.wikipedia.org/wiki/Initial_ramdisk
 .. _bootloader: https://en.wikipedia.org/wiki/Bootloader
-.. _Function_key: https://en.wikipedia.org/wiki/Function_key
+.. _Function key: https://en.wikipedia.org/wiki/Function_key
 
 .. _Secure_Boot_Setup:
 
 Configuring Secure Boot in client setup
 =======================================
 
-If the PXE_ client system is configured for UEFI_ Secure_Boot_,
+If the PXE_ client system is configured for UEFI_ `Secure Boot`_,
 you may potentially encounter a problem where the PXE_ boot fails with an error message of **invalid signature**.
 For some explanations see `What is UEFI Secure Boot and how it works? <https://access.redhat.com/articles/5254641>`_
 and `Installation of RHEL8 on UEFI system with Secure Boot enabled fails with error 'invalid signature' on vmlinuz <https://access.redhat.com/solutions/3771941>`_.
@@ -188,37 +188,37 @@ and `Installation of RHEL8 on UEFI system with Secure Boot enabled fails with er
 **Solution:** Make sure to :ref:`Install_bootloader_images` with bootloader_
 image signatures that match the OS you are trying to install.
 
-In addition, if you install third-party_ Linux_kernel_ driver modules or other applications,
-the Secure_Boot_ may block these modules, for example:
+In addition, if you install third-party_ `Linux kernel`_ driver modules or other applications,
+the `Secure Boot`_ may block these modules, for example:
 
 * ZFS_ filesystems:
 
     * `Fedora 41 secure boot with kmod <https://openzfs.github.io/openzfs-docs/Developer%20Resources/Custom%20Packages.html#fedora-41-secure-boot-with-kmod>`_.
     * `Signing ZFS kernel module in Alma Linux for secure boot <https://luu.is/en/posts/signing-zfs-kernel-module/>`_.
 
-* NVIDIA_drivers_: `NVIDIA drivers not working while Secure Boot <https://forums.developer.nvidia.com/t/nvidia-drivers-not-working-while-secure-boot-is-enabled-after-updating-to-ubuntu-24-04/305351>`_.
+* `NVIDIA drivers`_: `NVIDIA drivers not working while Secure Boot <https://forums.developer.nvidia.com/t/nvidia-drivers-not-working-while-secure-boot-is-enabled-after-updating-to-ubuntu-24-04/305351>`_.
 
 * MLNX_OFED_ Infiniband: `Enrolling NVIDIA's x.509 Public Key On your Systems <https://docs.nvidia.com/networking/display/mlnxofedv24010331/uefi+secure+boot>`_
 
 * VirtualBox_: See `Installing Virtualbox and Secure Boot / Kernel Signing <https://forums.virtualbox.org/viewtopic.php?t=113162>`_.
 
-* Memtest86_ states that the Memtest86_ binary is not signed by Microsoft, so you need to temporarily disable Secure_Boot_ in your BIOS_ options. 
+* Memtest86_ states that the Memtest86_ binary is not signed by Microsoft, so you need to temporarily disable `Secure Boot`_ in your BIOS_ options. 
 
-**Workaround:** Disable Secure_Boot_ from the client UEFI_ settings.
-After the OS installation has completed, Secure_Boot_ may be reenabled and the OS should boot correctly in this mode,
-unless you build your own custom Linux_kernel_ due to special device drivers etc.
+**Workaround:** Disable `Secure Boot`_ from the client UEFI_ settings.
+After the OS installation has completed, `Secure Boot`_ may be reenabled and the OS should boot correctly in this mode,
+unless you build your own custom `Linux kernel`_ due to special device drivers etc.
 
-In some cases it is actually possible to make a successful PXE_ Secure_Boot_ installation,
-see the section on DHCP_server_UEFI_configuration_.
+In some cases it is actually possible to make a successful PXE_ `Secure Boot`_ installation,
+see the section on `DHCP server UEFI configuration <DHCP_server_UEFI_configuration_>`__.
 
-You can determine on a running system whether Secure_Boot_ is enabled or not::
+You can determine on a running system whether `Secure Boot`_ is enabled or not::
 
   $ mokutil --sb-state
 
 .. _third-party: https://en.wikipedia.org/wiki/Third-party_software_component
 .. _ZFS: https://en.wikipedia.org/wiki/ZFS
 .. _VirtualBox: https://www.virtualbox.org/
-.. _NVIDIA_drivers: https://www.nvidia.com/en-in/drivers/
+.. _NVIDIA drivers: https://www.nvidia.com/en-in/drivers/
 .. _MLNX_OFED: https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/
 .. _Memtest86: https://www.memtest.org
 
@@ -274,7 +274,7 @@ Copy the boot image files in ``/boot/efi/EFI/`` from the packages installed abov
 Secure Boot considerations
 .................................
 
-If using Secure_Boot_ in the client, 
+If using `Secure Boot`_ in the client, 
 the above only works when the client and server have the same OS.
 If the client OS differs from the server OS,
 it is necessary to copy the bootloader_ files from a computer running the client's OS.
@@ -286,26 +286,26 @@ The shim bootloader
 According to the `Cambridge Dictionary <https://dictionary.cambridge.org/dictionary/english/shim>`_ **shim** is 
 *a small object or piece of material used between two parts of something to make them fit together*.
 
-The ``shimx64.efi`` is an EFI/UEFI_ application that functions as a first-stage bootloader for systems with Secure_Boot_ enabled
-(it also works when Secure_Boot_ is *disabled*).
-Additionally, ``shimx64.efi`` works within the constraints of Secure_Boot_,
+The ``shimx64.efi`` is an EFI/UEFI_ application that functions as a first-stage bootloader for systems with `Secure Boot`_ enabled
+(it also works when `Secure Boot`_ is *disabled*).
+Additionally, ``shimx64.efi`` works within the constraints of `Secure Boot`_,
 which requires all bootloaders and kernels to be signed with a trusted Microsoft key.
 It allows the user to individually trust keys provided by various Linux distributions.
 Further information:
 
 * `Debian SecureBoot <https://wiki.debian.org/SecureBoot>`_ page.
-* The article grubx64_versus_shimx64_ which explains:
+* The article `grubx64 versus shimx64`_ which explains:
 
   * In the UEFI_ boot process, ``grubx64.efi`` and ``shimx64.efi`` are two EFI/UEFI_ softwares that serve different functions.
-    The primary bootloader is ``grubx64.efi``, which loads the Linux_kernel_,
-    while ``shimx64.efi`` is a first-stage bootloader that assures Secure_Boot_ compatibility.
+    The primary bootloader is ``grubx64.efi``, which loads the `Linux kernel`_,
+    while ``shimx64.efi`` is a first-stage bootloader that assures `Secure Boot`_ compatibility.
 
 * The shim_ source homepage.
-* The section Secure_Boot_ in the UEFI_ page on Wikipedia.
+* The section `Secure Boot`_ in the UEFI_ page on Wikipedia.
 
-.. _grubx64_versus_shimx64: https://www.baeldung.com/linux/grubx64-vs-shimx64
+.. _grubx64 versus shimx64: https://www.baeldung.com/linux/grubx64-vs-shimx64
 .. _shim: https://github.com/rhboot/shim/blob/main/README.md
-.. _Secure_Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
+.. _Secure Boot: https://en.wikipedia.org/wiki/UEFI#Secure_Boot
 
 .. _Verify_signatures:
 
@@ -376,11 +376,12 @@ Some examples of signatures are:
 Microsoft 2011 certificates will expire in June 2026
 .........................................................
 
-**NOTICE:** 
-The above ``Microsoft Corporation UEFI CA 2011`` certificates are going to expire in June 2026,
-see Secure_Boot_Certificate_updates_.
-This may potentially require UEFI_ (BIOS_) firmware updates from the hardware vendors
-which install the new ``Windows UEFI CA 2023`` certificate.
+.. note::
+
+   The above ``Microsoft Corporation UEFI CA 2011`` certificates are going to expire in June 2026,
+   see `Secure Boot Certificate updates`_.
+   This may potentially require UEFI_ (BIOS_) firmware updates from the hardware vendors
+   which install the new ``Windows UEFI CA 2023`` certificate.
 
 The article
 `Linux Secure Boot Safe Despite Upcoming Microsoft UEFI Key Expiry <https://linuxsecurity.com/news/vendors-products/microsoft-uefi-key-expiry-linux-secure-boot-safe>`_
@@ -392,7 +393,7 @@ analyzes the issue in details and concludes:
   The firmware trusts the embedded keys that Secure Boot relies on, and those keys, as a rule, don’t expire. 
   That's great news for continuity, but there are important caveats lurking in the fine print; this isn't a "set it and forget it" moment for Secure Boot setups.
 
-.. _Secure_Boot_Certificate_updates: https://support.microsoft.com/en-us/help/5062713
+.. _Secure Boot Certificate updates: https://support.microsoft.com/en-us/help/5062713
 
 Setting up the DHCP, TFTP and PXE services
 ================================================
@@ -402,17 +403,17 @@ Setting up the DHCP, TFTP and PXE services
 Enable UEFI support in the DHCP server
 --------------------------------------
 
-We use an ISC_DHCP_ Linux server on EL/RHEL_ Linux.
-The ISC_DHCP_ server has actually been superceded by the ISC_KEA_ server, but we do not consider it here.
-On EL Linux ISC_KEA_ can be installed (in EL8/EL9 from EPEL_) with ``dnf install kea kea-hooks kea-doc kea-keama``.
+We use an `ISC DHCP`_ Linux server on EL/RHEL_ Linux.
+The `ISC DHCP`_ server has actually been superceded by the `ISC KEA`_ server, but we do not consider it here.
+On EL Linux `ISC KEA`_ can be installed (in EL8/EL9 from EPEL_) with ``dnf install kea kea-hooks kea-doc kea-keama``.
 
-Install the ISC_DHCP_ packages::
+Install the `ISC DHCP`_ packages::
 
   dnf install dhcp-server dhcp-common 
 
 To get started with configuration the packages contain an example file ``/usr/share/doc/dhcp-server/dhcpd.conf.example``.
 It is also recommended to consult examples on the internet,
-or to read the DHCP_Handbook_ for complete coverage of the ISC_DHCP_ server.
+or to read the `DHCP Handbook`_ for complete coverage of the `ISC DHCP`_ server.
 
 Add the following to the configuration file ``/etc/dhcp/dhcpd.conf`` in the top (global) section::
 
@@ -437,10 +438,10 @@ In the ``dhcpd.conf`` `subnet` section(s) define the desired UEFI_ RFC4578_ or P
 bootloader_ image types in the ``/tftpboot/uefi/`` subdirectory.
 
 Remember also to :ref:`Install_bootloader_images`.
-If you have any PXE boot clients with Secure_Boot_ enabled,
+If you have any PXE boot clients with `Secure Boot`_ enabled,
 you **must** serve the ``shimx64.efi`` first-stage bootloader image
 in stead of the often-cited ``BOOTX64.EFI``, see the :ref:`Secure_Boot_Setup` section.
-See also the article grubx64_versus_shimx64_ and the shim_ homepage.
+See also the article `grubx64 versus shimx64`_ and the shim_ homepage.
 
 You should therefore always serve the ``shimx64.efi`` first-stage bootloader image::
 
@@ -456,25 +457,26 @@ You should therefore always serve the ``shimx64.efi`` first-stage bootloader ima
         filename "pxelinux.0";
   }
 
-Note: Other CPU architectures besides x86-64_ are listed in the UEFI_specification_ section 3.5.
+Note: Other CPU architectures besides x86-64_ are listed in the `UEFI specification`_ section 3.5.
 
-The ``shimx64.efi`` chainloads ``grubx64.efi`` after the Verify_signatures_ step,
-and this also works seemlessly on clients that have disabled the Secure_Boot_ feature.
+The ``shimx64.efi`` chainloads ``grubx64.efi`` after the `Verify signatures <Verify_signatures_>`__ step,
+and this also works seemlessly on clients that have disabled the `Secure Boot`_ feature.
 
 .. _OS-specific-secure-boot:
 
 OS-specific Secure Boot DHCP configuration
 ............................................
 
-This section describes how to setup PXE_ network booting for Secure_Boot_ clients,
+This section describes how to setup PXE_ network booting for `Secure Boot`_ clients,
 where each OS distribution **requires** different bootloader_ images
 that have been signed by the OS vendor.
 
-**IMPORTANT:**
-If the client is configured with Secure_Boot_,
-the ``shimx64.efi`` and ``grubx64.efi`` bootloader_ images must be copied from the
-**same Linux OS version** as the OS you are trying to install on the client.
-The PXE_ installation of a Linux_kernel_ image vmlinuz_ (see below) **must** have the same signature.
+.. important::
+
+   If the client is configured with `Secure Boot`_,
+   the ``shimx64.efi`` and ``grubx64.efi`` bootloader_ images must be copied from the
+   **same Linux OS version** as the OS you are trying to install on the client.
+   The PXE_ installation of a `Linux kernel`_ image vmlinuz_ (see below) **must** have the same signature.
 
 The ``grubx64.efi`` bootloader_ downloading process behaves differently, depending on the OS:
 
@@ -489,12 +491,13 @@ The ``grubx64.efi`` bootloader_ downloading process behaves differently, dependi
   and it is hardcoded to download the file path ``/grub/grub.cfg``.
   This behavior unfortunately makes it hard to distinguish between downloads from different OS versions!
 
-**NOTICE:**
-Any bootloader_ image signature mismatch will cause the installation to fail,
-since different OS images cannot verify the image signatures of other OSes,
-for example RHEL_ versus AlmaLinux_ versus RockyLinux_ versus Ubuntu_.
+.. note::
 
-If you wish to configure PXE_ Secure_Boot_ for multiple OS versions with Secure_Boot_ clients,
+   Any bootloader_ image signature mismatch will cause the installation to fail,
+   since different OS images cannot verify the image signatures of other OSes,
+   for example RHEL_ versus AlmaLinux_ versus RockyLinux_ versus Ubuntu_.
+
+If you wish to configure PXE_ `Secure Boot`_ for multiple OS versions with `Secure Boot`_ clients,
 you simply need to gather all the ``host`` lines for clients of a given OS in ``dhcpd.conf``
 into OS-specific files, for example::
 
@@ -527,12 +530,13 @@ Also :ref:`create_grub.cfg` in ``/tftpboot/uefi/almalinux/`` so that the folder 
   -rw-r--r--. 1 root root 2569088 Oct 31 13:03 grubx64.efi
   -rw-r--r--. 1 root root  959208 Oct 31 13:03 shimx64.efi
 
-**Notice:** 
-As described above, the Ubuntu_ ``grubx64.efi`` bootloader_ does not honor the use of subfolders
-and is hardcoded to download the file path ``/grub/grub.cfg``.
-A possible solution is to soft-link into the Ubuntu_ subfolder::
+.. note::
 
-  ln -s uefi/ubuntu/grub /tftpboot/grub
+   As described above, the Ubuntu_ ``grubx64.efi`` bootloader_ does not honor the use of subfolders
+   and is hardcoded to download the file path ``/grub/grub.cfg``.
+   A possible solution is to soft-link into the Ubuntu_ subfolder::
+
+     ln -s uefi/ubuntu/grub /tftpboot/grub
 
 .. _vmlinuz: https://en.wikipedia.org/wiki/Vmlinux
   
@@ -635,7 +639,9 @@ Create the file ``/var/lib/tftpboot/uefi/grub.cfg`` with the contents::
     initrdefi (tftp)/AlmaLinux-8.10-x86_64/initrd.img
   }
 
-**Note:** Change the IP address ``10.10.10.3`` to that of your local NFS_ server.
+.. note::
+
+   Change the IP address ``10.10.10.3`` to that of your local NFS_ server.
 
 Additional menu entries may be appended to the above, for example::
 
@@ -676,18 +682,20 @@ it is useful to define a fallback_ boot menu item as in this example::
 Automated network installation with pxeconfig
 =============================================
 
-You can automate the PXE_ network booting process completely using the pxeconfig_toolkit_ written by Bas van der Vlies.
-Download the pxeconfig_toolkit_ and read the pxeconfig_installation_ page.
+You can automate the PXE_ network booting process completely using the `pxeconfig toolkit`_ written by Bas van der Vlies.
+Download the `pxeconfig toolkit`_ and read the `pxeconfig installation`_ page.
 
-**NOTE:** We assume throughout the use of client UEFI_ booting,
-since the old BIOS_ booting is more or less deprecated.
+.. note::
 
-.. _pxeconfig_installation: https://gitlab.com/surfsara/pxeconfig/-/wikis/installation
+   We assume throughout the use of client UEFI_ booting,
+   since the old BIOS_ booting is more or less deprecated.
+
+.. _pxeconfig installation: https://gitlab.com/surfsara/pxeconfig/-/wikis/installation
 
 Installation of pxeconfig on EL Linux
 -----------------------------------------
 
-See the pxeconfig_installation_ page.
+See the `pxeconfig installation`_ page.
 Configure the default boot method to be UEFI_ in ``/usr/local/etc/pxeconfig.conf``::
 
   [DEFAULT]
@@ -713,7 +721,7 @@ Enable this service by::
   systemctl enable pxeconfigd.socket
   systemctl start pxeconfigd.socket
 
-.. _pxeconfig_toolkit: https://gitlab.com/surfsara/pxeconfig
+.. _pxeconfig toolkit: https://gitlab.com/surfsara/pxeconfig
 .. _pxeconfigd: https://gitlab.com/surfsara/pxeconfig/-/blob/master/src/pxeconfigd.py
 .. _pxeconfig: https://gitlab.com/surfsara/pxeconfig/-/blob/master/src/pxeconfig.py
 .. _hexls: https://gitlab.com/surfsara/pxeconfig/-/blob/master/src/hexls.in
@@ -728,7 +736,7 @@ Hexadecimally encoded IP-addresses
 ---------------------------------------
 
 To understand the client's hexadecimally encoded IP-address, 
-which the pxeconfig_toolkit_ manipulates in the server's ``/tftpboot/uefi/`` directory,
+which the `pxeconfig toolkit`_ manipulates in the server's ``/tftpboot/uefi/`` directory,
 we show some examples::
 
   0A018219 decodes as 10.1.130.25

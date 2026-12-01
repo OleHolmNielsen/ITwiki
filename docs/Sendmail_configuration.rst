@@ -6,6 +6,10 @@ Sendmail configuration
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Sendmail_ is a general purpose internetwork email routing facility that supports many kinds of mail-transfer and delivery methods, including the *Simple Mail Transfer Protocol* (SMTP_) used for email transport over the Internet.
 
 The current Open Source Sendmail_ version is 8.16.1, see https://www.sendmail.com/sm/open_source/download/.
@@ -58,26 +62,26 @@ A few runtime parameters are defined in the file ``/etc/sysconfig/sendmail``::
 SMTP AUTH and STARTTLS
 ======================
 
-SMTP_ Authentication, often abbreviated SMTP_AUTH_, is an extension of the *Simple Mail Transfer Protocol* (SMTP_) whereby an SMTP_ client 
+SMTP_ Authentication, often abbreviated `SMTP AUTH`_, is an extension of the *Simple Mail Transfer Protocol* (SMTP_) whereby an SMTP_ client 
 may log in using an authentication mechanism chosen among those supported by the SMTP_ server. 
 The authentication extension is mandatory for mail submission servers.
 
-.. _SMTP_AUTH: https://en.wikipedia.org/wiki/SMTP_Authentication
+.. _SMTP AUTH: https://en.wikipedia.org/wiki/SMTP_Authentication
 
-You can read about SMTP_AUTH_in_sendmail_ and Sendmail_STARTTLS_.
+You can read about `SMTP AUTH in sendmail`_ and `Sendmail STARTTLS`_.
 STARTTLS_ is an extension to plain text communication protocols, which offers a way to upgrade a plain text connection to an encrypted (TLS_ or SSL) connection 
 instead of using a separate port for encrypted communication.
-Usually port 587 is used for SMTP_AUTH_ mail submission with STARTTLS_, although port 465 with SSL is sometimes used for legacy mail clients.
+Usually port 587 is used for `SMTP AUTH`_ mail submission with STARTTLS_, although port 465 with SSL is sometimes used for legacy mail clients.
 
-.. _SMTP_AUTH_in_sendmail: http://www.sendmail.org/~ca/email/auth.html
-.. _Sendmail_STARTTLS: https://www.sendmail.com/sm/open_source/docs/m4/starttls.html
+.. _SMTP AUTH in sendmail: https://www.sendmail.org/~ca/email/auth.html
+.. _Sendmail STARTTLS: https://www.sendmail.com/sm/open_source/docs/m4/starttls.html
 .. _STARTTLS: https://en.wikipedia.org/wiki/STARTTLS
 .. _TLS: https://en.wikipedia.org/wiki/Transport_Layer_Security
 
 Sendmail TLS (SSL) configuration
 --------------------------------
 
-Configuration of TLS_ for use with Sendmail_STARTTLS_ should be improved beyond the defaults in Sendmail_.
+Configuration of TLS_ for use with `Sendmail STARTTLS`_ should be improved beyond the defaults in Sendmail_.
 Modern and secure SSL certificates should be used for proper security, see also :ref:`SSL_best_practices`.
 
 Documentation:
@@ -85,9 +89,9 @@ Documentation:
 * The Sendmail_ file ``/usr/share/sendmail-cf/README`` defining the ``sendmail.mc`` parameters.
 * `Configuration of hidden Sendmail SSL/TLS connection options <http://www.michaelm.info/blog/?p=1256>`_
 * `Perfect Forward Secrecy in Sendmail einrichten <http://sendmaid.org/22-perfect-forward-secrecy-in-sendmail-einrichten>`_.
-* Guide_to_Deploying_Diffie-Hellman_for_TLS_
+* `Guide to Deploying Diffie-Hellman for TLS`_
 
-.. _Guide_to_Deploying_Diffie-Hellman_for_TLS: https://weakdh.org/sysadmin.html
+.. _Guide to Deploying Diffie-Hellman for TLS: https://weakdh.org/sysadmin.html
 
 Sendmail SSL/TLS connection options
 -----------------------------------
@@ -129,7 +133,7 @@ Diffie-Hellmann parameters
 --------------------------
 
 `Diffie–Hellman key exchange <https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange>`_ should be configured securely,
-see Guide_to_Deploying_Diffie-Hellman_for_TLS_.
+see `Guide to Deploying Diffie-Hellman for TLS`_.
 
 The Sendmail_ Diffie-Hellmann parameter file may be configured by::
 

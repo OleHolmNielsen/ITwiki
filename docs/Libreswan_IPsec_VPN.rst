@@ -31,7 +31,7 @@ Some information pages about VPN_ setups:
 Libreswan installation on EL8
 =============================
 
-The RHEL_ 8 (as well as EL8_clones_ such as AlmaLinux_ and RockyLinux_) offer an RPM package for Libreswan_ version 4.4.
+The RHEL_ 8 (as well as `EL8 clones`_ such as AlmaLinux_ and RockyLinux_) offer an RPM package for Libreswan_ version 4.4.
 
 Install the Libreswan_ package by::
 
@@ -48,7 +48,7 @@ There are some Libreswan_ examples:
 .. _Libreswan: https://libreswan.org/
 .. _ESP: https://en.wikipedia.org/wiki/IPsec#Encapsulating_Security_Payload
 .. _RFC4303: https://www.ietf.org/rfc/rfc4303.txt
-.. _EL8_clones: https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux_derivatives
+.. _EL8 clones: https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux_derivatives
 .. _AlmaLinux: https://almalinux.org/
 .. _RockyLinux: https://rockylinux.org/
 
@@ -187,7 +187,7 @@ Configure firewalld_ to permit routing of VPN_ tunnel IPsec_ traffic::
 
   firewall-cmd --add-service="ipsec"
 
-Add the local IP subnet (10.2.0.0/16 in the present example) to firewalld_trusted_zone_::
+Add the local IP subnet (10.2.0.0/16 in the present example) to `firewalld trusted zone`_::
 
   firewall-cmd --zone=trusted --add-source=10.2.0.0/16
 
@@ -195,11 +195,11 @@ Make these changes permanent::
 
   firewall-cmd --runtime-to-permanent
 
-List the contents of the firewalld_trusted_zone_::
+List the contents of the `firewalld trusted zone`_::
 
   firewall-cmd --zone=trusted --list-all
 
-.. _firewalld_trusted_zone: https://firewalld.org/documentation/man-pages/firewalld.zones.html
+.. _firewalld trusted zone: https://firewalld.org/documentation/man-pages/firewalld.zones.html
 .. _firewalld: https://en.wikipedia.org/wiki/Firewalld
 
 Configure IPsec gateway to route VPN traffic
@@ -279,11 +279,11 @@ ipsec commands
 
 Optional information about some IPsec_ commands:
 
-Libreswan_ provides the ipsec_command_, see::
+Libreswan_ provides the `ipsec command`_, see::
 
   ipsec --help
 
-.. _ipsec_command: https://linux.die.net/man/8/ipsec
+.. _ipsec command: https://linux.die.net/man/8/ipsec
 
 Libreswan_ uses a local database to keep track of authentication keys and identity certificates, so initialize the key database on each computer::
 

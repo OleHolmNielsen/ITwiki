@@ -6,6 +6,10 @@ Samba service
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
+.. note::
+
+   Parts of this page were written for RHEL/CentOS 7 or older, and may be outdated.
+
 Introduction
 ============ 
 
@@ -156,4 +160,4 @@ The IP adress of the WINS server must be supplied to dhcpd via the `netbios-name
 
    option netbios-name-servers 130.225.86.4;
 
-.. _Samba : http://www.samba.org 
+.. _Samba : https://www.samba.org 
