@@ -1,10 +1,11 @@
 // Make the sections (h2) and subsections (h3) of a page collapsible.
+// In a subsection marked with ".. rst-class:: collapse-all", also the h4 level.
 document.addEventListener('DOMContentLoaded', () => {
   const items = [];
   const main = '.rst-content [itemprop="articleBody"] > section > section';
   // The list is made before any element is moved
-  document.querySelectorAll(`${main}, ${main} > section`).forEach((sec) => {
-    const heading = sec.querySelector(':scope > h2, :scope > h3');
+  document.querySelectorAll(`${main}, ${main} > section, ${main} > section.collapse-all > section`).forEach((sec) => {
+    const heading = sec.querySelector(':scope > h2, :scope > h3, :scope > h4');
     if (!heading) return;
     const body = document.createElement('div');
     body.className = 'section-body';
