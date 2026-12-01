@@ -491,7 +491,7 @@ The ``grubx64.efi`` bootloader_ downloading process behaves differently, dependi
   and it is hardcoded to download the file path ``/grub/grub.cfg``.
   This behavior unfortunately makes it hard to distinguish between downloads from different OS versions!
 
-.. note::
+.. warning::
 
    Any bootloader_ image signature mismatch will cause the installation to fail,
    since different OS images cannot verify the image signatures of other OSes,

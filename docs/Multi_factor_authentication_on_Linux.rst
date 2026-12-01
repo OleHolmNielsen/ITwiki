@@ -202,7 +202,7 @@ All user secret files must be readable only by the root user::
 sshd configuration for Time-based One-time Password
 ---------------------------------------------------
 
-.. note::
+.. warning::
 
    Make sure you have an open terminal window to the server, since you can easily lock yourself out!
 
@@ -406,7 +406,7 @@ See the `radclient manual page <https://linux.die.net/man/1/radclient>`_.
 sshd configuration for Radius authentication
 --------------------------------------------
 
-.. note::
+.. warning::
 
    Make sure you have an open terminal window to the server, since you can easily lock yourself out!
 

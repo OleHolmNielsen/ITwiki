@@ -338,7 +338,7 @@ In the BMC and iDRAC event log there may be DIMM errors such as:
 * Warning - MEM0701- "Correctable memory error rate exceeded for DIMM_XX."
 * Critical - MEM0702 - "Correctable memory error rate exceeded for DIMM_XX."
 
-.. note::
+.. warning::
 
    **Do not swap** DIMM modules as the first action!
 

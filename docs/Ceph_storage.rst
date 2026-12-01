@@ -146,9 +146,9 @@ Create the cluster on node *mon1*::
 
 This will create ``ceph.conf`` and other configuration files in the current directory.
 
-**Warning**::
+.. warning::
 
-  The ceph-deploy tool will install the old jewel v.10 release by default!
+   The ceph-deploy tool will install the old jewel v.10 release by default!
 
 You need to specify the current stable mimic_ v.13 (or the older luminous_ v.12) release explicitly, otherwise you will get the old jewel_ v.10 by default!!
 See `this thread <http://lists.ceph.com/pipermail/ceph-users-ceph.com/2018-March/025187.html>`_.

@@ -149,7 +149,7 @@ You can access BMC using two modes of operation: **non-central independent mode*
 
 It is most convenient to use method 2.
 
-.. note::
+.. warning::
 
    Do not connect the server enclosure’s front Ethernet connector and back BMC management port to the same Ethernet switch.
    Presumably there is a built-in Ethernet switch in the C8000 chassis, and you must avoid network loops.

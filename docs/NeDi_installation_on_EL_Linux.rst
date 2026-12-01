@@ -115,7 +115,7 @@ Create some dynamic subdirectories needed, then unpack the files to the ``nedi``
 
   chmod -R g+w /var/nedi/*
 
-.. note::
+.. important::
 
    It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
 
@@ -427,7 +427,7 @@ Set correct user and group ownership::
   chown -R nedi.apache /var/nedi/*
   chmod -R g+w /var/nedi/*
 
-.. note::
+.. important::
 
    It is important **not** to make the directories ``/var/nedi`` and ``/var/nedi/.ssh`` group-writable, since this will cause security problems with SSH logins.
 
