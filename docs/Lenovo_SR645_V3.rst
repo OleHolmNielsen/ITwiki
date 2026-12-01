@@ -4,8 +4,6 @@
 Lenovo SR645 V3 server
 ========================
 
-.. Contents::
-
 This page contains information about Lenovo SR645_V3_ servers deployed in our cluster.
 The Lenovo ThinkSystem SR645_V3_ is a 2-socket 1U server that features the AMD EPYC 9004 "Genoa" family of processors. 
 

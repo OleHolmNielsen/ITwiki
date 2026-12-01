@@ -4,8 +4,6 @@
 Libreswan IPsec VPN
 ===================
 
-.. Contents::
-
 For a *Site-to-site* VPN_ tunnel from a cloud service (for example, Azure_) to the local on-premise network, a Libreswan_ *Virtual private network* (VPN_) router with *Internet Protocol Security* (IPsec_) can be used.
 
 Libreswan_ is a free software implementation of the most widely supported and standardized VPN_ protocol using IPsec_ and the *Internet Key Exchange* (IKE_). 

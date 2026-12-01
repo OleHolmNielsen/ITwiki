@@ -4,8 +4,6 @@
 RedHat Enterprise Linux and clones
 ==================================
 
-.. Contents::
-
 RHEL and CentOS documentation
 ===================================
 

@@ -4,8 +4,6 @@
 Dynamic Kernel Module Support (DKMS) for Linux
 ===============================================
 
-.. Contents::
-
 DKMS concepts
 =====================
 

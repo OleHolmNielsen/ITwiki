@@ -4,8 +4,6 @@
 XFS filesystems
 ===============
 
-.. Contents::
-
 The *XFS filesystem* may be used as an alternative to *ext3* when large disks (>1TB) and/or large files are to be used.
 XFS filesystems can be up to 8 Exabytes in size.
 

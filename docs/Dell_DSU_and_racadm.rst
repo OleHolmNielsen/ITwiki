@@ -4,10 +4,6 @@
 Dell System Update (DSU) and racadm
 ===============================================
 
-.. Contents::
-
-===============================================================================================
-
 The *Dell System Update* (DSU_) is a script optimized update deployment tool for applying *Dell Update Packages* (DUP) to Dell EMC PowerEdge servers. 
 See the `DSU manuals <https://www.dell.com/support/home/us/en/04/product-support/product/system-update-v1.6.0/manuals>`_.
 

@@ -4,8 +4,6 @@
 Fedora Linux Tips and Tricks
 ============================
 
-.. Contents::
-
 Fedora Linux
 ============
 

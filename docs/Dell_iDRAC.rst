@@ -4,8 +4,6 @@
 Dell iDRAC       
 ================
 
-.. Contents::
-
 This page contains information out Dell iDRAC_ (BMC_) controller in servers.
 
 .. _R640_manuals: https://www.dell.com/support/home/us/en/04/product-support/product/poweredge-r640/manuals

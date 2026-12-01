@@ -4,8 +4,6 @@
 Install EL Linux via PXE and UEFI
 ==================================
 
-.. Contents::
-
 Overview
 ========
 

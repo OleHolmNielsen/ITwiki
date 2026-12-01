@@ -4,8 +4,6 @@
 Dell OS6 network switch series
 ==============================
 
-.. Contents::
-
 This page describes configuration of Dell switch series N1000, N2000, N3000 running Dell OS6_ network OS.
 
 .. _OS6: https://www.dell.com/learn/us/en/04/campaigns/dell-networking-os6

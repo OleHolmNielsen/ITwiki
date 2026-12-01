@@ -11,9 +11,6 @@ There is a brief NeDi_flyer_.
 
 .. |NeDi_logo| image:: attachments/NeDi_logo.png
 
-.. Contents:: Contents of this page:
-   :depth: 2
-
 .. _GPL: http://www.gnu.org/licenses/gpl.html
 
 .. _NeDi: http://www.nedi.ch/

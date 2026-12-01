@@ -4,8 +4,6 @@
 Intel Active Management Technology (AMT)
 ========================================
 
-.. Contents::
-
 About AMT
 =========
 

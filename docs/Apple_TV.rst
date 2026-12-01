@@ -4,8 +4,6 @@
 Apple TV for meeting rooms
 ==========================
 
-.. Contents::
-
 Apple's `Apple TV media player <https://en.wikipedia.org/wiki/Apple_TV>`_  is a small network appliance and entertainment device 
 that can receive digital data from a number of sources and stream it to a capable TV for playing on the TV screen.
 

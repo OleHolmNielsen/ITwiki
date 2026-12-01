@@ -4,8 +4,6 @@
 Samba service
 =============
 
-.. Contents::
-
 Introduction
 ============ 
 

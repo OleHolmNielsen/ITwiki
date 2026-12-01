@@ -4,8 +4,6 @@
 Ansible configuration of Linux servers and desktops
 ===================================================
 
-.. Contents::
-
 Ansible_ is used for configuration of Linux servers and desktops.
 
 Getting started with Ansible

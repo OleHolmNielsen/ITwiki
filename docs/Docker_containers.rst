@@ -8,8 +8,6 @@ Docker_ is an open-source project that automates the deployment of applications 
 Docker_ uses resource isolation features of the Linux kernel such as *cgroups* and kernel *namespaces* to allow independent "containers" to run within a single Linux instance, 
 avoiding the overhead of starting and maintaining virtual machines.
 
-.. Contents::
-
 .. _Docker: https://en.wikipedia.org/wiki/Docker_%28software%29
 
 Docker documentation

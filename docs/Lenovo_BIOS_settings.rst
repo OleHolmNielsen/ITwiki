@@ -4,8 +4,6 @@
 Lenovo BIOS settings common to servers
 ======================================
 
-.. Contents::
-
 This page contains information about BIOS settings common to Lenovo servers.
 
 Booting and BIOS configuration

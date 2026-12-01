@@ -4,8 +4,6 @@
 Web server SSL best practices
 =============================
 
-.. contents::
-
 Introduction
 ============
 

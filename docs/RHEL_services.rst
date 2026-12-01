@@ -4,8 +4,6 @@
 Services on RHEL and clones
 ==================================
 
-.. Contents::
-
 Configuring services
 ============================
 

@@ -6,8 +6,6 @@ syslinux.doc
 
 Version: syslinux-3.35 (update?)
 
-.. Contents::
-
 SYSLINUX
 ========
 

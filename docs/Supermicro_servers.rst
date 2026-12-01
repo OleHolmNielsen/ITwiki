@@ -4,8 +4,6 @@
 Supermicro servers
 ==================
 
-.. Contents:: 
-
 4029GP-TRT2 servers
 ====================
 

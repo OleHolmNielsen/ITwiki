@@ -8,8 +8,6 @@ Version: syslinux-3.35
 
 This is the ``README.menu`` file from the SYSLINUX source.
 
-.. Contents::
-
 There are two menu systems included with SYSLINUX, the advanced menu
 system, and the simple menu system.
 

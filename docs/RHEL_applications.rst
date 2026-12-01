@@ -4,8 +4,6 @@
 Applications on RHEL and clones
 ==================================
 
-.. Contents::
-
 .. _EPEL: https://fedoraproject.org/wiki/EPEL
 
 Google Chrome browser

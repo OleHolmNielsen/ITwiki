@@ -14,8 +14,6 @@ See also the Documentation_ and Support_ pages.
 .. _Documentation: https://www.cendio.com/thinlinc/docs
 .. _Support: https://www.cendio.com/thinlinc/support
 
-.. Contents::
-
 ThinLinc server on RHEL/CentOS 7
 ================================
 

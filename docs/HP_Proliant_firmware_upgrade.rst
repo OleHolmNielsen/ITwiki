@@ -4,8 +4,6 @@
 HP Proliant firmware upgrade issues
 ===================================
 
-.. Contents::
-
 Firmware upgrades may be important in maintaining the health of your servers.
 While we're generally happy with `HP Proliant <http://www.hp.com/sbso/busproducts_servers.html>`_ servers,
 some issues invariable appear as with any complex system.

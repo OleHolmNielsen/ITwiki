@@ -4,8 +4,6 @@
 Dell R640 server
 ================
 
-.. Contents::
-
 Note: We have moved contents about BIOS_ settings, iDRAC_, and racadm_ to separate pages,
 see the main page :ref:`Dell_servers_and_storage`.
 

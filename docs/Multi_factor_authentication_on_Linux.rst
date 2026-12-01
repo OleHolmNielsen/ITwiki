@@ -4,8 +4,6 @@
 Multi Factor Authentication (MFA) on Linux computers
 ====================================================
 
-.. Contents:: 
-
 Secure authentication of users of Linux computers should require additional security beyond the user password.
 Here the use of *Multi factor authentication* (MFA_) on Linux computers is described.
 

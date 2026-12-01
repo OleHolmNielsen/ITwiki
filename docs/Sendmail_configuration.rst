@@ -4,8 +4,6 @@
 Sendmail configuration
 ======================
 
-.. Contents::
-
 Sendmail_ is a general purpose internetwork email routing facility that supports many kinds of mail-transfer and delivery methods, including the *Simple Mail Transfer Protocol* (SMTP_) used for email transport over the Internet.
 
 The current Open Source Sendmail_ version is 8.16.1, see https://www.sendmail.com/sm/open_source/download/.

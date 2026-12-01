@@ -4,8 +4,6 @@
 Kickstart installation of EL Linux systems
 ============================================
 
-.. contents::
-
 Configuring Kickstart 
 ======================
 

@@ -6,8 +6,6 @@ pxelinux.doc
 
 Version: syslinux-3.35
 
-.. Contents::
-
 PXELINUX
 ========
 

@@ -4,8 +4,6 @@
 IPv6 deployment at the departmental level
 =========================================
 
-.. Contents::
-
 Introduction
 ============
 

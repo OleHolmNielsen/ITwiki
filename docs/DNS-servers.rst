@@ -4,8 +4,6 @@
 DNS servers 
 ========================
 
-.. Contents::
-
 DNS server configuration files
 ==============================
 

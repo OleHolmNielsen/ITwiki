@@ -4,8 +4,6 @@
 Lenovo SD665_V3 server
 ========================
 
-.. Contents::
-
 This page contains information about Lenovo SD665_V3_ servers deployed in our cluster.
 The Lenovo ThinkSystem SD665_V3_ is a 2-socket ½U server that features the AMD EPYC 9004 "Genoa" family of processors. 
 

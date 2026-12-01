@@ -4,8 +4,6 @@
 Lenovo SR850 V3 server
 ========================
 
-.. Contents::
-
 This page contains information about Lenovo SR850_V3_ servers deployed in our cluster.
 The Lenovo ThinkSystem SR850_V3_ is a 4-socket 2U server that features Intel(R) Xeon(R) Gold 6434H processors.
 

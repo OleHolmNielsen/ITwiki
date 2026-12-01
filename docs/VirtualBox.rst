@@ -4,8 +4,6 @@
 Oracle VirtualBox on Linux
 ==========================
 
-.. Contents::
-
 Install VirtualBox
 ========================
 

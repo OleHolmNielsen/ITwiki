@@ -4,8 +4,6 @@
 HPE Proliant SmartArray
 ===================================
 
-.. Contents::
-
 Management of HPE Proliant SmartArray RAID controllers
 =======================================================
 

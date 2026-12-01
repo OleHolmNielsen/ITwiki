@@ -4,9 +4,6 @@
 Linux firewall and SSH protection configuration
 ===============================================
 
-.. Contents:: Contents of this page:
-   :depth: 2
-
 The Linux kernel's built-in firewall function (netfilter_ packet filtering framework) is administered by the Linux firewalld_.
 
 .. _iptables: http://en.wikipedia.org/wiki/Iptables

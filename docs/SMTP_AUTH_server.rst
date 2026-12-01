@@ -4,8 +4,6 @@
 How to set up an SMTP AUTH server 
 =================================
 
-.. Contents::
-
 Overview
 ========
 

@@ -4,8 +4,6 @@
 Management of MoinMoin wikis for beginners
 ==========================================
 
-.. contents::
-
 *Rationale for this page:* 
 The official and unofficial `MoinMoin <http://moinmo.in/>`_ documentation pages are sadly difficult to use when you need to do standard system administration tasks,
 such as configuring and upgrading a `MoinMoin <http://moinmo.in/>`_ wiki.
