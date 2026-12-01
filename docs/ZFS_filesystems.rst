@@ -84,8 +84,17 @@ Use the DKMS_ kernel module installation method to get the current ZFS_ version 
 
   dnf install epel-release
   dnf install kernel-devel
-  # Obsolete: dnf install zfs-2.4
   dnf --enablerepo=zfs-2.4 update zfs
+
+You can also install the ``zfs-latest`` `Latest Repositories`_ (EL8+) which
+contains the latest released version of OpenZFS_ which is under active development.
+It will contain the newest features, and is considered stable, but will have less real-world testing use than ``zfs-legacy``.
+
+For EL8 and newer run::
+
+  dnf config-manager --disable "zfs*"
+  dnf config-manager --enable zfs-latest
+  dnf install zfs
 
 Then activate the ZFS_ kernel module::
 
@@ -95,6 +104,7 @@ The alternative *kABI-tracking kmod* installation method may break the `ZFS on L
 
 .. _DKMS: https://en.wikipedia.org/wiki/Dynamic_Kernel_Module_Support
 .. _RHEL: https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux_derivatives
+.. _Latest Repositories: https://openzfs.github.io/openzfs-docs/Getting%20Started/RHEL-based%20distro/index.html#latest-repositories-el8
 
 Ansible management of ZFS
 ==============================
