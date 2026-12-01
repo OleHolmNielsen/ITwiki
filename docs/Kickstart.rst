@@ -6,9 +6,6 @@ Kickstart installation of EL Linux systems
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-Configuring Kickstart 
-======================
-
 Linux OS installation of RHEL_ Linux and *EL clones* (AlmaLinux_, RockyLinux_, and more),
 as well as Fedora_,
 can be made using the automated Kickstart_ method.
@@ -23,7 +20,7 @@ There is a general description from the Fedora_ page:
   making it ideal for network and system administrators.
 
 Automated Kickstart installation
------------------------------------
+================================
 
 Automated installation with PXE_ and Anaconda_ is possible using either UEFI_ or legacy BIOS_ booting.
 You can network boot by either of these methods:
@@ -57,7 +54,7 @@ The :ref:`UEFI_network_boot` ensures that:
 .. _Function key: https://en.wikipedia.org/wiki/Function_key
 
 Creating a Kickstart file
--------------------------------
+=========================
 
 A `Kickstart file`_ is required for configuration of the installation process.
 In the following sections we discuss this file.
@@ -95,7 +92,7 @@ A Legacy PXE_ BIOS_ boot file ``/tftpboot/pxelinux.cfg/default`` example using t
 .. _Linux kernel: https://en.wikipedia.org/wiki/Linux_kernel
 
 Bootloader command
-------------------
+==================
 
 The `Kickstart file`_ `bootloader command <bootloader_command_>`__ (required) specifies how the bootloader_ should be installed.
 
@@ -127,7 +124,7 @@ For more information, see the bootloader_ page.
 .. _bootloader_command: https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#bootloader
 
 Automatic boot disk device selection 
----------------------------------------
+====================================
 
 The client computer may have multiple disk devices, and each device may have different bus interfaces to the system such as NVME_ or SATA_.
 
@@ -205,7 +202,7 @@ Then you define a pre-install_ section with ``%pre``, here adding a number of im
 .. _Nehalem: https://en.wikipedia.org/wiki/Nehalem_(microarchitecture)
 
 Disk partitions
----------------
+===============
 
 With UEFI_ systems it is **required** to configure a special ``/boot/efi`` partition in your `Kickstart file`_,
 see also:
@@ -230,7 +227,7 @@ An example `Kickstart file`_ section specifying disk partitions and using reqpar
 .. _reqpart: https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html#reqpart
 
 Capture the %pre logfile
-------------------------
+========================
 
 The `Kickstart file`_ ``%pre`` command can create a logfile::
 
@@ -245,7 +242,7 @@ There are methods to get a copy of the ``%pre`` logfile:
 * https://unix.stackexchange.com/questions/78388/logging-pre-during-kickstart-logfile-doesnt-exist-after-boot
 
 Installation screen resolution
-------------------------------
+==============================
 
 If you have an old server or PC where the VGA_ graphics adapter only supports screen resolutions up to 1024x768 or 1280x1024,
 then the `Linux kernel`_ EL8 may select a higher, unsupported screen resolution which gives a flickering monitor with no image!
@@ -272,7 +269,7 @@ This is a partial list of the GRUB_ VGA_ Modes::
 .. _VGA: https://en.wikipedia.org/wiki/Video_Graphics_Array
 
 Linux kernel with 16-bit boot protocol
-......................................
+--------------------------------------
 
 From https://www.systutorials.com/configuration-of-linux-kernel-video-mode/ we see:
 
