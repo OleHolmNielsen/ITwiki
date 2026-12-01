@@ -20,8 +20,6 @@ There is a general description from the Fedora_ page:
   This installation method can support the use of a single Kickstart_file_ to install Fedora_ or RHEL_ on multiple machines,
   making it ideal for network and system administrators.
 
-=======================================================================================================
-
 Automated Kickstart installation
 -----------------------------------
 
@@ -55,8 +53,6 @@ The :ref:`UEFI_network_boot` ensures that:
 .. _Fedora: https://fedoraproject.org/
 .. _BMC: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface#Baseboard_management_controller
 .. _Function_key: https://en.wikipedia.org/wiki/Function_key
-
-=======================================================================================================
 
 Creating a Kickstart file
 -------------------------------

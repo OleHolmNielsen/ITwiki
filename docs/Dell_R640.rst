@@ -37,8 +37,6 @@ Dell Support_ provides R640_ information:
 .. _OpenManage_Ansible_Modules: https://github.com/dell/dellemc-openmanage-ansible-modules
 .. _Function_key: https://en.wikipedia.org/wiki/Function_key
 
-===============================================================================================
-
 PERC H330 RAID controller
 =========================
 
@@ -106,8 +104,6 @@ This command shows the RAID rebuild status for controller 1::
   perccli /c1/eall/sall show rebuild
 
 .. _perccli: https://www.dell.com/support/home/us/en/04/drivers/driversdetails?driverid=f48c2
-
-===============================================================================================
 
 .. _NVDIMM_Setup:
 

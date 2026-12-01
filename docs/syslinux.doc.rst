@@ -18,11 +18,7 @@ License, version 2 or, at your option, any later version.  There is no
 warranty, neither expressed nor implied, to the function of this
 program.  Please see the included file COPYING for details.
 
-----------------------------------------------------------------------
-
       SYSLINUX now has a home page at http://syslinux.zytor.com/
-
-----------------------------------------------------------------------
 
 The SYSLINUX suite contains the following boot loaders
 ("derivatives"), for their respective boot media::

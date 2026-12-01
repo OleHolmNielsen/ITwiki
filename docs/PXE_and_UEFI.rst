@@ -84,8 +84,6 @@ See also:
 .. _RockyLinux: https://www.rockylinux.org
 .. _Fedora: https://fedoraproject.org/
 
-=======================================================================================================
-
 .. _UEFI_network_boot:
 
 UEFI network boot process
@@ -175,8 +173,6 @@ Note that this should be changed both in the prefix and in any references to the
 .. _bootloader: https://en.wikipedia.org/wiki/Bootloader
 .. _Function_key: https://en.wikipedia.org/wiki/Function_key
 
-=====================================================================================================
-
 .. _Secure_Boot_Setup:
 
 Configuring Secure Boot in client setup
@@ -242,8 +238,6 @@ Some useful command options (see the efibootmgr_ page)::
         -O | --delete-bootorder   delete BootOrder
 
 .. _efibootmgr: https://github.com/rhboot/efibootmgr
-
-=====================================================================================================
 
 Configure your network installation server
 ===============================================
@@ -397,8 +391,6 @@ analyzes the issue in details and concludes:
   That's great news for continuity, but there are important caveats lurking in the fine print; this isn't a "set it and forget it" moment for Secure Boot setups.
 
 .. _Secure_Boot_Certificate_updates: https://support.microsoft.com/en-us/help/5062713
-
-=====================================================================================================
 
 Setting up the DHCP, TFTP and PXE services
 ================================================
@@ -557,8 +549,6 @@ and start the DHCP_ service::
 
 .. _x86-64: https://en.wikipedia.org/wiki/X86-64
 
-=======================================================================================================
-
 .. _Configure_TFTP_service:
 
 Configure the TFTP service
@@ -589,8 +579,6 @@ and start the service::
 
 .. _in.tftpd: https://linux.die.net/man/8/in.tftpd
 
-=======================================================================================================
-
 Download Linux OS boot images
 -----------------------------
 
@@ -610,8 +598,6 @@ In this directory create the following ``Makefile``::
         @wget --timestamping ${MIRROR}/${OS}/${VERSION}/BaseOS/x86_64/os/images/pxeboot/vmlinuz
 
 and run a ``make`` command to download the boot image files.
-
-=======================================================================================================
 
 .. _create_grub.cfg:
 
@@ -682,8 +668,6 @@ it is useful to define a fallback_ boot menu item as in this example::
 
 .. _Grub: https://en.wikipedia.org/wiki/GNU_GRUB
 .. _fallback: https://www.gnu.org/software/grub/manual/grub/html_node/fallback.html
-
-=======================================================================================================
 
 .. _Automated_network_installation_with_pxeconfig:
 

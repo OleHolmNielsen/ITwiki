@@ -19,8 +19,6 @@ This page contains information out Dell iDRAC_ (BMC_) controller in servers.
 .. _BIOS: https://en.wikipedia.org/wiki/BIOS
 .. _BMC: https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface#Baseboard_management_controller
 
-===============================================================================================
-
 iDRAC (BMC) setup
 =================
 
