@@ -6,7 +6,10 @@ Dell servers and storage
 
 Click on a heading to expand or collapse it, or use the menu bar on the left.
 
-This page contains information about DellEMC_ servers and storage deployed in our cluster:
+Servers, software, and storage
+==============================
+
+This page contains detaild information about DellEMC_ servers and storage:
 
 .. toctree::
    :maxdepth: 1
@@ -20,7 +23,10 @@ This page contains information about DellEMC_ servers and storage deployed in ou
    C8220_server
    Dell_ME484
 
-DellEMC_ firmware and software download pages:
+Firmware and software download
+==============================
+
+Links to DellEMC_ firmware and software download pages for specific products:
 
 * `R760 <https://www.dell.com/support/home/en-us/product-support/product/poweredge-r760/drivers>`_
 * `R760xd2 <https://www.dell.com/support/home/en-us/product-support/product/poweredge-r760xd2/drivers>`_
