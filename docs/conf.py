@@ -35,7 +35,6 @@ html_theme = 'sphinx_rtd_theme'
 # See https://sphinx-rtd-theme.readthedocs.io/en/stable/configuring.html
 html_theme_options = {
     'logo_only': False,
-    'display_version': True,
     # Toc options
     'collapse_navigation': True,
     'sticky_navigation': True,

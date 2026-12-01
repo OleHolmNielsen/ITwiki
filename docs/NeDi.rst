@@ -54,7 +54,7 @@ NeDi installation and upgrading on RHEL Linux
 
 To keep this page more general, the installation as well as upgrading of NeDi_ on RHEL EL8 and EL7 Linux is documented in a separate page:
 
-* :ref:`NeDi_installation_on_CentOS`.
+* :ref:`NeDi_installation_on_EL_Linux`.
 
 See also the general NeDi_installation_ page.
 

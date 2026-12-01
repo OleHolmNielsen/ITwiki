@@ -331,7 +331,7 @@ The (undocumented?) log file (-l) seems to be required.
 Oracle VirtualBox
 ===========================
 
-See the :ref:`Oracle_VirtualBox` page.
+See the :ref:`VirtualBox` page.
 
 VLC media player
 ==============--
