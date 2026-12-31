@@ -128,6 +128,16 @@ Here you browse for the .rom file and upload it for the firmware update to start
 
 .. _Data Center Support: https://datacentersupport.lenovo.com/us/en
 
+SMM2_ CMOS battery replacement
+------------------------------
+
+We have seen a number of events from the SMM2_::
+
+  SMM2 Brd VBAT: Voltage sensor, critical event was asserted, reading value : 2.2472V (Threshold : 2.2472V)
+  
+The SMM2_ CMOS battery seems to be failing.
+Replacement of the (CR2032?) battery is described in https://pubs.lenovo.com/sd650-v2/fpc_battery_replacement
+
 SMM2_ module replacement
 ------------------------
 
